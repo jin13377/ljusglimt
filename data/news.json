@@ -1,14 +1,20 @@
 {
-  "generated_at": "2026-11-30T03:58:04.719856Z",
+  "generated_at": "2026-11-30T23:55:38.043348Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "c9102bce3d8c2e6d34a2"
+    "d435d95b9ef47a7fb7ed",
+    "d68338904f224b660724",
+    "317e8bd2c3a3d7e80d90"
   ],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Karolinska Institutet",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     }
   ],
   "items": [
@@ -1055,43 +1061,6 @@
       }
     },
     {
-      "id": "58060c27f2d106ce7105",
-      "title": "”Städernas omställning behöver prioriteras”",
-      "url": "https://viablecities.se/stadernas-omstallning-behover-prioriteras",
-      "source": "Viable Cities",
-      "language": "sv",
-      "published_at": "2026-09-01T12:00:48Z",
-      "source_excerpt": "Rätt genomförd bidrar städers klimatomställning till att möta flera av Sveriges och Europas viktigaste mål och behov, till exempel att att öka näringslivets konkurrenskraft och säkra rimliga, förutsägbara energipriser. Det skriver Viable Cities programchef Olga Kordas i Aktuell Hållbarhet. Inlägget ”Städernas omställning behöver prioriteras” dök först upp på Viable Cities .",
-      "agent_summary": "",
-      "source_fingerprint": "4e0af97ad581d0f99489",
-      "category": "Samhälle",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "hållbar",
-        "omställning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/55aea559-2882-4bcb-8ee7-f67a7e181486.webp",
-        "alt": "”Städernas omställning behöver prioriteras”",
-        "user_image_id": "55aea559-2882-4bcb-8ee7-f67a7e181486",
-        "match_score": 0.2611,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/58060c27f2d106ce7105-4e0af97a-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "4e0af97ad581d0f99489",
-        "width": 1280,
-        "height": 848,
-        "sha256": "b054f6a51864574143b8a1a726dc788f31df82f9febcbb730df928cb97e95b47"
-      }
-    },
-    {
       "id": "33e4d91318071bc1b90a",
       "title": "This Pig Was On The Run Until Everyone Came Together",
       "url": "https://www.dailymotion.com/video/xamx6sa",
@@ -1129,31 +1098,41 @@
       "public_eligible": true
     },
     {
-      "id": "5a177bfab2f44b54c3eb",
-      "title": "Lakvatten kan renas från PFAS med ny metod",
-      "url": "https://forskning.se/2026/11/26/sa-kan-pfas-separeras-fran-lakvatten-och-sedan-forstoras",
-      "source": "Forskning.se",
+      "id": "826f5f0d0ec03755e570",
+      "title": "Två blev fem – om nya grupper av diabetes",
+      "url": "https://www.vetenskaphalsa.se/tva-blev-fem-om-nya-grupper-av-diabetes",
+      "source": "Vetenskap & hälsa",
       "language": "sv",
-      "published_at": "2026-11-26T17:24:04Z",
-      "source_excerpt": "PFAS är en samlingsbeteckning för en stor grupp kemikalier som använts inom industrin och i många vardagsprodukter sedan mitten av 1900-talet. Ämnena är mycket svåra att bryta ner i naturen och sprids lätt med vatten. Det gör dem till ett globalt hot mot dricksvattenförsörjningen. PFAS som sprids i samhället hamnar till slut i reningsverk eller […] Lakvatten kan renas från PFAS med ny metod forskn",
+      "published_at": "2026-11-30T07:50:00Z",
+      "source_excerpt": "Diabetes har sedan länge delats in i två grupper, typ 1 och typ 2. Men senare års forskning har visat att diabetes kan delas in i fem olika grupper med olika sjukdomsutveckling och olika risker för komplikationer. Den nya kunskapen om undergrupperna öppnar för möjligheter till mer individanpassad vård och förebyggande behandlingar. 2018 presenterade forskare […]",
       "agent_summary": "",
-      "source_fingerprint": "16b4d9cd49f1ee48778a",
-      "source_image_verified": true,
-      "source_image_url": "https://forskning.se/app/uploads/2026/11/skumfraktionering-sgi-projekt-1024x576.jpg",
-      "source_image_alt": "Lakvatten kan renas från PFAS med ny metod",
-      "source_image_credit": "Forskning.se",
-      "source_image_rights_url": "https://forskning.se/2026/11/26/sa-kan-pfas-separeras-fran-lakvatten-och-sedan-forstoras",
-      "source_image_creator": "Forskning.se",
-      "source_image_source_url": "https://forskning.se/2026/11/26/sa-kan-pfas-separeras-fran-lakvatten-och-sedan-forstoras",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "category": "Vetenskap",
+      "source_fingerprint": "336aac5d35899c01962f",
+      "category": "Hälsa",
       "source_tier_bonus": 5,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "ny metod"
+        "forskning",
+        "förebygga"
       ],
-      "public_eligible": true
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/55aea559-2882-4bcb-8ee7-f67a7e181486.webp",
+        "alt": "Två blev fem – om nya grupper av diabetes",
+        "user_image_id": "55aea559-2882-4bcb-8ee7-f67a7e181486",
+        "match_score": 0.2441,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/826f5f0d0ec03755e570-336aac5d-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "336aac5d35899c01962f",
+        "width": 1280,
+        "height": 848,
+        "sha256": "fb958692c01f41fb9c9bffbe1a88dd2df271f8998aa54e98ce986c598fd3a7b9"
+      }
     },
     {
       "id": "d65a7337da3898d60b09",
@@ -1266,43 +1245,6 @@
       }
     },
     {
-      "id": "826f5f0d0ec03755e570",
-      "title": "Två blev fem – om nya grupper av diabetes",
-      "url": "https://www.vetenskaphalsa.se/tva-blev-fem-om-nya-grupper-av-diabetes",
-      "source": "Vetenskap & hälsa",
-      "language": "sv",
-      "published_at": "2026-10-29T08:50:23Z",
-      "source_excerpt": "Diabetes har sedan länge delats in i två grupper, typ 1 och typ 2. Men senare års forskning har visat att diabetes kan delas in i fem olika grupper med olika sjukdomsutveckling och olika risker för komplikationer. Den nya kunskapen om undergrupperna öppnar för möjligheter till mer individanpassad vård och förebyggande behandlingar. 2018 presenterade forskare […]",
-      "agent_summary": "",
-      "source_fingerprint": "fd3bde8dcfc6ada3a922",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "forskning",
-        "förebygga"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112.webp",
-        "alt": "Två blev fem – om nya grupper av diabetes",
-        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112",
-        "match_score": 0.2432,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/826f5f0d0ec03755e570-fd3bde8d-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "fd3bde8dcfc6ada3a922",
-        "width": 1280,
-        "height": 848,
-        "sha256": "2a6b0c2992bbf6b8ea0e4f1a499cea95c32b6d693ec022bbfbee2356cce15574"
-      }
-    },
-    {
       "id": "4390567e79124135517d",
       "title": "Boyfriend Gets The Absolute BEST Valentines Day Gift",
       "url": "https://www.dailymotion.com/video/xadpjn6",
@@ -1337,6 +1279,78 @@
       ],
       "display_title_sv": "Pojkvännen fick den bästa alla hjärtans dag-presenten",
       "public_eligible": true
+    },
+    {
+      "id": "d435d95b9ef47a7fb7ed",
+      "title": "Årets miljöhjälte inspirerar med konst och förvildar",
+      "url": "https://www.natursidan.se/nyheter/arets-miljohjalte-inspirerar-med-konst-och-forvildar",
+      "source": "Natursidan",
+      "language": "sv",
+      "published_at": "2026-11-27T07:29:16Z",
+      "source_excerpt": "Maria ”Vildhjärta” Westerberg har utsetts till Årets Miljöhjälte 2026 av WWF. Hon får utmärkelsen för sitt engagemang att bevara skogen – både genom sin konst och i praktiskt arbete öka den biologiska mångfalden.",
+      "agent_summary": "",
+      "source_fingerprint": "00699e8c00b7eeab0180",
+      "category": "Natur",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "bevara"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/4412043e-894c-4672-8414-e2bae48bf2da.webp",
+        "alt": "Årets miljöhjälte inspirerar med konst och förvildar",
+        "user_image_id": "4412043e-894c-4672-8414-e2bae48bf2da",
+        "match_score": 0.2894,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/d435d95b9ef47a7fb7ed-00699e8c-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "00699e8c00b7eeab0180",
+        "width": 1280,
+        "height": 848,
+        "sha256": "27c1a072a54bb0673d326c5edc86a903e2c7f93de34a956ffa16f347c0238465"
+      }
+    },
+    {
+      "id": "6f41491e18ad841fd25e",
+      "title": "Vanlig genvariant kan öka risken för lunginflammation",
+      "url": "https://www.vetenskaphalsa.se/vanlig-genvariant-kan-oka-risken-for-lunginflammation",
+      "source": "Vetenskap & hälsa",
+      "language": "sv",
+      "published_at": "2026-11-11T14:10:22Z",
+      "source_excerpt": "En vanlig genetisk variant kan försämra lungornas försvar mot bakterier och öka risken för lunginflammation. Det visar en ny studie ledd av forskare vid Lunds universitet. Forskarna har också upptäckt en tidigare okänd mekanism för hur immunförsvaret i luftvägarna upptäcker och bekämpar bakterier. Lunginflammation är en vanlig och ibland allvarlig infektion som årligen drabbar 20 […]",
+      "agent_summary": "",
+      "source_fingerprint": "bdd677581c9416a5a42d",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "upptäckt"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112.webp",
+        "alt": "Vanlig genvariant kan öka risken för lunginflammation",
+        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112",
+        "match_score": 0.2432,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/6f41491e18ad841fd25e-bdd67758-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "bdd677581c9416a5a42d",
+        "width": 1280,
+        "height": 848,
+        "sha256": "62ef6459c542678b2ac6f0cbc3086e1c18d71b8fd57f0b1e40f862a02b857ff2"
+      }
     },
     {
       "id": "56c225a54e232fce1fea",
@@ -1564,38 +1578,72 @@
       }
     },
     {
-      "id": "ee172017962339e221cb",
-      "title": "Puppy Is The Consequence Of Irresponsible Breeding",
-      "url": "https://www.dailymotion.com/video/xc0vf82",
+      "id": "d68338904f224b660724",
+      "title": "Kitten Clings To Branch That Could Snap At Any Moment",
+      "url": "https://www.dailymotion.com/video/xc14lnu",
       "source": "The Dodo",
       "language": "en",
-      "published_at": "2026-11-28T22:04:04Z",
-      "source_excerpt": "Buggs' breeder refused to take him back when he developed serious health problems, but Mary from Longleaf Animal Rescue wasn't about to give up on him. She spoke with Dodo editor Tarang about the mystery behind his inability to walk and how they helped him get back on his feet. Note: Sadly, Buggs passed away after this video was made. Mary still wanted us to share his story in the hope that it wou",
+      "published_at": "2026-11-30T05:05:03Z",
+      "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hLWxI1h2t5LGeQPDp/x720",
-      "source_image_alt": "Puppy Is The Consequence Of Irresponsible Breeding",
+      "source_image_url": "https://s2.dmcdn.net/v/hN9Ug1h3GLDxc5PQR/x720",
+      "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
-      "source_image_rights_url": "https://www.dailymotion.com/video/xc0vf82",
+      "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
       "source_image_creator": "The Dodo",
-      "source_image_source_url": "https://www.dailymotion.com/video/xc0vf82",
+      "source_image_source_url": "https://www.dailymotion.com/video/xc14lnu",
       "source_image_verification_method": "dailymotion-api-thumbnail-v1",
       "source_video": {
         "provider": "dailymotion",
-        "video_id": "xc0vf82",
-        "embed_url": "https://geo.dailymotion.com/player.html?video=xc0vf82",
-        "source_url": "https://www.dailymotion.com/video/xc0vf82",
-        "title": "Puppy Is The Consequence Of Irresponsible Breeding"
+        "video_id": "xc14lnu",
+        "embed_url": "https://geo.dailymotion.com/player.html?video=xc14lnu",
+        "source_url": "https://www.dailymotion.com/video/xc14lnu",
+        "title": "Kitten Clings To Branch That Could Snap At Any Moment"
       },
-      "source_fingerprint": "a7b8900579953ae9e700",
+      "source_fingerprint": "8f89cfa9ce5a2c371327",
       "category": "Djur",
       "source_tier_bonus": 4,
-      "positivity_score": 8,
+      "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "hope",
-        "puppy",
+        "kitten",
         "rescue"
+      ],
+      "public_eligible": false
+    },
+    {
+      "id": "317e8bd2c3a3d7e80d90",
+      "title": "6 Reasons A Cat Is Better Than A Boyfriend",
+      "url": "https://www.dailymotion.com/video/xc14lla",
+      "source": "The Dodo",
+      "language": "en",
+      "published_at": "2026-11-30T05:04:31Z",
+      "source_excerpt": "Roberta might have found her ideal man in Archie, her cat. From cuddles to companionship, Dodo editor Valentina makes the case for why cats might actually be better boyfriends, with six very compelling (and totally unbiased) reasons.",
+      "agent_summary": "",
+      "source_image_verified": true,
+      "source_image_url": "https://s1.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
+      "source_image_alt": "6 Reasons A Cat Is Better Than A Boyfriend",
+      "source_image_credit": "The Dodo",
+      "source_image_rights_url": "https://www.dailymotion.com/video/xc14lla",
+      "source_image_creator": "The Dodo",
+      "source_image_source_url": "https://www.dailymotion.com/video/xc14lla",
+      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
+      "source_video": {
+        "provider": "dailymotion",
+        "video_id": "xc14lla",
+        "embed_url": "https://geo.dailymotion.com/player.html?video=xc14lla",
+        "source_url": "https://www.dailymotion.com/video/xc14lla",
+        "title": "6 Reasons A Cat Is Better Than A Boyfriend"
+      },
+      "source_fingerprint": "5d04a7b9c10e344754ba",
+      "category": "Djur",
+      "source_tier_bonus": 4,
+      "positivity_score": 7,
+      "positive_signals": [
+        "curated-positive-source",
+        "cuddle",
+        "friend"
       ],
       "public_eligible": false
     },
@@ -1609,7 +1657,7 @@
       "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
       "source_image_alt": "Little Girl Treats Cicadas Like Pets",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpia",
@@ -1691,40 +1739,6 @@
         "width": 1280,
         "height": 848
       }
-    },
-    {
-      "id": "b22a536d98f6b65d6bb9",
-      "title": "Animal Rescuer Interrupts Interview To Save A Dog",
-      "url": "https://www.dailymotion.com/video/xc0vpja",
-      "source": "The Dodo",
-      "language": "en",
-      "published_at": "2026-11-28T22:49:17Z",
-      "source_excerpt": "Audray Luck from has tackled some pretty wild rescues, from caves to dark woods. And when she has to leave her interview with Dodo editor Brielle to save another dog, it’s just another day in Audray’s world.",
-      "agent_summary": "",
-      "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hLaC61h2sk6H5CFE2/x720",
-      "source_image_alt": "Animal Rescuer Interrupts Interview To Save A Dog",
-      "source_image_credit": "The Dodo",
-      "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpja",
-      "source_image_creator": "The Dodo",
-      "source_image_source_url": "https://www.dailymotion.com/video/xc0vpja",
-      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
-      "source_video": {
-        "provider": "dailymotion",
-        "video_id": "xc0vpja",
-        "embed_url": "https://geo.dailymotion.com/player.html?video=xc0vpja",
-        "source_url": "https://www.dailymotion.com/video/xc0vpja",
-        "title": "Animal Rescuer Interrupts Interview To Save A Dog"
-      },
-      "source_fingerprint": "e9c6f7a330548a2cd81f",
-      "category": "Djur",
-      "source_tier_bonus": 4,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "rescue"
-      ],
-      "public_eligible": false
     }
   ]
 }
