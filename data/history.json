@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T19:01:04.198378Z",
-  "last_successful_local_date": "2026-11-29",
-  "last_successful_local_slot": "2026-11-29T12:00",
+  "updated_at": "2026-11-30T03:58:04.719856Z",
+  "last_successful_local_date": "2026-11-30",
+  "last_successful_local_slot": "2026-11-30T00:00",
   "seen_ids": [
     "0054236b2eba1f0a4195",
     "00f8db9c6d9c70836f8e",
@@ -386,6 +386,7 @@
     "606ac8fb55254a3b156a",
     "ee172017962339e221cb",
     "487bee865de79d139ee5",
-    "b22a536d98f6b65d6bb9"
+    "b22a536d98f6b65d6bb9",
+    "c9102bce3d8c2e6d34a2"
   ]
 }

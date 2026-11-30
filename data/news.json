@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-11-29T19:01:04.198378Z",
+  "generated_at": "2026-11-30T03:58:04.719856Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "c9102bce3d8c2e6d34a2"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
@@ -1607,7 +1609,7 @@
       "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
       "source_image_alt": "Little Girl Treats Cicadas Like Pets",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpia",
@@ -1662,6 +1664,35 @@
       }
     },
     {
+      "id": "c9102bce3d8c2e6d34a2",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "source": "NASA News Releases",
+      "language": "en",
+      "published_at": "2026-11-29T20:17:39Z",
+      "source_excerpt": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sund",
+      "agent_summary": "",
+      "source_fingerprint": "cd4ec608b7b50c45d8f4",
+      "source_tier_bonus": 1,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "mission",
+        "science",
+        "success",
+        "technology"
+      ],
+      "public_eligible": false,
+      "user_image": {
+        "url": "/news-images/user/df172a32-b0d0-4403-be55-3af7e11dd200.webp",
+        "alt": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "user_image_id": "df172a32-b0d0-4403-be55-3af7e11dd200",
+        "match_score": 0.2398,
+        "width": 1280,
+        "height": 848
+      }
+    },
+    {
       "id": "b22a536d98f6b65d6bb9",
       "title": "Animal Rescuer Interrupts Interview To Save A Dog",
       "url": "https://www.dailymotion.com/video/xc0vpja",
@@ -1691,33 +1722,6 @@
       "positivity_score": 6,
       "positive_signals": [
         "curated-positive-source",
-        "rescue"
-      ],
-      "public_eligible": false
-    },
-    {
-      "id": "9059cf29b9a387da17b1",
-      "title": "Oregon Zoo shares footage of rescued sea otters playing basketball with pumpkins: 'It plays a critical role in their well-being'",
-      "url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
-      "source": "Good Good Good",
-      "language": "en",
-      "published_at": "2026-10-26T17:08:00Z",
-      "source_excerpt": "Juno, Lincoln, and Uni Sushi are rewarded for their tricks on the “court” with fresh seafood.",
-      "agent_summary": "",
-      "source_fingerprint": "84b2a9f428b6cbcb666b",
-      "source_image_verified": true,
-      "source_image_url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6af4d97765aa363158340e9e_6adf87e6cca8030ef580c93b_6adf87e49806c40109016a31_otters-playing-basketball-halloween-pumpkins-featured.webp",
-      "source_image_alt": "Oregon Zoo shares footage of rescued sea otters playing basketball with pumpkins: 'It plays a critical role in their well-being'",
-      "source_image_credit": "Good Good Good",
-      "source_image_rights_url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
-      "source_image_creator": "Good Good Good",
-      "source_image_source_url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "source_tier_bonus": 2,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "play",
         "rescue"
       ],
       "public_eligible": false
