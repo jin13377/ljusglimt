@@ -1314,6 +1314,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "27c1a072a54bb0673d326c5edc86a903e2c7f93de34a956ffa16f347c0238465"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/d435d95b9ef47a7fb7ed-00699e8c00b7eeab0180-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Årets miljöhjälte inspirerar med konst och förvildar",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "00699e8c00b7eeab0180",
+        "width": 1280,
+        "height": 848,
+        "sha256": "495364edf7125948ce65209151671a768c54a10e06a99126ccfdc0205868a42a",
+        "generated_at": "2026-11-30T23:56:15Z"
       }
     },
     {
