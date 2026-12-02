@@ -285,6 +285,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "e09e7c4da8d116d60e9af34065741a6e55bb650abbe7060fa75854591cd41dc7"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/3885d0ed9fe4c90f390f-eebbd20c5142d3733e5b-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: 12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "eebbd20c5142d3733e5b",
+        "width": 1280,
+        "height": 848,
+        "sha256": "5d8f43a7d533bc79e5d1d3dcaef1a439f90b92b8c676a0983f5ca7a43172ec4e",
+        "generated_at": "2026-12-02T08:30:56Z"
       }
     },
     {
