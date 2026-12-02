@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-11-30T23:55:38.043348Z",
+  "generated_at": "2026-12-02T08:30:34.982177Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "d435d95b9ef47a7fb7ed",
-    "d68338904f224b660724",
-    "317e8bd2c3a3d7e80d90"
+    "3885d0ed9fe4c90f390f",
+    "0a87c4a7524761fce41f",
+    "6d7b2dfc9240034ba6fe"
   ],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Karolinska Institutet",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     }
   ],
   "items": [
@@ -254,6 +250,44 @@
       }
     },
     {
+      "id": "3885d0ed9fe4c90f390f",
+      "title": "12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
+      "url": "https://nyheter.ki.se/12-miljoner-fran-cancerfonden-till-forskning-for-tidigare-upptackt-av-ogoncancer",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-11-30T00:00:00Z",
+      "source_excerpt": "Uvealt melanom är en ovanlig men allvarlig form av ögoncancer där överlevnaden hittills har varit svår att förbättra. Med ett nytt anslag från Cancerfonden ska professor och överläkare Gustav Stålhammar, verksam vid Karolinska Institutet och S:t Eriks Ögonsjukhus, och hans team vidareutveckla en AI-modell och testa den hos optiker och på ögonkliniker runt om i Sverige.",
+      "agent_summary": "",
+      "source_fingerprint": "eebbd20c5142d3733e5b",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "forskning",
+        "upptäckt"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
+        "alt": "12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
+        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
+        "match_score": 0.2432,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/3885d0ed9fe4c90f390f-eebbd20c-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "eebbd20c5142d3733e5b",
+        "width": 1280,
+        "height": 848,
+        "sha256": "e09e7c4da8d116d60e9af34065741a6e55bb650abbe7060fa75854591cd41dc7"
+      }
+    },
+    {
       "id": "d8302f2b5ee80bf25377",
       "title": "Anslag från Hjärt-Lungfonden till forskning vid CLINTEC",
       "url": "https://nyheter.ki.se/anslag-fran-hjart-lungfonden-till-forskning-vid-clintec",
@@ -365,44 +399,6 @@
       ],
       "display_title_sv": "Överraskningen med fosterkattungar gav pojkvännen bästa reaktionen",
       "public_eligible": true
-    },
-    {
-      "id": "695d6fe3cea429dbec9a",
-      "title": "Forte-anslag för att studera kognitiva och fysiska \"SuperAgers\"",
-      "url": "https://nyheter.ki.se/forte-anslag-for-att-studera-kognitiva-och-fysiska-superagers",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-11-25T00:00:00Z",
-      "source_excerpt": "Projektet \"SuperAgers med bevarad kognitiv och fysisk funktion: Kan de ge nya insikter om framgångsrikt åldrande i Sverige?” har beviljats ett treårigt projektbidrag på 4 632 000 SEK från Forte.",
-      "agent_summary": "",
-      "source_fingerprint": "b13bf8a5bc3a2e2ab24c",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 9,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "bevara",
-        "beviljats"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
-        "alt": "Forte-anslag för att studera kognitiva och fysiska \"SuperAgers\"",
-        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
-        "match_score": 0.235,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/695d6fe3cea429dbec9a-b13bf8a5-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "b13bf8a5bc3a2e2ab24c",
-        "width": 1280,
-        "height": 848,
-        "sha256": "b886dbced388a8671cab9976621565c4235f9cfa4b75fe3efa60a564e627323d"
-      }
     },
     {
       "id": "de2c360f06a7d722d63a",
@@ -660,6 +656,80 @@
       }
     },
     {
+      "id": "0a87c4a7524761fce41f",
+      "title": "Från odlingsbädd till samhällsförändring – så får social innovation fäste",
+      "url": "https://socialinnovation.se/nyheter/fran-odlingsbadd-till-samhallsforandring-sa-far-social-innovation-faste",
+      "source": "Mötesplats Social Innovation",
+      "language": "sv",
+      "published_at": "2026-12-01T08:51:10Z",
+      "source_excerpt": "Social innovation kan öppna vägar till arbetslivet. Men för att lyckade projekt ska ge varaktig förändring behöver människor, organisationer och samhällssystem utvecklas tillsammans. Det visar en ny rapport om fyra års arbete med social innovation inom Europeiska socialfonden. Alla EU-länder förväntas till och med 2027 stötta social innovation. I Sverige har hittills 58 projekt beviljats...",
+      "agent_summary": "",
+      "source_fingerprint": "e298a1a989b307059323",
+      "category": "Innovation",
+      "source_tier_bonus": 5,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "beviljats",
+        "innovation"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112.webp",
+        "alt": "Från odlingsbädd till samhällsförändring – så får social innovation fäste",
+        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112",
+        "match_score": 0.2509,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/0a87c4a7524761fce41f-e298a1a9-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "e298a1a989b307059323",
+        "width": 1280,
+        "height": 848,
+        "sha256": "0340286f818b32be45a5fa8ac9a58b9e717e940d6c69a3db6e9498892e4cabc8"
+      }
+    },
+    {
+      "id": "6d7b2dfc9240034ba6fe",
+      "title": "Fem forskare vid OnkPat får anslag från Vetenskapsrådet",
+      "url": "https://nyheter.ki.se/fem-forskare-vid-onkpat-far-anslag-fran-vetenskapsradet",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-01T00:00:00Z",
+      "source_excerpt": "Fem forskare vid institutionen för onkologi-patologi har beviljats sammanlagt drygt 33 miljoner kronor i anslag i två av Vetenskapsrådets utlysningar.",
+      "agent_summary": "",
+      "source_fingerprint": "7f99028961a34a3abcaa",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "beviljats"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
+        "alt": "Fem forskare vid OnkPat får anslag från Vetenskapsrådet",
+        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
+        "match_score": 0.235,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/6d7b2dfc9240034ba6fe-7f990289-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "7f99028961a34a3abcaa",
+        "width": 1280,
+        "height": 848,
+        "sha256": "be5a3db383f16d9a4b1b1dfda4e460f3fe003a8749ee54dc78430fbf0c548e79"
+      }
+    },
+    {
       "id": "5068398a150179e16eea",
       "title": "Så kan omställningen i landsbygdskommuner bli mer rättvis",
       "url": "https://www.extrakt.se/sa-kan-omstallningen-i-landsbygdskommuner-bli-mer-rattvis",
@@ -694,43 +764,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "ff6915b6219cc3ca93dd7ea4b3ea6163f3066b51aacdde4d4d78417ad688301e"
-      }
-    },
-    {
-      "id": "ed2d9004c855d33b8fc6",
-      "title": "Fyraårigt anslag för att studera motion och antitumörimmunitet",
-      "url": "https://nyheter.ki.se/fyraarigt-anslag-for-att-studera-motion-och-antitumorimmunitet",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-11-26T00:00:00Z",
-      "source_excerpt": "Helene Rundqvist vid institutionen för laboratoriemedicin ska leda ett nytt projekt finansierat av World Cancer Research Fund (WCRF), som ska undersöka hur fysisk aktivitet påverkar immuncellers funktion och kan hjälpa immunsystemet att känna igen och angripa cancerceller.",
-      "agent_summary": "",
-      "source_fingerprint": "29d4a5f265d20b6acc75",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "research"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
-        "alt": "Fyraårigt anslag för att studera motion och antitumörimmunitet",
-        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
-        "match_score": 0.2432,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/ed2d9004c855d33b8fc6-29d4a5f2-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "29d4a5f265d20b6acc75",
-        "width": 1280,
-        "height": 848,
-        "sha256": "dc05a201e6d2cb33395746d6173936257a23d0ac1e890b49534810487547cc33"
       }
     },
     {
@@ -1314,53 +1347,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "27c1a072a54bb0673d326c5edc86a903e2c7f93de34a956ffa16f347c0238465"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/d435d95b9ef47a7fb7ed-00699e8c00b7eeab0180-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Årets miljöhjälte inspirerar med konst och förvildar",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "00699e8c00b7eeab0180",
-        "width": 1280,
-        "height": 848,
-        "sha256": "495364edf7125948ce65209151671a768c54a10e06a99126ccfdc0205868a42a",
-        "generated_at": "2026-11-30T23:56:15Z"
-      }
-    },
-    {
-      "id": "6f41491e18ad841fd25e",
-      "title": "Vanlig genvariant kan öka risken för lunginflammation",
-      "url": "https://www.vetenskaphalsa.se/vanlig-genvariant-kan-oka-risken-for-lunginflammation",
-      "source": "Vetenskap & hälsa",
-      "language": "sv",
-      "published_at": "2026-11-11T14:10:22Z",
-      "source_excerpt": "En vanlig genetisk variant kan försämra lungornas försvar mot bakterier och öka risken för lunginflammation. Det visar en ny studie ledd av forskare vid Lunds universitet. Forskarna har också upptäckt en tidigare okänd mekanism för hur immunförsvaret i luftvägarna upptäcker och bekämpar bakterier. Lunginflammation är en vanlig och ibland allvarlig infektion som årligen drabbar 20 […]",
-      "agent_summary": "",
-      "source_fingerprint": "bdd677581c9416a5a42d",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "upptäckt"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112.webp",
-        "alt": "Vanlig genvariant kan öka risken för lunginflammation",
-        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112",
-        "match_score": 0.2432,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/6f41491e18ad841fd25e-bdd67758-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "bdd677581c9416a5a42d",
-        "width": 1280,
-        "height": 848,
-        "sha256": "62ef6459c542678b2ac6f0cbc3086e1c18d71b8fd57f0b1e40f862a02b857ff2"
       }
     },
     {
@@ -1598,7 +1584,7 @@
       "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hN9Ug1h3GLDxc5PQR/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h3GLDxc5PQR/x720",
       "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
@@ -1694,62 +1680,58 @@
       "public_eligible": false
     },
     {
-      "id": "606ac8fb55254a3b156a",
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-      "source": "NASA News Releases",
+      "id": "9059cf29b9a387da17b1",
+      "title": "Oregon Zoo shares footage of rescued sea otters playing basketball with pumpkins: 'It plays a critical role in their well-being'",
+      "url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
+      "source": "Good Good Good",
       "language": "en",
-      "published_at": "2026-11-27T14:22:00Z",
-      "source_excerpt": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human hea",
+      "published_at": "2026-10-26T17:08:00Z",
+      "source_excerpt": "Juno, Lincoln, and Uni Sushi are rewarded for their tricks on the “court” with fresh seafood.",
       "agent_summary": "",
-      "source_fingerprint": "6dcef64b4cbc4574db8a",
-      "source_tier_bonus": 1,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "experiment",
-        "mission",
-        "research",
-        "science"
-      ],
-      "public_eligible": false,
-      "user_image": {
-        "url": "/news-images/user/fb601de5-40fb-41e6-ad59-02bed671c043.webp",
-        "alt": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-        "user_image_id": "fb601de5-40fb-41e6-ad59-02bed671c043",
-        "match_score": 0.2464,
-        "width": 1280,
-        "height": 848
-      }
-    },
-    {
-      "id": "c9102bce3d8c2e6d34a2",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
-      "source": "NASA News Releases",
-      "language": "en",
-      "published_at": "2026-11-29T20:17:39Z",
-      "source_excerpt": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sund",
-      "agent_summary": "",
-      "source_fingerprint": "cd4ec608b7b50c45d8f4",
-      "source_tier_bonus": 1,
+      "source_fingerprint": "84b2a9f428b6cbcb666b",
+      "source_image_verified": true,
+      "source_image_url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6af4d97765aa363158340e9e_6adf87e6cca8030ef580c93b_6adf87e49806c40109016a31_otters-playing-basketball-halloween-pumpkins-featured.webp",
+      "source_image_alt": "Oregon Zoo shares footage of rescued sea otters playing basketball with pumpkins: 'It plays a critical role in their well-being'",
+      "source_image_credit": "Good Good Good",
+      "source_image_rights_url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
+      "source_image_creator": "Good Good Good",
+      "source_image_source_url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "source_tier_bonus": 2,
       "positivity_score": 6,
       "positive_signals": [
         "curated-positive-source",
-        "mission",
-        "science",
-        "success",
-        "technology"
+        "play",
+        "rescue"
       ],
-      "public_eligible": false,
-      "user_image": {
-        "url": "/news-images/user/df172a32-b0d0-4403-be55-3af7e11dd200.webp",
-        "alt": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-        "user_image_id": "df172a32-b0d0-4403-be55-3af7e11dd200",
-        "match_score": 0.2398,
-        "width": 1280,
-        "height": 848
-      }
+      "public_eligible": false
+    },
+    {
+      "id": "1cf350b3106fdd37c06d",
+      "title": "She couldn't afford pet-friendly housing, so she gave up her dog of 10 years. Her community raised $18,000 to reunite them",
+      "url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
+      "source": "Good Good Good",
+      "language": "en",
+      "published_at": "2026-10-07T14:12:00Z",
+      "source_excerpt": "After 23 years of marriage, Lisa Wilson and her dog Eddie had to find a new home. But Hurricane Helene had left the rental market in shambles.",
+      "agent_summary": "",
+      "source_fingerprint": "84b69c00e5ad3fec48ac",
+      "source_image_verified": true,
+      "source_image_url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad6c6a751bcdbde58725e06_6ac65295fb513da952f51586_6ac65294666e636761d49559_north-carolina-housing-woman-reunited-pet-dog-featured.webp",
+      "source_image_alt": "She couldn't afford pet-friendly housing, so she gave up her dog of 10 years. Her community raised $18,000 to reunite them",
+      "source_image_credit": "Good Good Good",
+      "source_image_rights_url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
+      "source_image_creator": "Good Good Good",
+      "source_image_source_url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "source_tier_bonus": 2,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "community",
+        "friend"
+      ],
+      "public_eligible": false
     }
   ]
 }
