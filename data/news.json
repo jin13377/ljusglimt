@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T08:30:34.982177Z",
+  "generated_at": "2026-12-03T13:07:07.267307Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "3885d0ed9fe4c90f390f",
-    "0a87c4a7524761fce41f",
-    "6d7b2dfc9240034ba6fe"
+    "ef80d3d2ff84721abb2d",
+    "aa1bde0d3d1e34bb3f71",
+    "5fdb44cbc0c5bc04f034"
   ],
   "fetch_errors": [
     {
@@ -269,14 +269,6 @@
         "upptäckt"
       ],
       "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
-        "alt": "12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
-        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
-        "match_score": 0.2432,
-        "width": 1280,
-        "height": 848
-      },
       "generated_image": {
         "url": "/news-images/generated/3885d0ed9fe4c90f390f-eebbd20c-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
@@ -334,44 +326,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "fcea0f916113baadcb3c697dbb50aa9d1964f4c4a00c02a818bf590bea9b14fd"
-      }
-    },
-    {
-      "id": "5109cfb193e292e2dd5b",
-      "title": "VR-anslag för forskning om blodbiomarkörer vid Alzheimers sjukdom",
-      "url": "https://nyheter.ki.se/vr-anslag-for-forskning-om-blodbiomarkorer-vid-alzheimers-sjukdom",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-11-06T00:00:00Z",
-      "source_excerpt": "KI-forskaren Giulia Grande har beviljats ett etableringsbidrag från Vetenskapsrådet för att studera blodbaserade biomarkörer för Alzheimers sjukdom. I projektet ska forskarna undersöka om en samlad analys av många proteiner kan förbättra möjligheterna att upptäcka sjukdomen och ge en tydligare bild av hur den utvecklas.",
-      "agent_summary": "",
-      "source_fingerprint": "d2a55580248af67f1b16",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "beviljats",
-        "forskning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
-        "alt": "VR-anslag för forskning om blodbiomarkörer vid Alzheimers sjukdom",
-        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
-        "match_score": 0.2361,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/5109cfb193e292e2dd5b-d2a55580-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "d2a55580248af67f1b16",
-        "width": 1280,
-        "height": 848,
-        "sha256": "5e8276c5310e13f400512d3ffa6d4db1e46bef076d4def32d74b3128cdda6d9f"
       }
     },
     {
@@ -667,6 +621,81 @@
       }
     },
     {
+      "id": "ef80d3d2ff84721abb2d",
+      "title": "58,9 miljoner kronor från Vetenskapsrådet till MedH-forskare - Cloned",
+      "url": "https://nyheter.ki.se/589-miljoner-kronor-fran-vetenskapsradet-till-medh-forskare-cloned",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_excerpt": "I Vetenskapsrådets (VR) senaste utlysning inom medicin och hälsa fördelades anslag om 50 080 000 SEK till 11 forskare vid institutionen för medicin, Huddinge (MedH). En MedH-forskare har även beviljats anslag inom området naturvetenskap och teknikvetenskap och en har beviljats anslag för forskning om antimikrobiell resistens.",
+      "agent_summary": "",
+      "source_fingerprint": "4dce3eddfa33668cced0",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "beviljats",
+        "forskning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
+        "alt": "58,9 miljoner kronor från Vetenskapsrådet till MedH-forskare - Cloned",
+        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
+        "match_score": 0.2432,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/ef80d3d2ff84721abb2d-4dce3edd-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "4dce3eddfa33668cced0",
+        "width": 1280,
+        "height": 848,
+        "sha256": "890e7fc855300dcdfd5b046c2bd1e1a84ac8bc23431a21bb74b96e903887aa9e"
+      }
+    },
+    {
+      "id": "aa1bde0d3d1e34bb3f71",
+      "title": "Bidrag från Vetenskapsrådet till forskning om vaccin och genredigering",
+      "url": "https://nyheter.ki.se/bidrag-fran-vetenskapsradet-till-forskning-om-vaccin-och-genredigering",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source_excerpt": "Matti Sällberg och Peter Bergman vid institutionen för laboratoriemedicin har beviljats forskningsbidrag från Vetenskapsrådet. Bidragen går till forskning om vaccin mot virus med pandemipotential respektive genredigering vid primära immunbristsjukdomar.",
+      "agent_summary": "",
+      "source_fingerprint": "9ada8bb56db90e5a7ab9",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "beviljats",
+        "forskning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
+        "alt": "Bidrag från Vetenskapsrådet till forskning om vaccin och genredigering",
+        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
+        "match_score": 0.2361,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/aa1bde0d3d1e34bb3f71-9ada8bb5-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "9ada8bb56db90e5a7ab9",
+        "width": 1280,
+        "height": 848,
+        "sha256": "ed6088c965c9e6678d991d9624201f237c0347660d8b2a7bf80913ed8067e6bb"
+      }
+    },
+    {
       "id": "0a87c4a7524761fce41f",
       "title": "Från odlingsbädd till samhällsförändring – så får social innovation fäste",
       "url": "https://socialinnovation.se/nyheter/fran-odlingsbadd-till-samhallsforandring-sa-far-social-innovation-faste",
@@ -701,43 +730,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "0340286f818b32be45a5fa8ac9a58b9e717e940d6c69a3db6e9498892e4cabc8"
-      }
-    },
-    {
-      "id": "6d7b2dfc9240034ba6fe",
-      "title": "Fem forskare vid OnkPat får anslag från Vetenskapsrådet",
-      "url": "https://nyheter.ki.se/fem-forskare-vid-onkpat-far-anslag-fran-vetenskapsradet",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-01T00:00:00Z",
-      "source_excerpt": "Fem forskare vid institutionen för onkologi-patologi har beviljats sammanlagt drygt 33 miljoner kronor i anslag i två av Vetenskapsrådets utlysningar.",
-      "agent_summary": "",
-      "source_fingerprint": "7f99028961a34a3abcaa",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "beviljats"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
-        "alt": "Fem forskare vid OnkPat får anslag från Vetenskapsrådet",
-        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
-        "match_score": 0.235,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/6d7b2dfc9240034ba6fe-7f990289-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "7f99028961a34a3abcaa",
-        "width": 1280,
-        "height": 848,
-        "sha256": "be5a3db383f16d9a4b1b1dfda4e460f3fe003a8749ee54dc78430fbf0c548e79"
       }
     },
     {
@@ -1142,6 +1134,34 @@
       "public_eligible": true
     },
     {
+      "id": "5fdb44cbc0c5bc04f034",
+      "title": "Ny kemisk metod gör trä starkt, flexibelt och genomskinligt",
+      "url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
+      "source": "Forskning.se",
+      "language": "sv",
+      "published_at": "2026-12-03T11:37:45Z",
+      "source_excerpt": "Forskare vid Linköpings universitet har utvecklat en ny Metod är det sätt forskarna använder för att samla in, undersöka eller tolka sitt material för att kunna besvara en ... Läs mer \" href=\"https://forskning.se/ordlista/metod/\" data-mobile-support=\"0\" data-gt-translate-attributes='[{\"attribute\":\"data-cmtooltip\", \"format\":\"html\"}]' tabindex='0' role='link'>metod som på kemisk väg gör trä tätare o",
+      "agent_summary": "",
+      "source_fingerprint": "f22ce39062dc1de309c8",
+      "source_image_verified": true,
+      "source_image_url": "https://forskning.se/app/uploads/2026/12/tra-material-kemi-1024x576.jpg",
+      "source_image_alt": "Ny kemisk metod gör trä starkt, flexibelt och genomskinligt",
+      "source_image_credit": "Forskning.se",
+      "source_image_rights_url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
+      "source_image_creator": "Forskning.se",
+      "source_image_source_url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "category": "Vetenskap",
+      "source_tier_bonus": 5,
+      "positivity_score": 7,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning",
+        "ny metod"
+      ],
+      "public_eligible": true
+    },
+    {
       "id": "826f5f0d0ec03755e570",
       "title": "Två blev fem – om nya grupper av diabetes",
       "url": "https://www.vetenskaphalsa.se/tva-blev-fem-om-nya-grupper-av-diabetes",
@@ -1323,42 +1343,6 @@
       ],
       "display_title_sv": "Pojkvännen fick den bästa alla hjärtans dag-presenten",
       "public_eligible": true
-    },
-    {
-      "id": "d435d95b9ef47a7fb7ed",
-      "title": "Årets miljöhjälte inspirerar med konst och förvildar",
-      "url": "https://www.natursidan.se/nyheter/arets-miljohjalte-inspirerar-med-konst-och-forvildar",
-      "source": "Natursidan",
-      "language": "sv",
-      "published_at": "2026-11-27T07:29:16Z",
-      "source_excerpt": "Maria ”Vildhjärta” Westerberg har utsetts till Årets Miljöhjälte 2026 av WWF. Hon får utmärkelsen för sitt engagemang att bevara skogen – både genom sin konst och i praktiskt arbete öka den biologiska mångfalden.",
-      "agent_summary": "",
-      "source_fingerprint": "00699e8c00b7eeab0180",
-      "category": "Natur",
-      "source_tier_bonus": 5,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "bevara"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/4412043e-894c-4672-8414-e2bae48bf2da.webp",
-        "alt": "Årets miljöhjälte inspirerar med konst och förvildar",
-        "user_image_id": "4412043e-894c-4672-8414-e2bae48bf2da",
-        "match_score": 0.2894,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/d435d95b9ef47a7fb7ed-00699e8c-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "00699e8c00b7eeab0180",
-        "width": 1280,
-        "height": 848,
-        "sha256": "27c1a072a54bb0673d326c5edc86a903e2c7f93de34a956ffa16f347c0238465"
-      }
     },
     {
       "id": "56c225a54e232fce1fea",
@@ -1595,7 +1579,7 @@
       "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h3GLDxc5PQR/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
       "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
@@ -1630,7 +1614,7 @@
       "source_excerpt": "Roberta might have found her ideal man in Archie, her cat. From cuddles to companionship, Dodo editor Valentina makes the case for why cats might actually be better boyfriends, with six very compelling (and totally unbiased) reasons.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
       "source_image_alt": "6 Reasons A Cat Is Better Than A Boyfriend",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lla",
@@ -1665,7 +1649,7 @@
       "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
       "source_image_alt": "Little Girl Treats Cicadas Like Pets",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpia",
