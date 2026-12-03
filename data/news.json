@@ -656,6 +656,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "890e7fc855300dcdfd5b046c2bd1e1a84ac8bc23431a21bb74b96e903887aa9e"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/ef80d3d2ff84721abb2d-4dce3eddfa33668cced0-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: 58,9 miljoner kronor från Vetenskapsrådet till MedH-forskare - Cloned",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "4dce3eddfa33668cced0",
+        "width": 1280,
+        "height": 848,
+        "sha256": "4c054a38fb41605e8b450dfabd276a54b968483afc14e470723a6aa5d8021d99",
+        "generated_at": "2026-12-03T13:07:38Z"
       }
     },
     {
