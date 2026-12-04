@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T13:07:07.267307Z",
+  "generated_at": "2026-12-04T11:26:44.745149Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "ef80d3d2ff84721abb2d",
-    "aa1bde0d3d1e34bb3f71",
-    "5fdb44cbc0c5bc04f034"
+    "7949595536007dd780a9",
+    "8f9b40ee4f8058308ddd",
+    "7ba013d06f9ab0825853"
   ],
   "fetch_errors": [
     {
@@ -250,6 +250,44 @@
       }
     },
     {
+      "id": "7949595536007dd780a9",
+      "title": "Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
+      "url": "https://nyheter.ki.se/historisk-forskningssatsning-ki-far-leda-tva-excellenskluster-for-framtidens-medicin",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_excerpt": "Karolinska Institutet får en central roll i en av Sveriges största satsningar på forskning och innovation. När Vetenskapsrådet och Vinnova för första gången beviljar medel till excellenskluster för banbrytande teknik får KI ansvar för att leda två av fem utvalda kluster. Tillsammans tilldelas de två inledningsvis drygt 814 miljoner kronor för forskning som kan bana väg för nya vacciner och mer trä",
+      "agent_summary": "",
+      "source_fingerprint": "0b618b5be3c579643f68",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning",
+        "innovation",
+        "satsning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
+        "alt": "Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
+        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
+        "match_score": 0.2432,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/7949595536007dd780a9-0b618b5b-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "0b618b5be3c579643f68",
+        "width": 1280,
+        "height": 848,
+        "sha256": "a26cb929ca51000e60ba5f0494c9ddb7012b91b3c1cb8c600a7427b3e3da1b3e"
+      }
+    },
+    {
       "id": "3885d0ed9fe4c90f390f",
       "title": "12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
       "url": "https://nyheter.ki.se/12-miljoner-fran-cancerfonden-till-forskning-for-tidigare-upptackt-av-ogoncancer",
@@ -364,6 +402,43 @@
       ],
       "display_title_sv": "Överraskningen med fosterkattungar gav pojkvännen bästa reaktionen",
       "public_eligible": true
+    },
+    {
+      "id": "8f9b40ee4f8058308ddd",
+      "title": "Cancerfonden ger anslag till forskning om individanpassad livsstil efter bröstcancer",
+      "url": "https://nyheter.ki.se/cancerfonden-ger-anslag-till-forskning-om-individanpassad-livsstil-efter-brostcancer",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-04T00:00:00Z",
+      "source_excerpt": "Tre miljoner kronor till Poorna Anandavadivelan vid avdelningen för omvårdnad.",
+      "agent_summary": "",
+      "source_fingerprint": "124145dd45079f5b29f6",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 9,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "forskning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
+        "alt": "Cancerfonden ger anslag till forskning om individanpassad livsstil efter bröstcancer",
+        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
+        "match_score": 0.2361,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/8f9b40ee4f8058308ddd-124145dd-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "124145dd45079f5b29f6",
+        "width": 1280,
+        "height": 848,
+        "sha256": "93d1f3bcd00ef1d29507cb3331169f454bfa3a48076e82d95fe14919dd1f5f2d"
+      }
     },
     {
       "id": "de2c360f06a7d722d63a",
@@ -618,92 +693,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "0dcea29ea3823c2e1e01956db60a895cc61519ebcb77512c669cc093a50bdce4"
-      }
-    },
-    {
-      "id": "ef80d3d2ff84721abb2d",
-      "title": "58,9 miljoner kronor från Vetenskapsrådet till MedH-forskare - Cloned",
-      "url": "https://nyheter.ki.se/589-miljoner-kronor-fran-vetenskapsradet-till-medh-forskare-cloned",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_excerpt": "I Vetenskapsrådets (VR) senaste utlysning inom medicin och hälsa fördelades anslag om 50 080 000 SEK till 11 forskare vid institutionen för medicin, Huddinge (MedH). En MedH-forskare har även beviljats anslag inom området naturvetenskap och teknikvetenskap och en har beviljats anslag för forskning om antimikrobiell resistens.",
-      "agent_summary": "",
-      "source_fingerprint": "4dce3eddfa33668cced0",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "beviljats",
-        "forskning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
-        "alt": "58,9 miljoner kronor från Vetenskapsrådet till MedH-forskare - Cloned",
-        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
-        "match_score": 0.2432,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/ef80d3d2ff84721abb2d-4dce3edd-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "4dce3eddfa33668cced0",
-        "width": 1280,
-        "height": 848,
-        "sha256": "890e7fc855300dcdfd5b046c2bd1e1a84ac8bc23431a21bb74b96e903887aa9e"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/ef80d3d2ff84721abb2d-4dce3eddfa33668cced0-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: 58,9 miljoner kronor från Vetenskapsrådet till MedH-forskare - Cloned",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "4dce3eddfa33668cced0",
-        "width": 1280,
-        "height": 848,
-        "sha256": "4c054a38fb41605e8b450dfabd276a54b968483afc14e470723a6aa5d8021d99",
-        "generated_at": "2026-12-03T13:07:38Z"
-      }
-    },
-    {
-      "id": "aa1bde0d3d1e34bb3f71",
-      "title": "Bidrag från Vetenskapsrådet till forskning om vaccin och genredigering",
-      "url": "https://nyheter.ki.se/bidrag-fran-vetenskapsradet-till-forskning-om-vaccin-och-genredigering",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-02T00:00:00Z",
-      "source_excerpt": "Matti Sällberg och Peter Bergman vid institutionen för laboratoriemedicin har beviljats forskningsbidrag från Vetenskapsrådet. Bidragen går till forskning om vaccin mot virus med pandemipotential respektive genredigering vid primära immunbristsjukdomar.",
-      "agent_summary": "",
-      "source_fingerprint": "9ada8bb56db90e5a7ab9",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "beviljats",
-        "forskning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
-        "alt": "Bidrag från Vetenskapsrådet till forskning om vaccin och genredigering",
-        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
-        "match_score": 0.2361,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/aa1bde0d3d1e34bb3f71-9ada8bb5-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "9ada8bb56db90e5a7ab9",
-        "width": 1280,
-        "height": 848,
-        "sha256": "ed6088c965c9e6678d991d9624201f237c0347660d8b2a7bf80913ed8067e6bb"
       }
     },
     {
@@ -1581,6 +1570,34 @@
       }
     },
     {
+      "id": "7ba013d06f9ab0825853",
+      "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+      "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+      "source": "Good Good Good",
+      "language": "en",
+      "published_at": "2026-12-03T21:02:00Z",
+      "source_excerpt": "On November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.",
+      "agent_summary": "",
+      "source_fingerprint": "b57d57dd48ef1a40497e",
+      "source_image_verified": true,
+      "source_image_url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b11ce9616ddb428f40fcebc_6b11ce95e2e8e65d2720425f_rare-muscular-dystrophy-breakthrough-treatment-woods-featured-4.webp",
+      "source_image_alt": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+      "source_image_credit": "Good Good Good",
+      "source_image_rights_url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+      "source_image_creator": "Good Good Good",
+      "source_image_source_url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "source_tier_bonus": 2,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "hope",
+        "treat",
+        "treatment"
+      ],
+      "public_eligible": false
+    },
+    {
       "id": "d68338904f224b660724",
       "title": "Kitten Clings To Branch That Could Snap At Any Moment",
       "url": "https://www.dailymotion.com/video/xc14lnu",
@@ -1625,7 +1642,7 @@
       "source_excerpt": "Roberta might have found her ideal man in Archie, her cat. From cuddles to companionship, Dodo editor Valentina makes the case for why cats might actually be better boyfriends, with six very compelling (and totally unbiased) reasons.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
       "source_image_alt": "6 Reasons A Cat Is Better Than A Boyfriend",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lla",
@@ -1709,33 +1726,6 @@
         "curated-positive-source",
         "play",
         "rescue"
-      ],
-      "public_eligible": false
-    },
-    {
-      "id": "1cf350b3106fdd37c06d",
-      "title": "She couldn't afford pet-friendly housing, so she gave up her dog of 10 years. Her community raised $18,000 to reunite them",
-      "url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
-      "source": "Good Good Good",
-      "language": "en",
-      "published_at": "2026-10-07T14:12:00Z",
-      "source_excerpt": "After 23 years of marriage, Lisa Wilson and her dog Eddie had to find a new home. But Hurricane Helene had left the rental market in shambles.",
-      "agent_summary": "",
-      "source_fingerprint": "84b69c00e5ad3fec48ac",
-      "source_image_verified": true,
-      "source_image_url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad6c6a751bcdbde58725e06_6ac65295fb513da952f51586_6ac65294666e636761d49559_north-carolina-housing-woman-reunited-pet-dog-featured.webp",
-      "source_image_alt": "She couldn't afford pet-friendly housing, so she gave up her dog of 10 years. Her community raised $18,000 to reunite them",
-      "source_image_credit": "Good Good Good",
-      "source_image_rights_url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
-      "source_image_creator": "Good Good Good",
-      "source_image_source_url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "source_tier_bonus": 2,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "community",
-        "friend"
       ],
       "public_eligible": false
     }
