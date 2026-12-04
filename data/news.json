@@ -285,6 +285,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "a26cb929ca51000e60ba5f0494c9ddb7012b91b3c1cb8c600a7427b3e3da1b3e"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/7949595536007dd780a9-0b618b5be3c579643f68-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "0b618b5be3c579643f68",
+        "width": 1280,
+        "height": 848,
+        "sha256": "3ad2a2aba228e8fc5ba4193f4f5ff92aa2513a8d34611635aba961b41ed4c235",
+        "generated_at": "2026-12-04T11:27:10Z"
       }
     },
     {
