@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T04:05:23.733721Z",
+  "generated_at": "2026-12-05T19:06:52.685571Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "a0710df519979b09ad51"
+    "1733eaa4f5f5cef37742"
   ],
   "fetch_errors": [
     {
@@ -1132,6 +1132,42 @@
       "public_eligible": true
     },
     {
+      "id": "1733eaa4f5f5cef37742",
+      "title": "Krönika: Flockdjur som behöver känna hopp",
+      "url": "https://www.natursidan.se/nyheter/kronika-flockdjur-som-behover-kanna-hopp",
+      "source": "Natursidan",
+      "language": "sv",
+      "published_at": "2026-12-05T17:21:09Z",
+      "source_excerpt": "Vi är nog många som känner att det är tungt nu. Men glöm inte att se dig omkring efter likasinnade och kom ihåg att det går att göra viktiga insatser oavsett styre.",
+      "agent_summary": "",
+      "source_fingerprint": "6456020d31264beeaaa3",
+      "category": "Natur",
+      "source_tier_bonus": 5,
+      "positivity_score": 7,
+      "positive_signals": [
+        "curated-positive-source",
+        "hopp"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/4412043e-894c-4672-8414-e2bae48bf2da.webp",
+        "alt": "Krönika: Flockdjur som behöver känna hopp",
+        "user_image_id": "4412043e-894c-4672-8414-e2bae48bf2da",
+        "match_score": 0.2894,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/1733eaa4f5f5cef37742-6456020d-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "6456020d31264beeaaa3",
+        "width": 1280,
+        "height": 848,
+        "sha256": "98e7e73b488f3b579da22bee45e1f28c6b467ab30876704403a05ee991ac48f9"
+      }
+    },
+    {
       "id": "5fdb44cbc0c5bc04f034",
       "title": "Ny kemisk metod gör trä starkt, flexibelt och genomskinligt",
       "url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
@@ -1268,42 +1304,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "90323e6c1b40f368f2b7379ff1515d5e6322be4f9333a6c29cdc59dec9863d04"
-      }
-    },
-    {
-      "id": "6f09d8e7c7972731c9a2",
-      "title": "Olga Kordas i styrelsen för nytt spanskt klimatinitiativ",
-      "url": "https://viablecities.se/olga-kordas-i-styrelsen-for-nytt-spanskt-klimatinitiativ",
-      "source": "Viable Cities",
-      "language": "sv",
-      "published_at": "2026-11-09T08:37:08Z",
-      "source_excerpt": "Viable Cities programchef Olga Kordas tar plats i styrelsen för nystartade ARRELS-CDTI Chair i Valencia, Spanien. Initiativet samlar många aktörer och ska stärka kommuners kapacitet att förutse och hantera klimatrisker. Inlägget Olga Kordas i styrelsen för nytt spanskt klimatinitiativ dök först upp på Viable Cities .",
-      "agent_summary": "",
-      "source_fingerprint": "9cad69a4068010380f51",
-      "category": "Samhälle",
-      "source_tier_bonus": 5,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "initiativ"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/c17a6275-7192-431b-a468-a375743e3913-1.webp",
-        "alt": "Olga Kordas i styrelsen för nytt spanskt klimatinitiativ",
-        "user_image_id": "c17a6275-7192-431b-a468-a375743e3913-1",
-        "match_score": 0.2425,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/6f09d8e7c7972731c9a2-9cad69a4-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "9cad69a4068010380f51",
-        "width": 1280,
-        "height": 848,
-        "sha256": "d7821dcfaafc2b2574f5c88bb7ebd3f4e20a28876c306c3f91f7215808151460"
       }
     },
     {
@@ -1605,7 +1605,7 @@
       "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
       "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
@@ -1640,7 +1640,7 @@
       "source_excerpt": "Roberta might have found her ideal man in Archie, her cat. From cuddles to companionship, Dodo editor Valentina makes the case for why cats might actually be better boyfriends, with six very compelling (and totally unbiased) reasons.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
       "source_image_alt": "6 Reasons A Cat Is Better Than A Boyfriend",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lla",
