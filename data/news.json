@@ -1,11 +1,9 @@
 {
-  "generated_at": "2026-12-04T11:26:44.745149Z",
+  "generated_at": "2026-12-05T04:05:23.733721Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "7949595536007dd780a9",
-    "8f9b40ee4f8058308ddd",
-    "7ba013d06f9ab0825853"
+    "a0710df519979b09ad51"
   ],
   "fetch_errors": [
     {
@@ -285,17 +283,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "a26cb929ca51000e60ba5f0494c9ddb7012b91b3c1cb8c600a7427b3e3da1b3e"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/7949595536007dd780a9-0b618b5be3c579643f68-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "0b618b5be3c579643f68",
-        "width": 1280,
-        "height": 848,
-        "sha256": "3ad2a2aba228e8fc5ba4193f4f5ff92aa2513a8d34611635aba961b41ed4c235",
-        "generated_at": "2026-12-04T11:27:10Z"
       }
     },
     {
@@ -1618,7 +1605,7 @@
       "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
       "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
@@ -1688,7 +1675,7 @@
       "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
       "source_image_alt": "Little Girl Treats Cicadas Like Pets",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpia",
@@ -1714,31 +1701,32 @@
       "public_eligible": false
     },
     {
-      "id": "9059cf29b9a387da17b1",
-      "title": "Oregon Zoo shares footage of rescued sea otters playing basketball with pumpkins: 'It plays a critical role in their well-being'",
-      "url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
-      "source": "Good Good Good",
+      "id": "a0710df519979b09ad51",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+      "source": "NASA News Releases",
       "language": "en",
-      "published_at": "2026-10-26T17:08:00Z",
-      "source_excerpt": "Juno, Lincoln, and Uni Sushi are rewarded for their tricks on the “court” with fresh seafood.",
+      "published_at": "2026-12-04T15:01:22Z",
+      "source_excerpt": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
       "agent_summary": "",
-      "source_fingerprint": "84b2a9f428b6cbcb666b",
-      "source_image_verified": true,
-      "source_image_url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6af4d97765aa363158340e9e_6adf87e6cca8030ef580c93b_6adf87e49806c40109016a31_otters-playing-basketball-halloween-pumpkins-featured.webp",
-      "source_image_alt": "Oregon Zoo shares footage of rescued sea otters playing basketball with pumpkins: 'It plays a critical role in their well-being'",
-      "source_image_credit": "Good Good Good",
-      "source_image_rights_url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
-      "source_image_creator": "Good Good Good",
-      "source_image_source_url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "source_tier_bonus": 2,
+      "source_fingerprint": "cc0d6ea4eb998777a883",
+      "source_tier_bonus": 1,
       "positivity_score": 6,
       "positive_signals": [
         "curated-positive-source",
-        "play",
-        "rescue"
+        "mission",
+        "success",
+        "volunteer"
       ],
-      "public_eligible": false
+      "public_eligible": false,
+      "user_image": {
+        "url": "/news-images/user/fb601de5-40fb-41e6-ad59-02bed671c043.webp",
+        "alt": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+        "user_image_id": "fb601de5-40fb-41e6-ad59-02bed671c043",
+        "match_score": 0.2464,
+        "width": 1280,
+        "height": 848
+      }
     }
   ]
 }
