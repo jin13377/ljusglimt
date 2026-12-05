@@ -1165,6 +1165,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "98e7e73b488f3b579da22bee45e1f28c6b467ab30876704403a05ee991ac48f9"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/1733eaa4f5f5cef37742-6456020d31264beeaaa3-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Krönika: Flockdjur som behöver känna hopp",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "6456020d31264beeaaa3",
+        "width": 1280,
+        "height": 848,
+        "sha256": "cdba0bc8835adc011befba167fa4d429de32edfc07f9a3c4caea9a6d8ff0be1c",
+        "generated_at": "2026-12-05T19:07:23Z"
       }
     },
     {
