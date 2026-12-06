@@ -1638,6 +1638,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "77b3b5df0cd120a1a1b21315a4b0fa795679f662d718655494533b4198250b63"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/3c541946c45cdd80b76c-bc1ecc35bbd436a93cae-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "bc1ecc35bbd436a93cae",
+        "width": 1280,
+        "height": 848,
+        "sha256": "0746edcb007bf11b8a1271feba05223a3f51b4ba6fdc6b9ec167c8accbb538e3",
+        "generated_at": "2026-12-06T03:42:40Z"
       }
     },
     {
