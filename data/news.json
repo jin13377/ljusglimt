@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-05T19:06:52.685571Z",
+  "generated_at": "2026-12-06T03:42:12.237284Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "1733eaa4f5f5cef37742",
-    "6be7391aeec7d5df03f1",
-    "3c541946c45cdd80b76c"
+    "3c541946c45cdd80b76c",
+    "6be7391aeec7d5df03f1"
   ],
   "fetch_errors": [
     {
@@ -1167,17 +1166,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "98e7e73b488f3b579da22bee45e1f28c6b467ab30876704403a05ee991ac48f9"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/1733eaa4f5f5cef37742-6456020d31264beeaaa3-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Krönika: Flockdjur som behöver känna hopp",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "6456020d31264beeaaa3",
-        "width": 1280,
-        "height": 848,
-        "sha256": "cdba0bc8835adc011befba167fa4d429de32edfc07f9a3c4caea9a6d8ff0be1c",
-        "generated_at": "2026-12-05T19:07:23Z"
       }
     },
     {
@@ -1244,6 +1232,42 @@
         "height": 848,
         "sha256": "fb958692c01f41fb9c9bffbe1a88dd2df271f8998aa54e98ce986c598fd3a7b9"
       }
+    },
+    {
+      "id": "487bee865de79d139ee5",
+      "title": "Little Girl Treats Cicadas Like Pets",
+      "url": "https://www.dailymotion.com/video/xc0vpia",
+      "source": "The Dodo",
+      "language": "en",
+      "published_at": "2026-11-28T22:48:53Z",
+      "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
+      "agent_summary": "En flicka ordnar kalas för cikador och tar med dem på utflykter. En av insekterna fick till och med följa med till tandläkaren, berättar The Dodo.",
+      "source_image_verified": true,
+      "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
+      "source_image_alt": "Little Girl Treats Cicadas Like Pets",
+      "source_image_credit": "The Dodo",
+      "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpia",
+      "source_image_creator": "The Dodo",
+      "source_image_source_url": "https://www.dailymotion.com/video/xc0vpia",
+      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
+      "source_video": {
+        "provider": "dailymotion",
+        "video_id": "xc0vpia",
+        "embed_url": "https://geo.dailymotion.com/player.html?video=xc0vpia",
+        "source_url": "https://www.dailymotion.com/video/xc0vpia",
+        "title": "Little Girl Treats Cicadas Like Pets"
+      },
+      "source_fingerprint": "ae08c47cc19478b7eca6",
+      "category": "Djur",
+      "source_tier_bonus": 4,
+      "positivity_score": 7,
+      "positive_signals": [
+        "curated-positive-source",
+        "friend",
+        "treat"
+      ],
+      "display_title_sv": "Hon ordnar födelsedagskalas för sina cikador",
+      "public_eligible": true
     },
     {
       "id": "d65a7337da3898d60b09",
@@ -1581,6 +1605,79 @@
       }
     },
     {
+      "id": "3c541946c45cdd80b76c",
+      "title": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
+      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents",
+      "source": "Good News Network",
+      "language": "en",
+      "published_at": "2026-12-04T12:30:17Z",
+      "source_excerpt": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots. Planted and maintained by volunteers with the Common Orchard Project, the sites grow everything from the more familiar apples, peaches, and pears, to less familiar […] The post Cincinnati Urban Orchards Are Producing Thous",
+      "agent_summary": "Små fruktodlingar på allmänna ytor och tidigare tomma lotter i Cincinnati ger frukt som invånare får plocka gratis. Volontärer hjälper till att plantera och sköta odlingarna.",
+      "source_fingerprint": "bc1ecc35bbd436a93cae",
+      "source_tier_bonus": 2,
+      "positivity_score": 3,
+      "positive_signals": [
+        "curated-positive-source",
+        "volunteer"
+      ],
+      "display_title_sv": "Stadsodlingar i Cincinnati ger gratis frukt",
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/fb601de5-40fb-41e6-ad59-02bed671c043.webp",
+        "alt": "Stadsodlingar i Cincinnati ger gratis frukt",
+        "user_image_id": "fb601de5-40fb-41e6-ad59-02bed671c043",
+        "match_score": 0.2464,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/3c541946c45cdd80b76c-bc1ecc35-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "bc1ecc35bbd436a93cae",
+        "width": 1280,
+        "height": 848,
+        "sha256": "77b3b5df0cd120a1a1b21315a4b0fa795679f662d718655494533b4198250b63"
+      }
+    },
+    {
+      "id": "6be7391aeec7d5df03f1",
+      "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
+      "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+      "source": "Good News Network – djur",
+      "language": "en",
+      "published_at": "2026-11-30T19:16:36Z",
+      "source_excerpt": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy academic gown with gold trim. The university created a special “Dogtor of Education” certificate for the black Lurcher (a mix between a sighthound like a […] The post Service Dog Receives ‘Dogtorate,’ for Helping Owner Th",
+      "agent_summary": "När Jan Hanson tog emot sin doktorsexamen vid York St John University gick assistanshunden McGee bredvid henne i matchande akademisk dräkt. Universitetet uppmärksammade också hundens roll med en egen utmärkelse.",
+      "source_fingerprint": "d4038c9a1458a9f00de5",
+      "category": "Djur",
+      "source_tier_bonus": 2,
+      "positivity_score": 3,
+      "positive_signals": [
+        "curated-positive-source",
+        "education"
+      ],
+      "display_title_sv": "Assistanshunden McGee fick en egen hedersutmärkelse på examensdagen",
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/f8d9eeb1-5f03-48f3-b48c-2dda9e298a1b.webp",
+        "alt": "Assistanshunden McGee fick en egen hedersutmärkelse på examensdagen",
+        "user_image_id": "f8d9eeb1-5f03-48f3-b48c-2dda9e298a1b",
+        "match_score": 0.258,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/6be7391aeec7d5df03f1-d4038c9a-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "d4038c9a1458a9f00de5",
+        "width": 1280,
+        "height": 848,
+        "sha256": "c16af98ec72c6815bfe100bffc69be24b7c77fe70da8ee39118552b241a03d4c"
+      }
+    },
+    {
       "id": "7ba013d06f9ab0825853",
       "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
       "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
@@ -1618,7 +1715,7 @@
       "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
       "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
@@ -1642,81 +1739,6 @@
         "rescue"
       ],
       "public_eligible": false
-    },
-    {
-      "id": "487bee865de79d139ee5",
-      "title": "Little Girl Treats Cicadas Like Pets",
-      "url": "https://www.dailymotion.com/video/xc0vpia",
-      "source": "The Dodo",
-      "language": "en",
-      "published_at": "2026-11-28T22:48:53Z",
-      "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
-      "agent_summary": "En flicka ordnar kalas för cikador och tar med dem på utflykter. En av insekterna fick till och med följa med till tandläkaren, berättar The Dodo.",
-      "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
-      "source_image_alt": "Little Girl Treats Cicadas Like Pets",
-      "source_image_credit": "The Dodo",
-      "source_image_rights_url": "https://www.dailymotion.com/video/xc0vpia",
-      "source_image_creator": "The Dodo",
-      "source_image_source_url": "https://www.dailymotion.com/video/xc0vpia",
-      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
-      "source_video": {
-        "provider": "dailymotion",
-        "video_id": "xc0vpia",
-        "embed_url": "https://geo.dailymotion.com/player.html?video=xc0vpia",
-        "source_url": "https://www.dailymotion.com/video/xc0vpia",
-        "title": "Little Girl Treats Cicadas Like Pets"
-      },
-      "source_fingerprint": "ae08c47cc19478b7eca6",
-      "category": "Djur",
-      "source_tier_bonus": 4,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "friend",
-        "treat"
-      ],
-      "public_eligible": true,
-      "display_title_sv": "Hon ordnar födelsedagskalas för sina cikador"
-    },
-    {
-      "id": "6be7391aeec7d5df03f1",
-      "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
-      "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
-      "source": "Good News Network – djur",
-      "language": "en",
-      "published_at": "2026-11-30T19:16:36Z",
-      "source_excerpt": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy academic gown with gold trim. The university created a special “Dogtor of Education” certificate for the black Lurcher (a mix between a sighthound like a […] The post Service Dog Receives ‘Dogtorate,’ for Helping Owner Th",
-      "agent_summary": "När Jan Hanson tog emot sin doktorsexamen vid York St John University gick assistanshunden McGee bredvid henne i matchande akademisk dräkt. Universitetet uppmärksammade också hundens roll med en egen utmärkelse.",
-      "source_fingerprint": "d4038c9a1458a9f00de5",
-      "source_tier_bonus": 2,
-      "display_title_sv": "Assistanshunden McGee fick en egen hedersutmärkelse på examensdagen",
-      "positivity_score": 3,
-      "positive_signals": [
-        "curated-positive-source",
-        "education"
-      ],
-      "public_eligible": true,
-      "category": "Djur"
-    },
-    {
-      "id": "3c541946c45cdd80b76c",
-      "title": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
-      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents",
-      "source": "Good News Network",
-      "language": "en",
-      "published_at": "2026-12-04T12:30:17Z",
-      "source_excerpt": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots. Planted and maintained by volunteers with the Common Orchard Project, the sites grow everything from the more familiar apples, peaches, and pears, to less familiar […] The post Cincinnati Urban Orchards Are Producing Thous",
-      "agent_summary": "Små fruktodlingar på allmänna ytor och tidigare tomma lotter i Cincinnati ger frukt som invånare får plocka gratis. Volontärer hjälper till att plantera och sköta odlingarna.",
-      "source_fingerprint": "bc1ecc35bbd436a93cae",
-      "source_tier_bonus": 2,
-      "display_title_sv": "Stadsodlingar i Cincinnati ger gratis frukt",
-      "positivity_score": 3,
-      "positive_signals": [
-        "curated-positive-source",
-        "volunteer"
-      ],
-      "public_eligible": true
     }
   ]
 }
