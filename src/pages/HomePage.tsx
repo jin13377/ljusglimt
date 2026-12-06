@@ -4,7 +4,7 @@ import { NewsCard, OriginBadge } from '../components/NewsCard'
 import { NewsletterForm } from '../components/NewsletterForm'
 import { NewsVisual } from '../components/NewsVisual'
 import { useSaved } from '../contexts/SavedContext'
-import { formatDate, selectDailyHero, selectFetchedHighlights, selectWorldHighlights } from '../lib/news'
+import { formatDate, getFeedFreshness, selectDailyHero, selectFetchedHighlights, selectWorldHighlights } from '../lib/news'
 import { useNews } from '../lib/useNews'
 import type { NewsArticle } from '../types'
 
@@ -15,6 +15,7 @@ export function HomePage() {
   const demos = data.articles.filter((item) => item.origin === 'demo')
   const fetched = data.articles.filter((item) => item.origin === 'fetched')
   const hero = selectDailyHero(data.articles)
+  const freshness = getFeedFreshness(data.latestFetchedAt)
   const demoHighlights = demos.filter((item) => item.id !== hero?.id).slice(0, 3)
   const animalStories = fetched.filter((item) => item.category === 'Djur' && item.image.kind === 'source').slice(0, 4)
   const fetchedHighlights = selectFetchedHighlights(data.articles, hero?.id)
@@ -29,6 +30,7 @@ export function HomePage() {
 
   return <>
     {data.warning && <div className="data-warning" role="status"><div className="page-wrap">{data.warning}</div></div>}
+    {freshness === 'stale' && <div className="data-warning" role="status"><div className="page-wrap">Nyhetsflödet har inte uppdaterats på minst 18 timmar. Du kan fortfarande läsa de tidigare källnotiserna.</div></div>}
     <section className="hero page-wrap">
       <div className="hero-copy">
         <span className="eyebrow">Dagens ljusglimt</span>
@@ -49,8 +51,8 @@ export function HomePage() {
       <div className="page-wrap trust-grid">
         <div><Database /><strong>{data.fetchedCount}</strong><span>källnotiser i flödet</span></div>
         <div><Newspaper /><strong>{data.sourceCount}</strong><span>olika källor</span></div>
-        <div><RefreshCw /><strong>{data.latestFetchedAt ? formatDate(data.latestFetchedAt, true) : 'Nästa körning'}</strong><span>senaste hämtning</span></div>
-        <div><Clock3 /><strong>00:00 & 12:00</strong><span>dagliga körningar</span></div>
+        <div><RefreshCw /><strong>{freshness !== 'unknown' ? formatDate(data.latestFetchedAt, true, 'Europe/Stockholm') : 'Tidpunkt saknas'}</strong><span>senaste flödesuppdatering, svensk tid</span></div>
+        <div><Clock3 /><strong>00:00 & 12:00</strong><span>planerade körningar, svensk tid</span></div>
       </div>
     </section>
 

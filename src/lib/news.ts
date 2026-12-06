@@ -374,23 +374,74 @@ async function fetchJson<T>(path: string, options?: RequestInit): Promise<T | nu
   }
 }
 
+function asRecord(value: unknown): Record<string, unknown> | null {
+  return value !== null && typeof value === 'object' && !Array.isArray(value)
+    ? value as Record<string, unknown>
+    : null
+}
+
+function parseFetchedPayload(value: unknown): { articles: NewsArticle[]; generatedAt: string } | null {
+  const payload = asRecord(value)
+  if (!payload || !Array.isArray(payload.items)) return null
+  try {
+    const articles = payload.items.map((item: unknown) => {
+      const row = asRecord(item)
+      if (!row || typeof row.id !== 'string' || typeof row.title !== 'string'
+        || typeof row.url !== 'string' || typeof row.source !== 'string') throw new Error('Invalid source item')
+      return normalizeFetched(row as unknown as RawFetchedNews)
+    }).filter(isSuitableForPublicFeed)
+    const generatedAt = payload.generated_at
+    return { articles, generatedAt: typeof generatedAt === 'string' && Number.isFinite(Date.parse(generatedAt)) ? generatedAt : '' }
+  } catch {
+    return null
+  }
+}
+
+function parseSeedPayload(value: unknown): NewsArticle[] | null {
+  const payload = asRecord(value)
+  if (!payload || !Array.isArray(payload.articles)) return null
+  try {
+    return payload.articles.map((item: unknown) => {
+      const row = asRecord(item)
+      const source = asRecord(row?.source)
+      if (!row || typeof row.id !== 'string' || typeof row.title !== 'string'
+        || typeof row.summary !== 'string' || !source || typeof source.name !== 'string'
+        || typeof source.url !== 'string') throw new Error('Invalid archive article')
+      return normalizeSeed(row as unknown as RawSeedNews)
+    })
+  } catch {
+    return null
+  }
+}
+
+export type FeedFreshness = 'fresh' | 'stale' | 'unknown'
+
+const FEED_STALE_AFTER_MS = 18 * 60 * 60 * 1000
+
+export function getFeedFreshness(generatedAt: string, now = new Date()): FeedFreshness {
+  const age = now.getTime() - Date.parse(generatedAt)
+  // Clock skew should not turn a future timestamp into a claim of freshness.
+  if (!Number.isFinite(age) || age < 0) return 'unknown'
+  return age >= FEED_STALE_AFTER_MS ? 'stale' : 'fresh'
+}
+
 export async function fetchNews(): Promise<NewsCollection> {
-  const [apiData, seedData] = await Promise.all([
-    fetchJson<{ items?: RawFetchedNews[]; generated_at?: string }>('/api/news', { credentials: 'same-origin' }),
-    fetchJson<{ articles?: RawSeedNews[] }>('/data/seed-news.json'),
+  const [api, seed] = await Promise.all([
+    fetchJson<unknown>('/api/news', { credentials: 'same-origin' }),
+    fetchJson<unknown>('/data/seed-news.json'),
   ])
-  const staticData = apiData ? null : await fetchJson<{ items?: RawFetchedNews[]; generated_at?: string }>('/data/news.json')
-  const fetchedData = apiData || staticData
+  const fetchedData = parseFetchedPayload(api) || parseFetchedPayload(await fetchJson<unknown>('/data/news.json'))
+  const seedData = parseSeedPayload(seed)
   if (!fetchedData && !seedData) throw new Error('Nyhetsflödet kunde inte laddas.')
-  const fetched = (fetchedData?.items ?? []).map(normalizeFetched).filter(isSuitableForPublicFeed)
-  const demo = (seedData?.articles ?? []).map(normalizeSeed)
+  const fetched = fetchedData?.articles ?? []
+  const demo = seedData ?? []
   const articles = [...demo, ...fetched].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
   return {
     articles,
     fetchedCount: fetched.length,
     demoCount: demo.length,
     sourceCount: new Set(fetched.map((item) => item.source)).size,
-    latestFetchedAt: fetchedData?.generated_at || '',
+    latestFetchedAt: fetchedData?.generatedAt || '',
     fetchedAvailable: Boolean(fetchedData),
     seedAvailable: Boolean(seedData),
     warning: !fetchedData
@@ -401,12 +452,12 @@ export async function fetchNews(): Promise<NewsCollection> {
   }
 }
 
-export const formatDate = (value: string, withTime = false) => {
+export const formatDate = (value: string, withTime = false, timeZone?: string) => {
   const date = new Date(value)
   if (Number.isNaN(date.valueOf())) return 'Datum saknas'
   return new Intl.DateTimeFormat('sv-SE', withTime
-    ? { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }
-    : { day: 'numeric', month: 'long', year: 'numeric' }).format(date)
+    ? { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone }
+    : { day: 'numeric', month: 'long', year: 'numeric', timeZone }).format(date)
 }
 
 export const excerpt = (value: string, length = 190) => value.length > length ? `${value.slice(0, length).trim()}…` : value

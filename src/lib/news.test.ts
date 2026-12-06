@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { fetchNews, inferCategory, isSuitableForPublicFeed, normalizeFetched, normalizeSeed, selectDailyHero, selectFetchedHighlights, selectWorldHighlights } from './news'
+import { fetchNews, formatDate, getFeedFreshness, inferCategory, isSuitableForPublicFeed, normalizeFetched, normalizeSeed, selectDailyHero, selectFetchedHighlights, selectWorldHighlights } from './news'
 
 afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); vi.useRealTimers() })
 
@@ -20,6 +20,51 @@ it('uses the static news fallback when the API never responds', async () => {
   expect(result.fetchedAvailable).toBe(true)
   expect(result.seedAvailable).toBe(true)
   expect(result.latestFetchedAt).toBe('2026-10-14T10:00:00Z')
+})
+
+describe('published feed state', () => {
+  const now = new Date('2026-12-06T04:00:00Z')
+
+  it('distinguishes fresh, stale, and untrustworthy timestamps', () => {
+    expect(getFeedFreshness('2026-12-05T10:00:01Z', now)).toBe('fresh')
+    expect(getFeedFreshness('2026-12-05T10:00:00Z', now)).toBe('stale')
+    expect(getFeedFreshness('2026-12-06T04:01:00Z', now)).toBe('unknown')
+    expect(getFeedFreshness('invalid', now)).toBe('unknown')
+    expect(getFeedFreshness('', now)).toBe('unknown')
+  })
+
+  it('displays the feed clock in Swedish local time throughout the year', () => {
+    expect(formatDate('2026-12-06T03:00:00Z', true, 'Europe/Stockholm')).toContain('04:00')
+    expect(formatDate('2026-07-06T03:00:00Z', true, 'Europe/Stockholm')).toContain('05:00')
+  })
+
+  it('uses the static feed when the API returns JSON with the wrong shape', async () => {
+    const fetch = vi.fn(async (url: string) => new Response(JSON.stringify(
+      url.endsWith('/api/news') ? { items: [{ title: 'Saknar id och källa' }] }
+        : url.endsWith('/data/news.json') ? { items: [], generated_at: '2026-12-05T10:00:00Z' }
+          : { articles: [] },
+    )))
+    vi.stubGlobal('fetch', fetch)
+
+    const result = await fetchNews()
+    expect(fetch.mock.calls.some(([url]) => url.endsWith('/data/news.json'))).toBe(true)
+    expect(result.fetchedAvailable).toBe(true)
+    expect(result.latestFetchedAt).toBe('2026-12-05T10:00:00Z')
+  })
+
+  it('keeps archive content available even if both feed endpoints return malformed JSON structures', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => new Response(JSON.stringify(
+      url.endsWith('/data/seed-news.json')
+        ? { articles: [{ id: 'one', title: 'Äldre svenska framsteg', summary: 'Ett källbelagt exempel.', source: { name: 'Källa', url: 'https://example.com' } }] }
+        : { items: 'not-an-array' },
+    ))))
+
+    const result = await fetchNews()
+    expect(result.fetchedAvailable).toBe(false)
+    expect(result.articles.map(article => article.id)).toEqual(['one'])
+    expect(result.latestFetchedAt).toBe('')
+    expect(result.warning).toContain('svenska källsammanfattningarna')
+  })
 })
 
 describe('news normalizer', () => {
