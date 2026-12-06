@@ -43,6 +43,28 @@ class PositiveNewsTests(unittest.TestCase):
         self.assertFalse(news.is_within_max_age({}, 180, now))
         self.assertTrue(news.is_within_max_age({}, None, now))
 
+    def test_fresh_animals_and_non_science_story_survive_ranking_without_replacing_swedish_stories(self):
+        now = datetime(2026, 12, 6, 4, tzinfo=timezone.utc)
+
+        def item(key, day, category="Djur", source="The Dodo", language="en", public=True):
+            return {"id": key, "published_at": day, "category": category, "source": source,
+                    "language": language, "public_eligible": public}
+
+        stale = item("old", "2026-07-01T10:00:00Z")
+        future = item("future", "2026-12-10T10:00:00Z")
+        untranslated = item("not-ready", "2026-12-06T02:00:00Z", public=False)
+        new = item("recent", "2026-12-05T18:00:00Z")
+        people = item("orchard", "2026-12-04T12:00:00Z", "Människor", "Good News Network")
+        sv = item("swedish", "2026-12-05T18:00:00Z", "Kultur", "Svensk källa", "sv")
+        remaining = item("other", "2026-12-05T18:00:00Z", "Natur", "Another source")
+        ranked = [sv, stale, future, untranslated, new, people, remaining]
+        selected = news.reserve_fresh_stories([sv, stale, future, untranslated], ranked, 4, now, "sv")
+        self.assertIn(sv, selected)
+        self.assertIn(new, selected)
+        self.assertIn(people, selected)
+        self.assertNotIn(untranslated, selected)
+        self.assertEqual(len(selected), 4)
+
     def test_rss_parse_and_tracking_cleanup(self):
         xml = b"""<rss><channel><item><title>Community rescue success</title>
         <link>https://example.com/story?utm_source=x&amp;keep=1</link>

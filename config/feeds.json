@@ -55,6 +55,35 @@
       "enabled": true
     },
     {
+      "name": "Good News Network – djur",
+      "url": "https://www.goodnewsnetwork.org/category/news/animals/feed/",
+      "language": "en",
+      "category": "Djur",
+      "base_score": 2,
+      "max_items": 5,
+      "max_age_days": 45,
+      "enabled": true
+    },
+    {
+      "name": "Animal Rescue League of Boston",
+      "url": "https://www.arlboston.org/feed/",
+      "language": "en",
+      "category": "Djur",
+      "base_score": 2,
+      "max_items": 4,
+      "max_age_days": 45,
+      "enabled": true
+    },
+    {
+      "name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/feed/",
+      "language": "en",
+      "base_score": 2,
+      "max_items": 4,
+      "max_age_days": 30,
+      "enabled": true
+    },
+    {
       "name": "Forskning.se",
       "url": "https://forskning.se/feed/",
       "language": "sv",

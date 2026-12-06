@@ -708,6 +708,35 @@ def apply_language_mix(ranked: list[dict], limit: int, primary_language: str,
     return [item for item in ranked if id(item) in selected_ids][:limit]
 
 
+def reserve_fresh_stories(items: list[dict], ranked: list[dict], limit: int,
+                          now: datetime, primary_language: str) -> list[dict]:
+    """Protect some qualified fresh stories from the score-heavy overall ranking."""
+    if limit < 1:
+        return []
+    fresh = sorted(
+        (row for row in ranked if row.get("public_eligible") and is_within_max_age(row, 14, now)),
+        key=lambda row: row["published_at"], reverse=True)
+    desired = ([row for row in fresh if row.get("category") == "Djur"][:min(3, limit)]
+               + [row for row in fresh if row.get("source") == "Good News Network"
+                  and row.get("category") != "Djur"][:1 if limit > 3 else 0])
+    protected = {row["id"] for row in desired}
+    selected = list(items)
+    def is_primary(row: dict) -> bool:
+        return str(row.get("language") or "und").casefold().startswith(primary_language.casefold())
+    for row in desired:
+        if any(other["id"] == row["id"] for other in selected):
+            continue
+        if len(selected) < limit:
+            selected.append(row)
+            continue
+        index = next((i for i in range(len(selected) - 1, -1, -1)
+                      if selected[i]["id"] not in protected and is_primary(selected[i]) == is_primary(row)), None)
+        if index is not None:
+            selected[index] = row
+    selected_ids = {row["id"] for row in selected}
+    return [row for row in ranked if row["id"] in selected_ids]
+
+
 def atomic_json_write(path: Path, data: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temporary = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
@@ -859,7 +888,8 @@ def main(argv: list[str] | None = None) -> int:
             # Keep the last published entries from that exact source until its
             # allowlisted feed succeeds again.
             for previous_item in old_items.values():
-                if previous_item.get("source") != source_name:
+                if (previous_item.get("source") != source_name
+                        or not is_within_max_age(previous_item, feed.get("max_age_days"), now)):
                     continue
                 retained = dict(previous_item)
                 retained["source_tier_bonus"] = int(feed.get("base_score", 0))
@@ -922,6 +952,9 @@ def main(argv: list[str] | None = None) -> int:
         )
     else:
         items = source_capped[:max_items]
+    items = reserve_fresh_stories(
+        items, source_capped, max_items, now,
+        str(language_mix.get("primary_language", "sv")) if isinstance(language_mix, dict) else "sv")
     new_ids = [item["id"] for item in items if item["id"] not in seen_ids]
     for item in items:
         if item["id"] not in seen_ids:

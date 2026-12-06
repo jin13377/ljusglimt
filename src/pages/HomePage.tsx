@@ -4,7 +4,7 @@ import { NewsCard, OriginBadge } from '../components/NewsCard'
 import { NewsletterForm } from '../components/NewsletterForm'
 import { NewsVisual } from '../components/NewsVisual'
 import { useSaved } from '../contexts/SavedContext'
-import { formatDate, getFeedFreshness, selectDailyHero, selectFetchedHighlights, selectWorldHighlights } from '../lib/news'
+import { formatDate, getFeedFreshness, selectAnimalShowcase, selectDailyHero, selectFetchedHighlights, selectWorldHighlights } from '../lib/news'
 import { useNews } from '../lib/useNews'
 import type { NewsArticle } from '../types'
 
@@ -13,11 +13,10 @@ export function HomePage() {
   const { isSaved, toggle } = useSaved()
   const navigate = useNavigate()
   const demos = data.articles.filter((item) => item.origin === 'demo')
-  const fetched = data.articles.filter((item) => item.origin === 'fetched')
   const hero = selectDailyHero(data.articles)
   const freshness = getFeedFreshness(data.latestFetchedAt)
   const demoHighlights = demos.filter((item) => item.id !== hero?.id).slice(0, 3)
-  const animalStories = fetched.filter((item) => item.category === 'Djur' && item.image.kind === 'source').slice(0, 4)
+  const { stories: animalStories, archived: animalArchive } = selectAnimalShowcase(data.articles)
   const fetchedHighlights = selectFetchedHighlights(data.articles, hero?.id)
   const worldHighlights = selectWorldHighlights(data.articles, hero?.id)
 
@@ -57,7 +56,9 @@ export function HomePage() {
     </section>
 
     {animalStories.length > 0 && <section className="section animal-section" id="djur"><div className="page-wrap">
-      <header className="section-header"><div><span className="eyebrow">Djur som gör en glad</span><h2>Söta möten, vänskap och nya hem</h2><p>Här visar vi bara nyheter med en riktig bild från källans eget flöde. När källan erbjuder video kan du spela den direkt på nyhetssidan.</p></div><Link to="/sok?kategori=Djur">Se alla djurnyheter <ArrowRight size={16} /></Link></header>
+      <header className="section-header"><div><span className="eyebrow">Djur som gör en glad</span><h2>{animalArchive ? 'Djurfavoriter ur arkivet' : 'Söta möten, vänskap och nya hem'}</h2><p>{animalArchive
+        ? 'Inga nya djurberättelser de senaste två veckorna. Här är några äldre favoriter.'
+        : 'De senaste djurberättelserna visas först. Datum och källa finns på varje kort.'}</p></div><Link to="/sok?kategori=Djur">Se alla djurnyheter <ArrowRight size={16} /></Link></header>
       <div className="animal-showcase">
         <div className="animal-feature"><NewsCard article={animalStories[0]} variant="lead" onSave={save} saved={isSaved(animalStories[0].id)} /></div>
         {animalStories.length > 1 && <div className="animal-rail">{animalStories.slice(1).map((article) => <NewsCard key={article.id} article={article} variant="compact" onSave={save} saved={isSaved(article.id)} />)}</div>}

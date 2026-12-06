@@ -353,6 +353,17 @@ export function selectFetchedHighlights(articles: NewsArticle[], heroId?: string
     .slice(0, 6)
 }
 
+export function selectAnimalShowcase(articles: NewsArticle[], now = new Date()) {
+  const cutoff = now.getTime() - 14 * 86_400_000
+  const eligible = articles.filter(article => article.origin === 'fetched' && article.category === 'Djur'
+    && Number.isFinite(Date.parse(article.publishedAt)) && Date.parse(article.publishedAt) <= now.getTime())
+  eligible.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
+  const recent = eligible.filter(article => Date.parse(article.publishedAt) >= cutoff)
+  return recent.length
+    ? { stories: recent.slice(0, 4), archived: false }
+    : { stories: eligible.slice(0, 4), archived: true }
+}
+
 export function selectWorldHighlights(articles: NewsArticle[], heroId?: string): NewsArticle[] {
   return articles
     .filter((article) => article.origin === 'fetched'

@@ -3,7 +3,9 @@
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "1733eaa4f5f5cef37742"
+    "1733eaa4f5f5cef37742",
+    "6be7391aeec7d5df03f1",
+    "3c541946c45cdd80b76c"
   ],
   "fetch_errors": [
     {
@@ -1642,41 +1644,6 @@
       "public_eligible": false
     },
     {
-      "id": "317e8bd2c3a3d7e80d90",
-      "title": "6 Reasons A Cat Is Better Than A Boyfriend",
-      "url": "https://www.dailymotion.com/video/xc14lla",
-      "source": "The Dodo",
-      "language": "en",
-      "published_at": "2026-11-30T05:04:31Z",
-      "source_excerpt": "Roberta might have found her ideal man in Archie, her cat. From cuddles to companionship, Dodo editor Valentina makes the case for why cats might actually be better boyfriends, with six very compelling (and totally unbiased) reasons.",
-      "agent_summary": "",
-      "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hN9TE1h3GLFajyIVk/x720",
-      "source_image_alt": "6 Reasons A Cat Is Better Than A Boyfriend",
-      "source_image_credit": "The Dodo",
-      "source_image_rights_url": "https://www.dailymotion.com/video/xc14lla",
-      "source_image_creator": "The Dodo",
-      "source_image_source_url": "https://www.dailymotion.com/video/xc14lla",
-      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
-      "source_video": {
-        "provider": "dailymotion",
-        "video_id": "xc14lla",
-        "embed_url": "https://geo.dailymotion.com/player.html?video=xc14lla",
-        "source_url": "https://www.dailymotion.com/video/xc14lla",
-        "title": "6 Reasons A Cat Is Better Than A Boyfriend"
-      },
-      "source_fingerprint": "5d04a7b9c10e344754ba",
-      "category": "Djur",
-      "source_tier_bonus": 4,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "cuddle",
-        "friend"
-      ],
-      "public_eligible": false
-    },
-    {
       "id": "487bee865de79d139ee5",
       "title": "Little Girl Treats Cicadas Like Pets",
       "url": "https://www.dailymotion.com/video/xc0vpia",
@@ -1684,7 +1651,7 @@
       "language": "en",
       "published_at": "2026-11-28T22:48:53Z",
       "source_excerpt": "Most people can't stand cicadas, but this little girl throws them birthday parties, takes them everywhere and even brings one along to the dentist. Dodo editor Brielle shares her unusual friendship with the insects everyone else seems to avoid.",
-      "agent_summary": "",
+      "agent_summary": "En flicka ordnar kalas för cikador och tar med dem på utflykter. En av insekterna fick till och med följa med till tandläkaren, berättar The Dodo.",
       "source_image_verified": true,
       "source_image_url": "https://s2.dmcdn.net/v/hLaBY1h2sk5Y-FS4X/x720",
       "source_image_alt": "Little Girl Treats Cicadas Like Pets",
@@ -1709,35 +1676,47 @@
         "friend",
         "treat"
       ],
-      "public_eligible": false
+      "public_eligible": true,
+      "display_title_sv": "Hon ordnar födelsedagskalas för sina cikador"
     },
     {
-      "id": "a0710df519979b09ad51",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
-      "source": "NASA News Releases",
+      "id": "6be7391aeec7d5df03f1",
+      "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
+      "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+      "source": "Good News Network – djur",
       "language": "en",
-      "published_at": "2026-12-04T15:01:22Z",
-      "source_excerpt": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-      "agent_summary": "",
-      "source_fingerprint": "cc0d6ea4eb998777a883",
-      "source_tier_bonus": 1,
-      "positivity_score": 6,
+      "published_at": "2026-11-30T19:16:36Z",
+      "source_excerpt": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy academic gown with gold trim. The university created a special “Dogtor of Education” certificate for the black Lurcher (a mix between a sighthound like a […] The post Service Dog Receives ‘Dogtorate,’ for Helping Owner Th",
+      "agent_summary": "När Jan Hanson tog emot sin doktorsexamen vid York St John University gick assistanshunden McGee bredvid henne i matchande akademisk dräkt. Universitetet uppmärksammade också hundens roll med en egen utmärkelse.",
+      "source_fingerprint": "d4038c9a1458a9f00de5",
+      "source_tier_bonus": 2,
+      "display_title_sv": "Assistanshunden McGee fick en egen hedersutmärkelse på examensdagen",
+      "positivity_score": 3,
       "positive_signals": [
         "curated-positive-source",
-        "mission",
-        "success",
+        "education"
+      ],
+      "public_eligible": true,
+      "category": "Djur"
+    },
+    {
+      "id": "3c541946c45cdd80b76c",
+      "title": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
+      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents",
+      "source": "Good News Network",
+      "language": "en",
+      "published_at": "2026-12-04T12:30:17Z",
+      "source_excerpt": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots. Planted and maintained by volunteers with the Common Orchard Project, the sites grow everything from the more familiar apples, peaches, and pears, to less familiar […] The post Cincinnati Urban Orchards Are Producing Thous",
+      "agent_summary": "Små fruktodlingar på allmänna ytor och tidigare tomma lotter i Cincinnati ger frukt som invånare får plocka gratis. Volontärer hjälper till att plantera och sköta odlingarna.",
+      "source_fingerprint": "bc1ecc35bbd436a93cae",
+      "source_tier_bonus": 2,
+      "display_title_sv": "Stadsodlingar i Cincinnati ger gratis frukt",
+      "positivity_score": 3,
+      "positive_signals": [
+        "curated-positive-source",
         "volunteer"
       ],
-      "public_eligible": false,
-      "user_image": {
-        "url": "/news-images/user/fb601de5-40fb-41e6-ad59-02bed671c043.webp",
-        "alt": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-        "user_image_id": "fb601de5-40fb-41e6-ad59-02bed671c043",
-        "match_score": 0.2464,
-        "width": 1280,
-        "height": 848
-      }
+      "public_eligible": true
     }
   ]
 }
