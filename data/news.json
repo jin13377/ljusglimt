@@ -1,11 +1,8 @@
 {
-  "generated_at": "2026-12-06T03:42:12.237284Z",
+  "generated_at": "2026-12-06T19:03:36.695449Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [
-    "3c541946c45cdd80b76c",
-    "6be7391aeec7d5df03f1"
-  ],
+  "new_item_ids": [],
   "fetch_errors": [
     {
       "source": "Positive News",
@@ -1622,14 +1619,6 @@
       ],
       "display_title_sv": "Stadsodlingar i Cincinnati ger gratis frukt",
       "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/fb601de5-40fb-41e6-ad59-02bed671c043.webp",
-        "alt": "Stadsodlingar i Cincinnati ger gratis frukt",
-        "user_image_id": "fb601de5-40fb-41e6-ad59-02bed671c043",
-        "match_score": 0.2464,
-        "width": 1280,
-        "height": 848
-      },
       "generated_image": {
         "url": "/news-images/generated/3c541946c45cdd80b76c-bc1ecc35-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
