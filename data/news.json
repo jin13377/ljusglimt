@@ -440,6 +440,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "92dc3975eb6ddc61465fba46a134f39ee0e018a7d543060899400e444559c10b"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/1c7409682b70bae6284f-2884c8a5bd077c400571-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: MedH-forskare får anslag från Astma- och Allergiförbundet",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "2884c8a5bd077c400571",
+        "width": 1280,
+        "height": 848,
+        "sha256": "be7bb3b4ab56648f55a4805064ee220e4072b60c3bf69a2c9c9f702c4bbb8be8",
+        "generated_at": "2026-12-08T22:13:42Z"
       }
     },
     {
