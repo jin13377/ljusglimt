@@ -1,12 +1,18 @@
 {
-  "generated_at": "2026-12-07T04:01:35.853411Z",
+  "generated_at": "2026-12-08T00:20:27.606090Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "d14c9b7217d3622ce808"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Viable Cities",
+      "error": "The read operation timed out"
     }
   ],
   "items": [
@@ -1166,34 +1172,6 @@
       }
     },
     {
-      "id": "5fdb44cbc0c5bc04f034",
-      "title": "Ny kemisk metod gör trä starkt, flexibelt och genomskinligt",
-      "url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
-      "source": "Forskning.se",
-      "language": "sv",
-      "published_at": "2026-12-03T11:37:45Z",
-      "source_excerpt": "Forskare vid Linköpings universitet har utvecklat en ny Metod är det sätt forskarna använder för att samla in, undersöka eller tolka sitt material för att kunna besvara en ... Läs mer \" href=\"https://forskning.se/ordlista/metod/\" data-mobile-support=\"0\" data-gt-translate-attributes='[{\"attribute\":\"data-cmtooltip\", \"format\":\"html\"}]' tabindex='0' role='link'>metod som på kemisk väg gör trä tätare o",
-      "agent_summary": "",
-      "source_fingerprint": "f22ce39062dc1de309c8",
-      "source_image_verified": true,
-      "source_image_url": "https://forskning.se/app/uploads/2026/12/tra-material-kemi-1024x576.jpg",
-      "source_image_alt": "Ny kemisk metod gör trä starkt, flexibelt och genomskinligt",
-      "source_image_credit": "Forskning.se",
-      "source_image_rights_url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
-      "source_image_creator": "Forskning.se",
-      "source_image_source_url": "https://forskning.se/2026/12/03/ny-kemisk-metod-gor-tra-starkt-flexibelt-och-genomskinligt",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "category": "Vetenskap",
-      "source_tier_bonus": 5,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "forskning",
-        "ny metod"
-      ],
-      "public_eligible": true
-    },
-    {
       "id": "826f5f0d0ec03755e570",
       "title": "Två blev fem – om nya grupper av diabetes",
       "url": "https://www.vetenskaphalsa.se/tva-blev-fem-om-nya-grupper-av-diabetes",
@@ -1374,6 +1352,33 @@
         "surprise"
       ],
       "display_title_sv": "Pojkvännen fick den bästa alla hjärtans dag-presenten",
+      "public_eligible": true
+    },
+    {
+      "id": "d14c9b7217d3622ce808",
+      "title": "Opioider används långt efter operation",
+      "url": "https://forskning.se/2026/12/04/opioider-anvands-langt-efter-operation",
+      "source": "Forskning.se",
+      "language": "sv",
+      "published_at": "2026-12-04T16:36:24Z",
+      "source_excerpt": "Opioider är effektiva läkemedel mot svår smärta efter en operation, men långvarig användning kan leda till beroende och överdosering. En Vetenskapligt arbete som doktorander gör under sin utbildning för att bli doktor.&lt;br/&gt;Avhandlingen visar doktorandens egen ... Läs mer \" href=\"https://forskning.se/ordlista/avhandling/\" data-mobile-support=\"0\" data-gt-translate-attributes='[{\"attribute\":\"da",
+      "agent_summary": "",
+      "source_fingerprint": "adfef7a6eb22cba6c947",
+      "source_image_verified": true,
+      "source_image_url": "https://forskning.se/app/uploads/2026/11/piller-vattenglas-1024x576.jpg",
+      "source_image_alt": "Opioider används långt efter operation",
+      "source_image_credit": "Forskning.se",
+      "source_image_rights_url": "https://forskning.se/2026/12/04/opioider-anvands-langt-efter-operation",
+      "source_image_creator": "Forskning.se",
+      "source_image_source_url": "https://forskning.se/2026/12/04/opioider-anvands-langt-efter-operation",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "category": "Vetenskap",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning"
+      ],
       "public_eligible": true
     },
     {
@@ -1619,6 +1624,14 @@
       ],
       "display_title_sv": "Stadsodlingar i Cincinnati ger gratis frukt",
       "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/fb601de5-40fb-41e6-ad59-02bed671c043.webp",
+        "alt": "Stadsodlingar i Cincinnati ger gratis frukt",
+        "user_image_id": "fb601de5-40fb-41e6-ad59-02bed671c043",
+        "match_score": 0.2464,
+        "width": 1280,
+        "height": 848
+      },
       "generated_image": {
         "url": "/news-images/generated/3c541946c45cdd80b76c-bc1ecc35-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
@@ -1627,17 +1640,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "77b3b5df0cd120a1a1b21315a4b0fa795679f662d718655494533b4198250b63"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/3c541946c45cdd80b76c-bc1ecc35bbd436a93cae-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "bc1ecc35bbd436a93cae",
-        "width": 1280,
-        "height": 848,
-        "sha256": "0746edcb007bf11b8a1271feba05223a3f51b4ba6fdc6b9ec167c8accbb538e3",
-        "generated_at": "2026-12-06T03:42:40Z"
       }
     },
     {
@@ -1715,7 +1717,7 @@
       "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
       "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
