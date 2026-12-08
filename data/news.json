@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-08T00:20:27.606090Z",
+  "generated_at": "2026-12-08T22:13:16.933347Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "d14c9b7217d3622ce808"
+    "1c7409682b70bae6284f",
+    "ccf515bd5f9cbbf40313",
+    "6f980c11c96641a1299e",
+    "eb2020170748df4075eb"
   ],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Viable Cities",
-      "error": "The read operation timed out"
     }
   ],
   "items": [
@@ -406,40 +405,41 @@
       "public_eligible": true
     },
     {
-      "id": "8f9b40ee4f8058308ddd",
-      "title": "Cancerfonden ger anslag till forskning om individanpassad livsstil efter bröstcancer",
-      "url": "https://nyheter.ki.se/cancerfonden-ger-anslag-till-forskning-om-individanpassad-livsstil-efter-brostcancer",
+      "id": "1c7409682b70bae6284f",
+      "title": "MedH-forskare får anslag från Astma- och Allergiförbundet",
+      "url": "https://nyheter.ki.se/medh-forskare-far-anslag-fran-astma-och-allergiforbundet-0",
       "source": "Karolinska Institutet",
       "language": "sv",
-      "published_at": "2026-12-04T00:00:00Z",
-      "source_excerpt": "Tre miljoner kronor till Poorna Anandavadivelan vid avdelningen för omvårdnad.",
+      "published_at": "2026-12-08T00:00:00Z",
+      "source_excerpt": "Chris Tibbitt vid institutionen för medicin, Huddinge har beviljats anslag från Astma- och Allergiförbundets Forskningsfond.",
       "agent_summary": "",
-      "source_fingerprint": "124145dd45079f5b29f6",
+      "source_fingerprint": "2884c8a5bd077c400571",
       "category": "Hälsa",
       "source_tier_bonus": 5,
       "positivity_score": 9,
       "positive_signals": [
         "curated-positive-source",
         "anslag",
+        "beviljats",
         "forskning"
       ],
       "public_eligible": true,
       "user_image": {
-        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
-        "alt": "Cancerfonden ger anslag till forskning om individanpassad livsstil efter bröstcancer",
-        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
-        "match_score": 0.2361,
+        "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
+        "alt": "MedH-forskare får anslag från Astma- och Allergiförbundet",
+        "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
+        "match_score": 0.2381,
         "width": 1280,
         "height": 848
       },
       "generated_image": {
-        "url": "/news-images/generated/8f9b40ee4f8058308ddd-124145dd-v1.svg",
+        "url": "/news-images/generated/1c7409682b70bae6284f-2884c8a5-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
         "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "124145dd45079f5b29f6",
+        "source_fingerprint": "2884c8a5bd077c400571",
         "width": 1280,
         "height": 848,
-        "sha256": "93d1f3bcd00ef1d29507cb3331169f454bfa3a48076e82d95fe14919dd1f5f2d"
+        "sha256": "92dc3975eb6ddc61465fba46a134f39ee0e018a7d543060899400e444559c10b"
       }
     },
     {
@@ -660,41 +660,40 @@
       }
     },
     {
-      "id": "bd2b6037ea2f95553062",
-      "title": "SubOrbital Express-5 skickar upp tolv experiment till mikrogravitation",
-      "url": "https://www.esa.int/sv/articles/about-us/who-we-are/member-states/sweden/suborbital-express-5-skickar-upp-tolv-experiment-till-mikrogravitation",
-      "source": "ESA Sverige",
+      "id": "ccf515bd5f9cbbf40313",
+      "title": "Örnsköldsvik bygger omställningsförmåga tillsammans",
+      "url": "https://www.linkedin.com/pulse/%C3%B6rnsk%C3%B6ldsvik-bygger-omst%C3%A4llningsf%C3%B6rm%C3%A5ga-tillsammans-viablecities-wmt9f?trackingId=rHBnxFADThS6tBzgjvlW1w%3D%3D",
+      "source": "Viable Cities",
       "language": "sv",
-      "published_at": "2026-06-11T11:22:00Z",
-      "source_excerpt": "Sex minuter i rymden banar väg för framsteg inom hälsa, material och framtida utforskning",
+      "published_at": "2026-12-08T12:40:28Z",
+      "source_excerpt": "Hur går man från idé till handling? I Örnsköldsvik har året präglats av ett växande samarbete genom Klimatdialogen och ett starkt engagemang från näringsliv, invånare, kommunala bolag, akademi och civilsamhälle. Läs mer i stadens lägesrapport på vår blogg. Inlägget Örnsköldsvik bygger omställningsförmåga tillsammans dök först upp på Viable Cities .",
       "agent_summary": "",
-      "source_fingerprint": "c13928c3875587afe205",
-      "category": "Rymden",
+      "source_fingerprint": "c8ed86fdcbd4c507dab9",
+      "category": "Samhälle",
       "source_tier_bonus": 5,
-      "positivity_score": 9,
+      "positivity_score": 8,
       "positive_signals": [
         "curated-positive-source",
-        "experiment",
-        "forskning",
-        "framsteg"
+        "omställning",
+        "samarbete"
       ],
       "public_eligible": true,
       "user_image": {
-        "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
-        "alt": "SubOrbital Express-5 skickar upp tolv experiment till mikrogravitation",
-        "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
-        "match_score": 0.2477,
+        "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3-1.webp",
+        "alt": "Örnsköldsvik bygger omställningsförmåga tillsammans",
+        "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3-1",
+        "match_score": 0.253,
         "width": 1280,
         "height": 848
       },
       "generated_image": {
-        "url": "/news-images/generated/bd2b6037ea2f95553062-c13928c3-v1.svg",
+        "url": "/news-images/generated/ccf515bd5f9cbbf40313-c8ed86fd-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
         "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "c13928c3875587afe205",
+        "source_fingerprint": "c8ed86fdcbd4c507dab9",
         "width": 1280,
         "height": 848,
-        "sha256": "0dcea29ea3823c2e1e01956db60a895cc61519ebcb77512c669cc093a50bdce4"
+        "sha256": "305ec5c023eff35bcd4ab01d32e3547767f947a3daeeaec2c1065f895b1961da"
       }
     },
     {
@@ -1062,43 +1061,6 @@
       }
     },
     {
-      "id": "fd5961abce3292280c5f",
-      "title": "MSI startar ny publikationsserie om social innovation",
-      "url": "https://socialinnovation.se/nyheter/msi-startar-ny-publikationsserie-om-social-innovation",
-      "source": "Mötesplats Social Innovation",
-      "language": "sv",
-      "published_at": "2026-09-09T13:29:31Z",
-      "source_excerpt": "Mötesplats Social Innovation har fått klartecken att starta den vetenskapliga publikationsserien Social Innovation Studies inom Malmö universitets förlag Malmö University Press. Serien ska göra aktuell forskning om social innovation mer tillgänglig för en bred svensk och skandinavisktalande publik. Den vetenskapliga publikationsserien Social Innovation Studies är ett nytt steg i Mötesplats Social ",
-      "agent_summary": "",
-      "source_fingerprint": "4fc28e8bd1c3be2b3377",
-      "category": "Innovation",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "forskning",
-        "innovation"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3-1.webp",
-        "alt": "MSI startar ny publikationsserie om social innovation",
-        "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3-1",
-        "match_score": 0.253,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/fd5961abce3292280c5f-4fc28e8b-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "4fc28e8bd1c3be2b3377",
-        "width": 1280,
-        "height": 848,
-        "sha256": "1fe1b5c13d209a71033b2aca813da23e1874ff97240490cc64284a163d5de322"
-      }
-    },
-    {
       "id": "33e4d91318071bc1b90a",
       "title": "This Pig Was On The Run Until Everyone Came Together",
       "url": "https://www.dailymotion.com/video/xamx6sa",
@@ -1355,22 +1317,22 @@
       "public_eligible": true
     },
     {
-      "id": "d14c9b7217d3622ce808",
-      "title": "Opioider används långt efter operation",
-      "url": "https://forskning.se/2026/12/04/opioider-anvands-langt-efter-operation",
+      "id": "6f980c11c96641a1299e",
+      "title": "MS kan förvärras trots effektiv behandling",
+      "url": "https://forskning.se/2026/12/08/ms-kan-forvarras-trots-effektiv-behandling",
       "source": "Forskning.se",
       "language": "sv",
-      "published_at": "2026-12-04T16:36:24Z",
-      "source_excerpt": "Opioider är effektiva läkemedel mot svår smärta efter en operation, men långvarig användning kan leda till beroende och överdosering. En Vetenskapligt arbete som doktorander gör under sin utbildning för att bli doktor.&lt;br/&gt;Avhandlingen visar doktorandens egen ... Läs mer \" href=\"https://forskning.se/ordlista/avhandling/\" data-mobile-support=\"0\" data-gt-translate-attributes='[{\"attribute\":\"da",
+      "published_at": "2026-12-08T10:21:41Z",
+      "source_excerpt": "Under de senaste decennierna har behandlingen av sjukdomen MS förbättrats avsevärt. Ett av de mest använda läkemedlen i Sverige är rituximab, som verkar genom att slå ut en typ av immunceller som kallas B-celler. Trots att läkemedlet inte är formellt godkänt för behandling av MS används det i stor omfattning inom svensk sjukvård. Med hjälp […] MS kan förvärras trots effektiv behandling forskning.s",
       "agent_summary": "",
-      "source_fingerprint": "adfef7a6eb22cba6c947",
+      "source_fingerprint": "4053b5fff4d7ff4cc00e",
       "source_image_verified": true,
-      "source_image_url": "https://forskning.se/app/uploads/2026/11/piller-vattenglas-1024x576.jpg",
-      "source_image_alt": "Opioider används långt efter operation",
+      "source_image_url": "https://forskning.se/app/uploads/2026/12/ms-multipel-skleros-behandling-1024x576.jpg",
+      "source_image_alt": "MS kan förvärras trots effektiv behandling",
       "source_image_credit": "Forskning.se",
-      "source_image_rights_url": "https://forskning.se/2026/12/04/opioider-anvands-langt-efter-operation",
+      "source_image_rights_url": "https://forskning.se/2026/12/08/ms-kan-forvarras-trots-effektiv-behandling",
       "source_image_creator": "Forskning.se",
-      "source_image_source_url": "https://forskning.se/2026/12/04/opioider-anvands-langt-efter-operation",
+      "source_image_source_url": "https://forskning.se/2026/12/08/ms-kan-forvarras-trots-effektiv-behandling",
       "source_image_verification_method": "rss-syndicated-thumbnail-v1",
       "category": "Vetenskap",
       "source_tier_bonus": 5,
@@ -1380,6 +1342,42 @@
         "forskning"
       ],
       "public_eligible": true
+    },
+    {
+      "id": "6f41491e18ad841fd25e",
+      "title": "Vanlig genvariant kan öka risken för lunginflammation",
+      "url": "https://www.vetenskaphalsa.se/vanlig-genvariant-kan-oka-risken-for-lunginflammation",
+      "source": "Vetenskap & hälsa",
+      "language": "sv",
+      "published_at": "2026-11-11T14:10:22Z",
+      "source_excerpt": "En vanlig genetisk variant kan försämra lungornas försvar mot bakterier och öka risken för lunginflammation. Det visar en ny studie ledd av forskare vid Lunds universitet. Forskarna har också upptäckt en tidigare okänd mekanism för hur immunförsvaret i luftvägarna upptäcker och bekämpar bakterier. Lunginflammation är en vanlig och ibland allvarlig infektion som årligen drabbar 20 […]",
+      "agent_summary": "",
+      "source_fingerprint": "bdd677581c9416a5a42d",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "upptäckt"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
+        "alt": "Vanlig genvariant kan öka risken för lunginflammation",
+        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
+        "match_score": 0.2361,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/6f41491e18ad841fd25e-bdd67758-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "bdd677581c9416a5a42d",
+        "width": 1280,
+        "height": 848,
+        "sha256": "62ef6459c542678b2ac6f0cbc3086e1c18d71b8fd57f0b1e40f862a02b857ff2"
+      }
     },
     {
       "id": "56c225a54e232fce1fea",
@@ -1708,36 +1706,36 @@
       "public_eligible": false
     },
     {
-      "id": "d68338904f224b660724",
-      "title": "Kitten Clings To Branch That Could Snap At Any Moment",
-      "url": "https://www.dailymotion.com/video/xc14lnu",
+      "id": "eb2020170748df4075eb",
+      "title": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
+      "url": "https://www.dailymotion.com/video/xc3kone",
       "source": "The Dodo",
       "language": "en",
-      "published_at": "2026-11-30T05:05:03Z",
-      "source_excerpt": "Peanuts was stranded on a dangerously thin branch when cat rescuer Steve Murrow from came to help. Dodo editor Tarang takes us through the delicate rescue and how Steve managed to get the little kitten safely back down.",
+      "published_at": "2026-12-08T15:04:05Z",
+      "source_excerpt": "The way he melts into his new mom's arms ❤️ When Mandibulín was rescued, his injuries were so severe that rescuers suspected someone might have deliberately hurt him. Dodo editor Valentina follows his journey from those uncertain first days all the way to the day his new mom finally scooped him into her arms.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hN9Ug1h41SyMGydFc/x720",
-      "source_image_alt": "Kitten Clings To Branch That Could Snap At Any Moment",
+      "source_image_url": "https://s2.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
+      "source_image_alt": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
       "source_image_credit": "The Dodo",
-      "source_image_rights_url": "https://www.dailymotion.com/video/xc14lnu",
+      "source_image_rights_url": "https://www.dailymotion.com/video/xc3kone",
       "source_image_creator": "The Dodo",
-      "source_image_source_url": "https://www.dailymotion.com/video/xc14lnu",
+      "source_image_source_url": "https://www.dailymotion.com/video/xc3kone",
       "source_image_verification_method": "dailymotion-api-thumbnail-v1",
       "source_video": {
         "provider": "dailymotion",
-        "video_id": "xc14lnu",
-        "embed_url": "https://geo.dailymotion.com/player.html?video=xc14lnu",
-        "source_url": "https://www.dailymotion.com/video/xc14lnu",
-        "title": "Kitten Clings To Branch That Could Snap At Any Moment"
+        "video_id": "xc3kone",
+        "embed_url": "https://geo.dailymotion.com/player.html?video=xc3kone",
+        "source_url": "https://www.dailymotion.com/video/xc3kone",
+        "title": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life"
       },
-      "source_fingerprint": "8f89cfa9ce5a2c371327",
+      "source_fingerprint": "0358feaaabdebde3b0c4",
       "category": "Djur",
       "source_tier_bonus": 4,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "kitten",
+        "puppy",
         "rescue"
       ],
       "public_eligible": false
