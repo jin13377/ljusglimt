@@ -691,6 +691,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "29e8c44b8113ccaedf22af01a1c6e49c7d7e5fe0f6ca5f6e7fa1d1aee56179d1"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/2c597370fcd2d7101965-3865ec318f937dccd98f-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Stärker blodprovets roll vid diagnostik av Alzheimers sjukdom",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "3865ec318f937dccd98f",
+        "width": 1280,
+        "height": 848,
+        "sha256": "3d477dae3ebdd7d43ed1291e9a684fd8fc756e5f567e5bd67ab9c7ac12e2eaeb",
+        "generated_at": "2026-12-09T07:29:58Z"
       }
     },
     {
