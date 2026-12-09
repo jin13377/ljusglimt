@@ -1,12 +1,9 @@
 {
-  "generated_at": "2026-12-08T22:13:16.933347Z",
+  "generated_at": "2026-12-09T07:29:36.925900Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "1c7409682b70bae6284f",
-    "ccf515bd5f9cbbf40313",
-    "6f980c11c96641a1299e",
-    "eb2020170748df4075eb"
+    "2c597370fcd2d7101965"
   ],
   "fetch_errors": [
     {
@@ -440,17 +437,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "92dc3975eb6ddc61465fba46a134f39ee0e018a7d543060899400e444559c10b"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/1c7409682b70bae6284f-2884c8a5bd077c400571-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: MedH-forskare får anslag från Astma- och Allergiförbundet",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "2884c8a5bd077c400571",
-        "width": 1280,
-        "height": 848,
-        "sha256": "be7bb3b4ab56648f55a4805064ee220e4072b60c3bf69a2c9c9f702c4bbb8be8",
-        "generated_at": "2026-12-08T22:13:42Z"
       }
     },
     {
@@ -668,6 +654,43 @@
         "width": 1280,
         "height": 848,
         "sha256": "11240f3acc168198561ea55675722513c5d8de072aec5ea7a10b47b1cfa69b61"
+      }
+    },
+    {
+      "id": "2c597370fcd2d7101965",
+      "title": "Stärker blodprovets roll vid diagnostik av Alzheimers sjukdom",
+      "url": "https://www.vetenskaphalsa.se/starker-blodprovets-roll-vid-diagnostik-av-alzheimers-sjukdom",
+      "source": "Vetenskap & hälsa",
+      "language": "sv",
+      "published_at": "2026-12-09T06:03:00Z",
+      "source_excerpt": "En ny studie visar att förbättrade blodprov för utredning av Alzheimers sjukdom nu kan användas med samma säkerhet som de ryggvätskeprov som länge varit standard inom vården. Blodprovet har godkänts för användning i bland annat Europa, USA och Japan, och forskarna hoppas att läkare nu gradvis ska kunna använda det alltmer – och att patienter […]",
+      "agent_summary": "",
+      "source_fingerprint": "3865ec318f937dccd98f",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "hopp",
+        "stärker"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
+        "alt": "Stärker blodprovets roll vid diagnostik av Alzheimers sjukdom",
+        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
+        "match_score": 0.2361,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/2c597370fcd2d7101965-3865ec31-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "3865ec318f937dccd98f",
+        "width": 1280,
+        "height": 848,
+        "sha256": "29e8c44b8113ccaedf22af01a1c6e49c7d7e5fe0f6ca5f6e7fa1d1aee56179d1"
       }
     },
     {
@@ -1355,42 +1378,6 @@
       "public_eligible": true
     },
     {
-      "id": "6f41491e18ad841fd25e",
-      "title": "Vanlig genvariant kan öka risken för lunginflammation",
-      "url": "https://www.vetenskaphalsa.se/vanlig-genvariant-kan-oka-risken-for-lunginflammation",
-      "source": "Vetenskap & hälsa",
-      "language": "sv",
-      "published_at": "2026-11-11T14:10:22Z",
-      "source_excerpt": "En vanlig genetisk variant kan försämra lungornas försvar mot bakterier och öka risken för lunginflammation. Det visar en ny studie ledd av forskare vid Lunds universitet. Forskarna har också upptäckt en tidigare okänd mekanism för hur immunförsvaret i luftvägarna upptäcker och bekämpar bakterier. Lunginflammation är en vanlig och ibland allvarlig infektion som årligen drabbar 20 […]",
-      "agent_summary": "",
-      "source_fingerprint": "bdd677581c9416a5a42d",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "upptäckt"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/41b44212-70c7-43df-9365-483ed4b08c49.webp",
-        "alt": "Vanlig genvariant kan öka risken för lunginflammation",
-        "user_image_id": "41b44212-70c7-43df-9365-483ed4b08c49",
-        "match_score": 0.2361,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/6f41491e18ad841fd25e-bdd67758-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "bdd677581c9416a5a42d",
-        "width": 1280,
-        "height": 848,
-        "sha256": "62ef6459c542678b2ac6f0cbc3086e1c18d71b8fd57f0b1e40f862a02b857ff2"
-      }
-    },
-    {
       "id": "56c225a54e232fce1fea",
       "title": "Woman Rescues A Cat She Found At A Car Dealership",
       "url": "https://www.dailymotion.com/video/xamxvli",
@@ -1726,7 +1713,7 @@
       "source_excerpt": "The way he melts into his new mom's arms ❤️ When Mandibulín was rescued, his injuries were so severe that rescuers suspected someone might have deliberately hurt him. Dodo editor Valentina follows his journey from those uncertain first days all the way to the day his new mom finally scooped him into her arms.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
       "source_image_alt": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc3kone",
