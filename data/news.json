@@ -1,9 +1,11 @@
 {
-  "generated_at": "2026-12-09T07:29:36.925900Z",
+  "generated_at": "2026-12-10T01:18:00.948779Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "2c597370fcd2d7101965"
+    "3d7af68ee599b20584bd",
+    "2f2514ed7f8fdc062c04",
+    "d770dfe6650b8a23b768"
   ],
   "fetch_errors": [
     {
@@ -94,14 +96,14 @@
     },
     {
       "id": "7e6dec2d091306722144",
-      "title": "Sju initiativ får 13 miljoner för att förstärka klimatomställningen i städer",
+      "title": "Åtta initiativ får 15 miljoner för att förstärka klimatomställningen i städer",
       "url": "https://viablecities.se/sju-initiativ-far-13-miljoner-for-att-forstarka-klimatomstallningen-i-stader",
       "source": "Viable Cities",
       "language": "sv",
       "published_at": "2026-11-25T15:32:55Z",
-      "source_excerpt": "Initiativen ska ytterligare förstärka samarbetet mellan städer och bidra till att skala upp lösningar som kan påskynda klimatomställningen, både i Sverige och internationellt. Inlägget Sju initiativ får 13 miljoner för att förstärka klimatomställningen i städer dök först upp på Viable Cities .",
+      "source_excerpt": "Initiativen ska ytterligare förstärka samarbetet mellan städer och bidra till att skala upp lösningar som kan påskynda klimatomställningen, både i Sverige och internationellt. Inlägget Åtta initiativ får 15 miljoner för att förstärka klimatomställningen i städer dök först upp på Viable Cities .",
       "agent_summary": "",
-      "source_fingerprint": "1000b216d2704c8861ef",
+      "source_fingerprint": "e000588647c0a5e2de20",
       "category": "Samhälle",
       "source_tier_bonus": 5,
       "positivity_score": 11,
@@ -114,21 +116,21 @@
       ],
       "public_eligible": true,
       "user_image": {
-        "url": "/news-images/user/a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a.webp",
-        "alt": "Sju initiativ får 13 miljoner för att förstärka klimatomställningen i städer",
-        "user_image_id": "a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a",
-        "match_score": 0.2464,
+        "url": "/news-images/user/3559646e-9dfb-4236-b91b-7fad3fce7837.webp",
+        "alt": "Åtta initiativ får 15 miljoner för att förstärka klimatomställningen i städer",
+        "user_image_id": "3559646e-9dfb-4236-b91b-7fad3fce7837",
+        "match_score": 0.2529,
         "width": 1280,
         "height": 848
       },
       "generated_image": {
-        "url": "/news-images/generated/7e6dec2d091306722144-1000b216-v1.svg",
+        "url": "/news-images/generated/7e6dec2d091306722144-e0005886-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
         "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "1000b216d2704c8861ef",
+        "source_fingerprint": "e000588647c0a5e2de20",
         "width": 1280,
         "height": 848,
-        "sha256": "d5550e4e111fa7dc05fd396d99b3bf58ef1bd3433ab50566ad28528ab005ca68"
+        "sha256": "225543a867828b694a5a63c678cf643e9f46060b683f9b978444aa451a0f8d35"
       }
     },
     {
@@ -248,6 +250,45 @@
       }
     },
     {
+      "id": "3d7af68ee599b20584bd",
+      "title": "Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
+      "url": "https://nyheter.ki.se/felicia-seemann-far-stod-fran-kaw-till-forskning-om-hjartsvikt",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-09T00:00:00Z",
+      "source_excerpt": "Felicia Seemann, vid gruppen klinisk fysiologi, Karolinska Institutet, har beviljats anslag inom satsningen DDLS och WASP finansierad av Knut och Alice Wallenbergs Stiftelse. Tillsammans med forskare vid Chalmers tekniska högskola ska projektet utveckla nya metoder för att upptäcka hjärtsvikt i ett tidigt skede genom att kombinera magnetkamerateknik med artificiell intelligens (AI).",
+      "agent_summary": "",
+      "source_fingerprint": "d9e7ad3e7631b5c7a7f4",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "beviljats",
+        "forskning",
+        "satsning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a.webp",
+        "alt": "Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
+        "user_image_id": "a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a",
+        "match_score": 0.2382,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/3d7af68ee599b20584bd-d9e7ad3e-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "d9e7ad3e7631b5c7a7f4",
+        "width": 1280,
+        "height": 848,
+        "sha256": "e22372010102130a266fb16e1e5346906df63e369f7d589f536778058241b980"
+      }
+    },
+    {
       "id": "7949595536007dd780a9",
       "title": "Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
       "url": "https://nyheter.ki.se/historisk-forskningssatsning-ki-far-leda-tva-excellenskluster-for-framtidens-medicin",
@@ -327,44 +368,6 @@
       }
     },
     {
-      "id": "d8302f2b5ee80bf25377",
-      "title": "Anslag från Hjärt-Lungfonden till forskning vid CLINTEC",
-      "url": "https://nyheter.ki.se/anslag-fran-hjart-lungfonden-till-forskning-vid-clintec",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-11-13T00:00:00Z",
-      "source_excerpt": "Peter Stenvinkel, professor vid institutionen för klinisk vetenskap, intervention och teknik (CLINTEC), har beviljats anslag från Hjärt-Lungfonden för forskning om tidigt vaskulärt åldrande.",
-      "agent_summary": "",
-      "source_fingerprint": "12ab99e7836714e466e6",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "beviljats",
-        "forskning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/3559646e-9dfb-4236-b91b-7fad3fce7837.webp",
-        "alt": "Anslag från Hjärt-Lungfonden till forskning vid CLINTEC",
-        "user_image_id": "3559646e-9dfb-4236-b91b-7fad3fce7837",
-        "match_score": 0.2739,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/d8302f2b5ee80bf25377-12ab99e7-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "12ab99e7836714e466e6",
-        "width": 1280,
-        "height": 848,
-        "sha256": "fcea0f916113baadcb3c697dbb50aa9d1964f4c4a00c02a818bf590bea9b14fd"
-      }
-    },
-    {
       "id": "772deb64d5f80c5b5454",
       "title": "Boyfriend Has Best Reaction To Surprise Foster Kittens",
       "url": "https://www.dailymotion.com/video/xamx6nm",
@@ -402,41 +405,40 @@
       "public_eligible": true
     },
     {
-      "id": "1c7409682b70bae6284f",
-      "title": "MedH-forskare får anslag från Astma- och Allergiförbundet",
-      "url": "https://nyheter.ki.se/medh-forskare-far-anslag-fran-astma-och-allergiforbundet-0",
+      "id": "2f2514ed7f8fdc062c04",
+      "title": "Anslag från Radiumhemmets Forskningsfonder till MMK-forskare",
+      "url": "https://nyheter.ki.se/anslag-fran-radiumhemmets-forskningsfonder-till-mmk-forskare",
       "source": "Karolinska Institutet",
       "language": "sv",
-      "published_at": "2026-12-08T00:00:00Z",
-      "source_excerpt": "Chris Tibbitt vid institutionen för medicin, Huddinge har beviljats anslag från Astma- och Allergiförbundets Forskningsfond.",
+      "published_at": "2026-12-09T00:00:00Z",
+      "source_excerpt": "Vid Radiumhemmets Forskningsfonders utdelning i december 2026 beviljades medel till 7 patientnära cancerforskningsprojekt vid institutionen för molekylär medicin och kirurgi. Grattis!",
       "agent_summary": "",
-      "source_fingerprint": "2884c8a5bd077c400571",
+      "source_fingerprint": "c8313e9b376a5bb0af2d",
       "category": "Hälsa",
       "source_tier_bonus": 5,
       "positivity_score": 9,
       "positive_signals": [
         "curated-positive-source",
         "anslag",
-        "beviljats",
         "forskning"
       ],
       "public_eligible": true,
       "user_image": {
         "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
-        "alt": "MedH-forskare får anslag från Astma- och Allergiförbundet",
+        "alt": "Anslag från Radiumhemmets Forskningsfonder till MMK-forskare",
         "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
         "match_score": 0.2381,
         "width": 1280,
         "height": 848
       },
       "generated_image": {
-        "url": "/news-images/generated/1c7409682b70bae6284f-2884c8a5-v1.svg",
+        "url": "/news-images/generated/2f2514ed7f8fdc062c04-c8313e9b-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
         "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "2884c8a5bd077c400571",
+        "source_fingerprint": "c8313e9b376a5bb0af2d",
         "width": 1280,
         "height": 848,
-        "sha256": "92dc3975eb6ddc61465fba46a134f39ee0e018a7d543060899400e444559c10b"
+        "sha256": "b8a8c1fe2a194b6896336f8d77dcb642a857e5544b2a85dcbd5229ebd22a8bce"
       }
     },
     {
@@ -691,17 +693,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "29e8c44b8113ccaedf22af01a1c6e49c7d7e5fe0f6ca5f6e7fa1d1aee56179d1"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/2c597370fcd2d7101965-3865ec318f937dccd98f-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Stärker blodprovets roll vid diagnostik av Alzheimers sjukdom",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "3865ec318f937dccd98f",
-        "width": 1280,
-        "height": 848,
-        "sha256": "3d477dae3ebdd7d43ed1291e9a684fd8fc756e5f567e5bd67ab9c7ac12e2eaeb",
-        "generated_at": "2026-12-09T07:29:58Z"
       }
     },
     {
@@ -1143,6 +1134,33 @@
       "public_eligible": true
     },
     {
+      "id": "d770dfe6650b8a23b768",
+      "title": "Ny metod kan bana väg för grafen i framtidens elektronik",
+      "url": "https://forskning.se/2026/12/09/ny-metod-kan-bana-vag-for-grafen-i-framtidens-elektronik",
+      "source": "Forskning.se",
+      "language": "sv",
+      "published_at": "2026-12-09T19:17:30Z",
+      "source_excerpt": "Grafen består av ett enda lager kolatomer och förenar flera ovanliga egenskaper. Materialet är extremt tunt och starkt samt leder elektricitet och värme mycket effektivt. Det har även elektroniska egenskaper som gör det intressant för bland annat snabb och energieffektiv elektronik, känsliga sensorer och avancerad kvantteknik. Sedan grafen isolerades för drygt 20 år sedan har […] Ny metod kan bana",
+      "agent_summary": "",
+      "source_fingerprint": "0a2caff0df9b09fb6664",
+      "source_image_verified": true,
+      "source_image_url": "https://forskning.se/app/uploads/2026/12/Grafen-1024x576.jpg",
+      "source_image_alt": "Ny metod kan bana väg för grafen i framtidens elektronik",
+      "source_image_credit": "Forskning.se",
+      "source_image_rights_url": "https://forskning.se/2026/12/09/ny-metod-kan-bana-vag-for-grafen-i-framtidens-elektronik",
+      "source_image_creator": "Forskning.se",
+      "source_image_source_url": "https://forskning.se/2026/12/09/ny-metod-kan-bana-vag-for-grafen-i-framtidens-elektronik",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "category": "Vetenskap",
+      "source_tier_bonus": 5,
+      "positivity_score": 7,
+      "positive_signals": [
+        "curated-positive-source",
+        "ny metod"
+      ],
+      "public_eligible": true
+    },
+    {
       "id": "1733eaa4f5f5cef37742",
       "title": "Krönika: Flockdjur som behöver känna hopp",
       "url": "https://www.natursidan.se/nyheter/kronika-flockdjur-som-behover-kanna-hopp",
@@ -1359,33 +1377,6 @@
         "surprise"
       ],
       "display_title_sv": "Pojkvännen fick den bästa alla hjärtans dag-presenten",
-      "public_eligible": true
-    },
-    {
-      "id": "6f980c11c96641a1299e",
-      "title": "MS kan förvärras trots effektiv behandling",
-      "url": "https://forskning.se/2026/12/08/ms-kan-forvarras-trots-effektiv-behandling",
-      "source": "Forskning.se",
-      "language": "sv",
-      "published_at": "2026-12-08T10:21:41Z",
-      "source_excerpt": "Under de senaste decennierna har behandlingen av sjukdomen MS förbättrats avsevärt. Ett av de mest använda läkemedlen i Sverige är rituximab, som verkar genom att slå ut en typ av immunceller som kallas B-celler. Trots att läkemedlet inte är formellt godkänt för behandling av MS används det i stor omfattning inom svensk sjukvård. Med hjälp […] MS kan förvärras trots effektiv behandling forskning.s",
-      "agent_summary": "",
-      "source_fingerprint": "4053b5fff4d7ff4cc00e",
-      "source_image_verified": true,
-      "source_image_url": "https://forskning.se/app/uploads/2026/12/ms-multipel-skleros-behandling-1024x576.jpg",
-      "source_image_alt": "MS kan förvärras trots effektiv behandling",
-      "source_image_credit": "Forskning.se",
-      "source_image_rights_url": "https://forskning.se/2026/12/08/ms-kan-forvarras-trots-effektiv-behandling",
-      "source_image_creator": "Forskning.se",
-      "source_image_source_url": "https://forskning.se/2026/12/08/ms-kan-forvarras-trots-effektiv-behandling",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "category": "Vetenskap",
-      "source_tier_bonus": 5,
-      "positivity_score": 6,
-      "positive_signals": [
-        "curated-positive-source",
-        "forskning"
-      ],
       "public_eligible": true
     },
     {
@@ -1724,7 +1715,7 @@
       "source_excerpt": "The way he melts into his new mom's arms ❤️ When Mandibulín was rescued, his injuries were so severe that rescuers suspected someone might have deliberately hurt him. Dodo editor Valentina follows his journey from those uncertain first days all the way to the day his new mom finally scooped him into her arms.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s1.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
+      "source_image_url": "https://s2.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
       "source_image_alt": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc3kone",
