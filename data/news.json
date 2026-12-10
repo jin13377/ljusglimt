@@ -286,6 +286,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "e22372010102130a266fb16e1e5346906df63e369f7d589f536778058241b980"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/3d7af68ee599b20584bd-d9e7ad3e7631b5c7a7f4-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "d9e7ad3e7631b5c7a7f4",
+        "width": 1280,
+        "height": 848,
+        "sha256": "abc607c1dab87a364dd8d9d3dbf8a41101acfcfb38c7e88a2048ae90302fa412",
+        "generated_at": "2026-12-10T01:18:32Z"
       }
     },
     {
