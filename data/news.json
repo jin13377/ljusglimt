@@ -284,6 +284,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "80a51ab90bbb0b7cc67d8d8ecd1306b9307e59b607a739d3243f66ed24aaa10e"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/6be155e588eaf9be04d6-ace217f9c02adc25eb47-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "ace217f9c02adc25eb47",
+        "width": 1280,
+        "height": 848,
+        "sha256": "55116384ae6cfb9e3b5446ded014566f13d06e53900edab1455a669cae2c11a9",
+        "generated_at": "2026-12-11T04:11:16Z"
       }
     },
     {
