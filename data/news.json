@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-10T01:18:00.948779Z",
+  "generated_at": "2026-12-11T04:10:50.640795Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "3d7af68ee599b20584bd",
-    "2f2514ed7f8fdc062c04",
-    "d770dfe6650b8a23b768"
+    "6be155e588eaf9be04d6",
+    "077b2b45597bd50d8a48"
   ],
   "fetch_errors": [
     {
@@ -250,6 +249,82 @@
       }
     },
     {
+      "id": "6be155e588eaf9be04d6",
+      "title": "Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
+      "url": "https://nyheter.ki.se/radiumhemmets-forskningsfonder-beviljar-anslag-till-25-forskare-vid-onkpat",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_excerpt": "Radiumhemmets Forskningsfonder delar ut rekordhöga 104 miljoner kronor till patientnära cancerforskning i Stockholmsområdet. Bland de 63 KI-forskare som beviljas projektanslag finns 25 forskare vid institutionen för onkologi-patologi (OnkPat).",
+      "agent_summary": "",
+      "source_fingerprint": "ace217f9c02adc25eb47",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "forskning",
+        "rekord"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
+        "alt": "Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
+        "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
+        "match_score": 0.2381,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/6be155e588eaf9be04d6-ace217f9-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "ace217f9c02adc25eb47",
+        "width": 1280,
+        "height": 848,
+        "sha256": "80a51ab90bbb0b7cc67d8d8ecd1306b9307e59b607a739d3243f66ed24aaa10e"
+      }
+    },
+    {
+      "id": "077b2b45597bd50d8a48",
+      "title": "Anslag till forskning om immunterapi vid muncancer",
+      "url": "https://nyheter.ki.se/anslag-till-forskning-om-immunterapi-vid-muncancer",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_excerpt": "Professor Lars Olaf Cardell vid institutionen för klinisk vetenskap, intervention och teknik (CLINTEC) har beviljats anslag från Radiumhemmets Forskningsfonder för forskning om immunterapi vid muncancer.",
+      "agent_summary": "",
+      "source_fingerprint": "b3323cbf227c9d19e247",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "beviljats",
+        "forskning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
+        "alt": "Anslag till forskning om immunterapi vid muncancer",
+        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
+        "match_score": 0.235,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/077b2b45597bd50d8a48-b3323cbf-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "b3323cbf227c9d19e247",
+        "width": 1280,
+        "height": 848,
+        "sha256": "0ba513d0db821898d9dc0f4fbb5dab1cf80ebd29de7029467e2d2f4245efd9c4"
+      }
+    },
+    {
       "id": "3d7af68ee599b20584bd",
       "title": "Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
       "url": "https://nyheter.ki.se/felicia-seemann-far-stod-fran-kaw-till-forskning-om-hjartsvikt",
@@ -286,17 +361,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "e22372010102130a266fb16e1e5346906df63e369f7d589f536778058241b980"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/3d7af68ee599b20584bd-d9e7ad3e7631b5c7a7f4-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "d9e7ad3e7631b5c7a7f4",
-        "width": 1280,
-        "height": 848,
-        "sha256": "abc607c1dab87a364dd8d9d3dbf8a41101acfcfb38c7e88a2048ae90302fa412",
-        "generated_at": "2026-12-10T01:18:32Z"
       }
     },
     {
@@ -338,47 +402,6 @@
       }
     },
     {
-      "id": "3885d0ed9fe4c90f390f",
-      "title": "12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
-      "url": "https://nyheter.ki.se/12-miljoner-fran-cancerfonden-till-forskning-for-tidigare-upptackt-av-ogoncancer",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-11-30T00:00:00Z",
-      "source_excerpt": "Uvealt melanom är en ovanlig men allvarlig form av ögoncancer där överlevnaden hittills har varit svår att förbättra. Med ett nytt anslag från Cancerfonden ska professor och överläkare Gustav Stålhammar, verksam vid Karolinska Institutet och S:t Eriks Ögonsjukhus, och hans team vidareutveckla en AI-modell och testa den hos optiker och på ögonkliniker runt om i Sverige.",
-      "agent_summary": "",
-      "source_fingerprint": "eebbd20c5142d3733e5b",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "forskning",
-        "upptäckt"
-      ],
-      "public_eligible": true,
-      "generated_image": {
-        "url": "/news-images/generated/3885d0ed9fe4c90f390f-eebbd20c-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "eebbd20c5142d3733e5b",
-        "width": 1280,
-        "height": 848,
-        "sha256": "e09e7c4da8d116d60e9af34065741a6e55bb650abbe7060fa75854591cd41dc7"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/3885d0ed9fe4c90f390f-eebbd20c5142d3733e5b-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: 12 miljoner från Cancerfonden till forskning för tidigare upptäckt av ögoncancer",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "eebbd20c5142d3733e5b",
-        "width": 1280,
-        "height": 848,
-        "sha256": "5d8f43a7d533bc79e5d1d3dcaef1a439f90b92b8c676a0983f5ca7a43172ec4e",
-        "generated_at": "2026-12-02T08:30:56Z"
-      }
-    },
-    {
       "id": "772deb64d5f80c5b5454",
       "title": "Boyfriend Has Best Reaction To Surprise Foster Kittens",
       "url": "https://www.dailymotion.com/video/xamx6nm",
@@ -414,43 +437,6 @@
       ],
       "display_title_sv": "Överraskningen med fosterkattungar gav pojkvännen bästa reaktionen",
       "public_eligible": true
-    },
-    {
-      "id": "2f2514ed7f8fdc062c04",
-      "title": "Anslag från Radiumhemmets Forskningsfonder till MMK-forskare",
-      "url": "https://nyheter.ki.se/anslag-fran-radiumhemmets-forskningsfonder-till-mmk-forskare",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-09T00:00:00Z",
-      "source_excerpt": "Vid Radiumhemmets Forskningsfonders utdelning i december 2026 beviljades medel till 7 patientnära cancerforskningsprojekt vid institutionen för molekylär medicin och kirurgi. Grattis!",
-      "agent_summary": "",
-      "source_fingerprint": "c8313e9b376a5bb0af2d",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 9,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "forskning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
-        "alt": "Anslag från Radiumhemmets Forskningsfonder till MMK-forskare",
-        "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
-        "match_score": 0.2381,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/2f2514ed7f8fdc062c04-c8313e9b-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "c8313e9b376a5bb0af2d",
-        "width": 1280,
-        "height": 848,
-        "sha256": "b8a8c1fe2a194b6896336f8d77dcb642a857e5544b2a85dcbd5229ebd22a8bce"
-      }
     },
     {
       "id": "de2c360f06a7d722d63a",
