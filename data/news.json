@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T04:10:50.640795Z",
+  "generated_at": "2026-12-12T03:57:58.489801Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "6be155e588eaf9be04d6",
-    "077b2b45597bd50d8a48"
+    "7de95a0d5ebe6a60e88a",
+    "2fda3390111f51a88237"
   ],
   "fetch_errors": [
     {
@@ -249,6 +249,82 @@
       }
     },
     {
+      "id": "7de95a0d5ebe6a60e88a",
+      "title": "Dawid Rutkowski tilldelas AI@KI Award för forskning om tidig upptäckt av bukspottkörtelcancer",
+      "url": "https://nyheter.ki.se/dawid-rutkowski-tilldelas-aiki-award-for-forskning-om-tidig-upptackt-av-bukspottkortelcancer",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source_excerpt": "Med hjälp av AI vill Dawid Rutkowski förbättra möjligheterna att upptäcka bukspottkörtelcancer i ett tidigare skede. Nu tilldelas han AI@KI Award 2026 för sina insatser. Priset är ett resultat av en donation från familjerna Lundblad och Thelin.",
+      "agent_summary": "",
+      "source_fingerprint": "9c328f2a5119403c4bda",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "donation",
+        "forskning",
+        "upptäckt"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
+        "alt": "Dawid Rutkowski tilldelas AI@KI Award för forskning om tidig upptäckt av bukspottkörtelcancer",
+        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
+        "match_score": 0.2432,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/7de95a0d5ebe6a60e88a-9c328f2a-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "9c328f2a5119403c4bda",
+        "width": 1280,
+        "height": 848,
+        "sha256": "186930117025446cc0cd27faed611d5f9b44ccbfab3b9bac5c7013ecde6e9943"
+      }
+    },
+    {
+      "id": "2fda3390111f51a88237",
+      "title": "Internationella samarbeten stärker arbetsterapeutbildningen",
+      "url": "https://nyheter.ki.se/internationella-samarbeten-starker-arbetsterapeutbildningen",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source_excerpt": "Genom internationella utbyten och samarbeten med lärosäten runt om i världen skapar arbetsterapeututbildningen vid Karolinska Institutet nya möjligheter för både studenter och lärare. Ett långvarigt europeiskt samarbete på magisternivå bidrar dessutom till att utveckla såväl utbildning som forskning.",
+      "agent_summary": "",
+      "source_fingerprint": "bd4317b1c0c3372738f9",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning",
+        "samarbete",
+        "stärker"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a.webp",
+        "alt": "Internationella samarbeten stärker arbetsterapeutbildningen",
+        "user_image_id": "a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a",
+        "match_score": 0.2382,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/2fda3390111f51a88237-bd4317b1-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "bd4317b1c0c3372738f9",
+        "width": 1280,
+        "height": 848,
+        "sha256": "6a32e875bd2fd017192a87bf6ea7ad075c75af73a87158fce15950ae9a4c80d6"
+      }
+    },
+    {
       "id": "6be155e588eaf9be04d6",
       "title": "Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
       "url": "https://nyheter.ki.se/radiumhemmets-forskningsfonder-beviljar-anslag-till-25-forskare-vid-onkpat",
@@ -284,17 +360,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "80a51ab90bbb0b7cc67d8d8ecd1306b9307e59b607a739d3243f66ed24aaa10e"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/6be155e588eaf9be04d6-ace217f9c02adc25eb47-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "ace217f9c02adc25eb47",
-        "width": 1280,
-        "height": 848,
-        "sha256": "55116384ae6cfb9e3b5446ded014566f13d06e53900edab1455a669cae2c11a9",
-        "generated_at": "2026-12-11T04:11:16Z"
       }
     },
     {
@@ -333,83 +398,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "0ba513d0db821898d9dc0f4fbb5dab1cf80ebd29de7029467e2d2f4245efd9c4"
-      }
-    },
-    {
-      "id": "3d7af68ee599b20584bd",
-      "title": "Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
-      "url": "https://nyheter.ki.se/felicia-seemann-far-stod-fran-kaw-till-forskning-om-hjartsvikt",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-09T00:00:00Z",
-      "source_excerpt": "Felicia Seemann, vid gruppen klinisk fysiologi, Karolinska Institutet, har beviljats anslag inom satsningen DDLS och WASP finansierad av Knut och Alice Wallenbergs Stiftelse. Tillsammans med forskare vid Chalmers tekniska högskola ska projektet utveckla nya metoder för att upptäcka hjärtsvikt i ett tidigt skede genom att kombinera magnetkamerateknik med artificiell intelligens (AI).",
-      "agent_summary": "",
-      "source_fingerprint": "d9e7ad3e7631b5c7a7f4",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "beviljats",
-        "forskning",
-        "satsning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a.webp",
-        "alt": "Felicia Seemann får stöd från KAW till forskning om hjärtsvikt",
-        "user_image_id": "a41b5c39-0a3a-4fe0-b02c-7ab72c5a292a",
-        "match_score": 0.2382,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/3d7af68ee599b20584bd-d9e7ad3e-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "d9e7ad3e7631b5c7a7f4",
-        "width": 1280,
-        "height": 848,
-        "sha256": "e22372010102130a266fb16e1e5346906df63e369f7d589f536778058241b980"
-      }
-    },
-    {
-      "id": "7949595536007dd780a9",
-      "title": "Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
-      "url": "https://nyheter.ki.se/historisk-forskningssatsning-ki-far-leda-tva-excellenskluster-for-framtidens-medicin",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_excerpt": "Karolinska Institutet får en central roll i en av Sveriges största satsningar på forskning och innovation. När Vetenskapsrådet och Vinnova för första gången beviljar medel till excellenskluster för banbrytande teknik får KI ansvar för att leda två av fem utvalda kluster. Tillsammans tilldelas de två inledningsvis drygt 814 miljoner kronor för forskning som kan bana väg för nya vacciner och mer trä",
-      "agent_summary": "",
-      "source_fingerprint": "0b618b5be3c579643f68",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "forskning",
-        "innovation",
-        "satsning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/290629d1-eec3-4f31-9644-49e96e973112-1.webp",
-        "alt": "Historisk forskningssatsning: KI får leda två excellenskluster för framtidens medicin",
-        "user_image_id": "290629d1-eec3-4f31-9644-49e96e973112-1",
-        "match_score": 0.2432,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/7949595536007dd780a9-0b618b5b-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "0b618b5be3c579643f68",
-        "width": 1280,
-        "height": 848,
-        "sha256": "a26cb929ca51000e60ba5f0494c9ddb7012b91b3c1cb8c600a7427b3e3da1b3e"
       }
     },
     {
@@ -1723,7 +1711,7 @@
       "source_excerpt": "The way he melts into his new mom's arms ❤️ When Mandibulín was rescued, his injuries were so severe that rescuers suspected someone might have deliberately hurt him. Dodo editor Valentina follows his journey from those uncertain first days all the way to the day his new mom finally scooped him into her arms.",
       "agent_summary": "",
       "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
+      "source_image_url": "https://s1.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
       "source_image_alt": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
       "source_image_credit": "The Dodo",
       "source_image_rights_url": "https://www.dailymotion.com/video/xc3kone",
