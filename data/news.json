@@ -284,6 +284,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "186930117025446cc0cd27faed611d5f9b44ccbfab3b9bac5c7013ecde6e9943"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/7de95a0d5ebe6a60e88a-9c328f2a5119403c4bda-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Dawid Rutkowski tilldelas AI@KI Award för forskning om tidig upptäckt av bukspottkörtelcancer",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "9c328f2a5119403c4bda",
+        "width": 1280,
+        "height": 848,
+        "sha256": "54e79f8103751718fba89306b2e4dd5c97d7aa50c850646bb8eab7a102eb9d04",
+        "generated_at": "2026-12-12T03:58:21Z"
       }
     },
     {
