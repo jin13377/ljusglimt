@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T02:20:59.634290Z",
+  "generated_at": "2026-12-15T08:19:14.214405Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "dd4dc41e0e19198d69db"
+    "66c27e9028253c9ff7a1"
   ],
   "fetch_errors": [
     {
@@ -1129,31 +1129,48 @@
       "public_eligible": true
     },
     {
-      "id": "d770dfe6650b8a23b768",
-      "title": "Ny metod kan bana väg för grafen i framtidens elektronik",
-      "url": "https://forskning.se/2026/12/09/ny-metod-kan-bana-vag-for-grafen-i-framtidens-elektronik",
-      "source": "Forskning.se",
+      "id": "66c27e9028253c9ff7a1",
+      "title": "Sociala företag begränsas av svagt stöd",
+      "url": "https://socialinnovation.se/nyheter/sociala-foretag-begransas-av-svagt-stod",
+      "source": "Mötesplats Social Innovation",
       "language": "sv",
-      "published_at": "2026-12-09T19:17:30Z",
-      "source_excerpt": "Grafen består av ett enda lager kolatomer och förenar flera ovanliga egenskaper. Materialet är extremt tunt och starkt samt leder elektricitet och värme mycket effektivt. Det har även elektroniska egenskaper som gör det intressant för bland annat snabb och energieffektiv elektronik, känsliga sensorer och avancerad kvantteknik. Sedan grafen isolerades för drygt 20 år sedan har […] Ny metod kan bana",
+      "published_at": "2026-12-14T10:10:08Z",
+      "source_excerpt": "Sociala företag utvecklar lösningar på samhällsproblem. Men stödet är ofta kortsiktigt och splittrat. Det visar en ny studie från Mötesplats Social Innovation. Rapporten Mot ett starkare ekosystem: Lärdomar från aktörer som stöttar sociala företag i Sverige bygger på intervjuer med organisationer som arbetar nära sociala företag runt om i landet. Bilden som framträder är tydlig...",
       "agent_summary": "",
-      "source_fingerprint": "0a2caff0df9b09fb6664",
-      "source_image_verified": true,
-      "source_image_url": "https://forskning.se/app/uploads/2026/12/Grafen-1024x576.jpg",
-      "source_image_alt": "Ny metod kan bana väg för grafen i framtidens elektronik",
-      "source_image_credit": "Forskning.se",
-      "source_image_rights_url": "https://forskning.se/2026/12/09/ny-metod-kan-bana-vag-for-grafen-i-framtidens-elektronik",
-      "source_image_creator": "Forskning.se",
-      "source_image_source_url": "https://forskning.se/2026/12/09/ny-metod-kan-bana-vag-for-grafen-i-framtidens-elektronik",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "category": "Vetenskap",
+      "source_fingerprint": "4dd8e0d67a377fbe4a64",
+      "source_video": {
+        "provider": "youtube",
+        "video_id": "G9d_QPTsHGc",
+        "embed_url": "https://www.youtube-nocookie.com/embed/G9d_QPTsHGc",
+        "source_url": "https://www.youtube.com/watch?v=G9d_QPTsHGc",
+        "title": "Sociala företag begränsas av svagt stöd"
+      },
+      "category": "Innovation",
       "source_tier_bonus": 5,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "ny metod"
+        "innovation",
+        "lösning"
       ],
-      "public_eligible": true
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/c17a6275-7192-431b-a468-a375743e3913-1.webp",
+        "alt": "Sociala företag begränsas av svagt stöd",
+        "user_image_id": "c17a6275-7192-431b-a468-a375743e3913-1",
+        "match_score": 0.2425,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/66c27e9028253c9ff7a1-4dd8e0d6-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "4dd8e0d67a377fbe4a64",
+        "width": 1280,
+        "height": 848,
+        "sha256": "d8c570953dcd7b55fe1c565deccc2131a66114fc1e2aff59242370426358abf4"
+      }
     },
     {
       "id": "1733eaa4f5f5cef37742",
@@ -1701,33 +1718,39 @@
       "public_eligible": false
     },
     {
-      "id": "dd4dc41e0e19198d69db",
-      "title": "Instead of Breast Cancer Surgery, Tumors Can be Frozen – Phase III Trial is 100% Successful",
-      "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful",
-      "source": "Good News Network",
+      "id": "eb2020170748df4075eb",
+      "title": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
+      "url": "https://www.dailymotion.com/video/xc3kone",
+      "source": "The Dodo",
       "language": "en",
-      "published_at": "2026-12-12T13:00:14Z",
-      "source_excerpt": "Surgery has been the standard treatment for early-stage breast cancer for many years—but the procedure can be invasive, carry some risks, and require anesthesia and recovery. There is, however, a less invasive outpatient procedure that can freeze the cancer tumors, depriving their cells of oxygen, thus destroying cancerous tissue. A new study of the procedure […] The post Instead of Breast Cancer ",
+      "published_at": "2026-12-08T15:04:05Z",
+      "source_excerpt": "The way he melts into his new mom's arms ❤️ When Mandibulín was rescued, his injuries were so severe that rescuers suspected someone might have deliberately hurt him. Dodo editor Valentina follows his journey from those uncertain first days all the way to the day his new mom finally scooped him into her arms.",
       "agent_summary": "",
-      "source_fingerprint": "a3871fd1dc506c4075cb",
-      "source_tier_bonus": 2,
+      "source_image_verified": true,
+      "source_image_url": "https://s2.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
+      "source_image_alt": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
+      "source_image_credit": "The Dodo",
+      "source_image_rights_url": "https://www.dailymotion.com/video/xc3kone",
+      "source_image_creator": "The Dodo",
+      "source_image_source_url": "https://www.dailymotion.com/video/xc3kone",
+      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
+      "source_video": {
+        "provider": "dailymotion",
+        "video_id": "xc3kone",
+        "embed_url": "https://geo.dailymotion.com/player.html?video=xc3kone",
+        "source_url": "https://www.dailymotion.com/video/xc3kone",
+        "title": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life"
+      },
+      "source_fingerprint": "0358feaaabdebde3b0c4",
+      "category": "Djur",
+      "source_tier_bonus": 4,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "recovery",
-        "success",
-        "treat",
-        "treatment"
+        "puppy",
+        "rescue"
       ],
-      "public_eligible": false,
-      "user_image": {
-        "url": "/news-images/user/c17a6275-7192-431b-a468-a375743e3913-1.webp",
-        "alt": "Instead of Breast Cancer Surgery, Tumors Can be Frozen – Phase III Trial is 100% Successful",
-        "user_image_id": "c17a6275-7192-431b-a468-a375743e3913-1",
-        "match_score": 0.2425,
-        "width": 1280,
-        "height": 848
-      }
+      "public_eligible": false
     }
   ]
 }
