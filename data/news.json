@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T08:19:14.214405Z",
+  "generated_at": "2026-12-16T04:56:30.206081Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "66c27e9028253c9ff7a1"
+    "6a37edf666a58c5e7ccf"
   ],
   "fetch_errors": [
     {
@@ -1170,17 +1170,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "d8c570953dcd7b55fe1c565deccc2131a66114fc1e2aff59242370426358abf4"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/66c27e9028253c9ff7a1-4dd8e0d67a377fbe4a64-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Sociala företag begränsas av svagt stöd",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "4dd8e0d67a377fbe4a64",
-        "width": 1280,
-        "height": 848,
-        "sha256": "6c808fe66761d0030d878cfa3acfff82ab9095c09450e330315b943442546c8b",
-        "generated_at": "2026-12-15T08:19:42Z"
       }
     },
     {
@@ -1729,39 +1718,34 @@
       "public_eligible": false
     },
     {
-      "id": "eb2020170748df4075eb",
-      "title": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
-      "url": "https://www.dailymotion.com/video/xc3kone",
-      "source": "The Dodo",
+      "id": "6a37edf666a58c5e7ccf",
+      "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+      "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive",
+      "source": "Good News Network – djur",
       "language": "en",
-      "published_at": "2026-12-08T15:04:05Z",
-      "source_excerpt": "The way he melts into his new mom's arms ❤️ When Mandibulín was rescued, his injuries were so severe that rescuers suspected someone might have deliberately hurt him. Dodo editor Valentina follows his journey from those uncertain first days all the way to the day his new mom finally scooped him into her arms.",
+      "published_at": "2026-12-15T12:38:42Z",
+      "source_excerpt": "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend. Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving strangely. What he didn’t know was that she was deliberately trying to flag him down. She led Wallace to […] The post Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive appeared first on",
       "agent_summary": "",
-      "source_image_verified": true,
-      "source_image_url": "https://s2.dmcdn.net/v/hcqpA1h67aHpRCywL/x720",
-      "source_image_alt": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life",
-      "source_image_credit": "The Dodo",
-      "source_image_rights_url": "https://www.dailymotion.com/video/xc3kone",
-      "source_image_creator": "The Dodo",
-      "source_image_source_url": "https://www.dailymotion.com/video/xc3kone",
-      "source_image_verification_method": "dailymotion-api-thumbnail-v1",
-      "source_video": {
-        "provider": "dailymotion",
-        "video_id": "xc3kone",
-        "embed_url": "https://geo.dailymotion.com/player.html?video=xc3kone",
-        "source_url": "https://www.dailymotion.com/video/xc3kone",
-        "title": "Puppy Hurt On Purpose Meets A Superhero Who Changes His Life"
-      },
-      "source_fingerprint": "0358feaaabdebde3b0c4",
+      "source_fingerprint": "af83dbb7212fbcdd2600",
       "category": "Djur",
-      "source_tier_bonus": 4,
+      "source_tier_bonus": 2,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "puppy",
+        "best friend",
+        "friend",
+        "play",
         "rescue"
       ],
-      "public_eligible": false
+      "public_eligible": false,
+      "user_image": {
+        "url": "/news-images/user/2091a644-1eb7-45ff-afae-1a9300f1c839.webp",
+        "alt": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+        "user_image_id": "2091a644-1eb7-45ff-afae-1a9300f1c839",
+        "match_score": 0.2462,
+        "width": 1280,
+        "height": 848
+      }
     }
   ]
 }
