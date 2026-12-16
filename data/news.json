@@ -1,14 +1,20 @@
 {
-  "generated_at": "2026-12-16T04:56:30.206081Z",
+  "generated_at": "2026-12-16T20:09:23.599940Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [
-    "6a37edf666a58c5e7ccf"
+    "21fa818e9a8fac74d733",
+    "d60b22f9890be7bd46f6",
+    "675250b4aa37d0c9f4df"
   ],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Viable Cities",
+      "error": "The read operation timed out"
     }
   ],
   "items": [
@@ -324,82 +330,6 @@
       }
     },
     {
-      "id": "6be155e588eaf9be04d6",
-      "title": "Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
-      "url": "https://nyheter.ki.se/radiumhemmets-forskningsfonder-beviljar-anslag-till-25-forskare-vid-onkpat",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-10T00:00:00Z",
-      "source_excerpt": "Radiumhemmets Forskningsfonder delar ut rekordhöga 104 miljoner kronor till patientnära cancerforskning i Stockholmsområdet. Bland de 63 KI-forskare som beviljas projektanslag finns 25 forskare vid institutionen för onkologi-patologi (OnkPat).",
-      "agent_summary": "",
-      "source_fingerprint": "ace217f9c02adc25eb47",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "forskning",
-        "rekord"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
-        "alt": "Radiumhemmets Forskningsfonder beviljar anslag till 25 forskare vid OnkPat",
-        "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
-        "match_score": 0.2381,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/6be155e588eaf9be04d6-ace217f9-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "ace217f9c02adc25eb47",
-        "width": 1280,
-        "height": 848,
-        "sha256": "80a51ab90bbb0b7cc67d8d8ecd1306b9307e59b607a739d3243f66ed24aaa10e"
-      }
-    },
-    {
-      "id": "077b2b45597bd50d8a48",
-      "title": "Anslag till forskning om immunterapi vid muncancer",
-      "url": "https://nyheter.ki.se/anslag-till-forskning-om-immunterapi-vid-muncancer",
-      "source": "Karolinska Institutet",
-      "language": "sv",
-      "published_at": "2026-12-10T00:00:00Z",
-      "source_excerpt": "Professor Lars Olaf Cardell vid institutionen för klinisk vetenskap, intervention och teknik (CLINTEC) har beviljats anslag från Radiumhemmets Forskningsfonder för forskning om immunterapi vid muncancer.",
-      "agent_summary": "",
-      "source_fingerprint": "b3323cbf227c9d19e247",
-      "category": "Hälsa",
-      "source_tier_bonus": 5,
-      "positivity_score": 10,
-      "positive_signals": [
-        "curated-positive-source",
-        "anslag",
-        "beviljats",
-        "forskning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
-        "alt": "Anslag till forskning om immunterapi vid muncancer",
-        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
-        "match_score": 0.235,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/077b2b45597bd50d8a48-b3323cbf-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "b3323cbf227c9d19e247",
-        "width": 1280,
-        "height": 848,
-        "sha256": "0ba513d0db821898d9dc0f4fbb5dab1cf80ebd29de7029467e2d2f4245efd9c4"
-      }
-    },
-    {
       "id": "772deb64d5f80c5b5454",
       "title": "Boyfriend Has Best Reaction To Surprise Foster Kittens",
       "url": "https://www.dailymotion.com/video/xamx6nm",
@@ -435,6 +365,44 @@
       ],
       "display_title_sv": "Överraskningen med fosterkattungar gav pojkvännen bästa reaktionen",
       "public_eligible": true
+    },
+    {
+      "id": "21fa818e9a8fac74d733",
+      "title": "Två FyFa-forskare får bidrag från Vetenskapsrådet för banbrytande forskning",
+      "url": "https://nyheter.ki.se/tva-fyfa-forskare-far-bidrag-fran-vetenskapsradet-for-banbrytande-forskning",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source_excerpt": "Kan moderkakan påverka hur hjärnan utvecklas? Och finns det ännu oupptäckta sätt för kroppens celler att signalera? Två forskare vid institutionen för fysiologi och farmakologi (FyFa) vid Karolinska Institutet har beviljats två miljoner kronor vardera från Vetenskapsrådet för att utforska forskningsidéer som kan öppna nya vägar inom medicinsk forskning.",
+      "agent_summary": "",
+      "source_fingerprint": "f79518d6ab5c15f73103",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 9,
+      "positive_signals": [
+        "curated-positive-source",
+        "beviljats",
+        "forskning",
+        "upptäckt"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/6c8c7eb1-698f-4124-b28e-e36c60416fca.webp",
+        "alt": "Två FyFa-forskare får bidrag från Vetenskapsrådet för banbrytande forskning",
+        "user_image_id": "6c8c7eb1-698f-4124-b28e-e36c60416fca",
+        "match_score": 0.2381,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/21fa818e9a8fac74d733-f79518d6-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "f79518d6ab5c15f73103",
+        "width": 1280,
+        "height": 848,
+        "sha256": "b1a36f66fbaa77b59db4d2b182e0cc99701bfd7b8514823b78925b3ec37d5854"
+      }
     },
     {
       "id": "de2c360f06a7d722d63a",
@@ -651,6 +619,44 @@
         "width": 1280,
         "height": 848,
         "sha256": "11240f3acc168198561ea55675722513c5d8de072aec5ea7a10b47b1cfa69b61"
+      }
+    },
+    {
+      "id": "d60b22f9890be7bd46f6",
+      "title": "Fem KI-forskare får 38,5 miljoner kronor från Wallenbergstiftelserna",
+      "url": "https://nyheter.ki.se/fem-ki-forskare-far-385-miljoner-kronor-fran-wallenbergstiftelserna",
+      "source": "Karolinska Institutet",
+      "language": "sv",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source_excerpt": "Fem forskare vid Karolinska Institutet får sammanlagt 38,5 miljoner kronor till projekt om bland annat luktsinne, aptit, arbetsliv och social inlärning. Anslagen ingår i Wallenbergstiftelsernas satsning på grundforskning inom humaniora och samhällsvetenskap, där totalt 58 projekt får dela på 400 miljoner kronor.",
+      "agent_summary": "",
+      "source_fingerprint": "47381f5745eec6b082fb",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 8,
+      "positive_signals": [
+        "curated-positive-source",
+        "anslag",
+        "forskning",
+        "satsning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
+        "alt": "Fem KI-forskare får 38,5 miljoner kronor från Wallenbergstiftelserna",
+        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
+        "match_score": 0.235,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/d60b22f9890be7bd46f6-47381f57-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "47381f5745eec6b082fb",
+        "width": 1280,
+        "height": 848,
+        "sha256": "3060c10d1bef3de3adab748068e207697631ac13be9c6b68add0a99e46505977"
       }
     },
     {
@@ -1129,6 +1135,34 @@
       "public_eligible": true
     },
     {
+      "id": "675250b4aa37d0c9f4df",
+      "title": "Barns tandhälsa har förbättrats stort på hundra år",
+      "url": "https://forskning.se/2026/12/16/barns-tandhalsa-har-forbattrats-stort-pa-hundra-ar",
+      "source": "Forskning.se",
+      "language": "sv",
+      "published_at": "2026-12-16T18:04:08Z",
+      "source_excerpt": "Tandhälsan bland svenska barn och unga har förbättrats, mest bland barn i skolåldern. En analys av hundra års kariesdata vid Göteborgs universitet pekar på behovet av att anpassa det förebyggande arbetet efter ålder. Barns tandhälsa har förbättrats stort på hundra år forskning.se .",
+      "agent_summary": "",
+      "source_fingerprint": "c75f6cd846d167be5643",
+      "source_image_verified": true,
+      "source_image_url": "https://forskning.se/app/uploads/2026/12/pojke-tandundersokning-1024x576.jpg",
+      "source_image_alt": "Barns tandhälsa har förbättrats stort på hundra år",
+      "source_image_credit": "Forskning.se",
+      "source_image_rights_url": "https://forskning.se/2026/12/16/barns-tandhalsa-har-forbattrats-stort-pa-hundra-ar",
+      "source_image_creator": "Forskning.se",
+      "source_image_source_url": "https://forskning.se/2026/12/16/barns-tandhalsa-har-forbattrats-stort-pa-hundra-ar",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "category": "Vetenskap",
+      "source_tier_bonus": 5,
+      "positivity_score": 7,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning",
+        "förebygga"
+      ],
+      "public_eligible": true
+    },
+    {
       "id": "66c27e9028253c9ff7a1",
       "title": "Sociala företag begränsas av svagt stöd",
       "url": "https://socialinnovation.se/nyheter/sociala-foretag-begransas-av-svagt-stod",
@@ -1316,43 +1350,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "cb6058de8049cfa7db11eafef811519cfb8f3afd3c37c4d4b711a3f574092078"
-      }
-    },
-    {
-      "id": "b12cb355fc7b3caab002",
-      "title": "Viable Cities till COP31",
-      "url": "https://viablecities.se/kalender/viable-cities-pa-cop31",
-      "source": "Viable Cities",
-      "language": "sv",
-      "published_at": "2026-11-09T08:49:56Z",
-      "source_excerpt": "Med erfarenheter från Klimatkontrakt 2030 i bagaget medverkar Viable Cities i COP31. Bland annat kommer vi att tala om systemdemonstratorer och nya lösningar för finansiering av klimatomställningen. Inlägget Viable Cities till COP31 dök först upp på Viable Cities .",
-      "agent_summary": "",
-      "source_fingerprint": "254b5569b50e4c3b3b8d",
-      "category": "Samhälle",
-      "source_tier_bonus": 5,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "lösning",
-        "omställning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3.webp",
-        "alt": "Viable Cities till COP31",
-        "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3",
-        "match_score": 0.253,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/b12cb355fc7b3caab002-254b5569-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "254b5569b50e4c3b3b8d",
-        "width": 1280,
-        "height": 848,
-        "sha256": "90323e6c1b40f368f2b7379ff1515d5e6322be4f9333a6c29cdc59dec9863d04"
       }
     },
     {
