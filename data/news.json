@@ -402,6 +402,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "b1a36f66fbaa77b59db4d2b182e0cc99701bfd7b8514823b78925b3ec37d5854"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/21fa818e9a8fac74d733-f79518d6ab5c15f73103-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Två FyFa-forskare får bidrag från Vetenskapsrådet för banbrytande forskning",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "f79518d6ab5c15f73103",
+        "width": 1280,
+        "height": 848,
+        "sha256": "3a79620320ff7cf3d3e8f329828fde5390bab40f046d0f092fe46264de6bcee7",
+        "generated_at": "2026-12-16T20:10:05Z"
       }
     },
     {
