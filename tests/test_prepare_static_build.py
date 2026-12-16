@@ -73,6 +73,21 @@ class PrepareStaticBuildTests(unittest.TestCase):
             self.assertIn('src="/assets/app.js"', article_html)
             self.assertNotIn('<link rel="canonical" href="https://ljusglimt.daniel-eklund1981.workers.dev/">', article_html)
 
+    def test_swedish_feed_item_without_summary_gets_a_route_but_not_english_or_ineligible(self):
+        base = {"published_at": "2026-07-18T10:00:00Z", "source": "Källan", "source_excerpt": "Svensk källingress."}
+        items = [
+            {**base, "id": "1" * 20, "title": "Svensk rubrik", "language": "sv", "public_eligible": True, "url": "https://example.com/a"},
+            {**base, "id": "2" * 20, "title": "English title", "language": "en", "public_eligible": True, "url": "https://example.com/b"},
+            {**base, "id": "3" * 20, "title": "Ej publik", "language": "sv", "public_eligible": False, "url": "https://example.com/c"},
+        ]
+        temporary_directory, output, result = self.run_build([self.valid_seed()], items)
+        with temporary_directory:
+            self.assertEqual(result.returncode, 0, result.stderr)
+            manifest = json.loads((output / "seo" / "article-slugs.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest, sorted([SEED_SLUG, "svensk-rubrik-111111"]))
+            html = (output / "seo" / "articles" / "svensk-rubrik-111111.html").read_text(encoding="utf-8")
+            self.assertIn("<h1>Svensk rubrik</h1><p>Svensk källingress.</p>", html)
+
     def test_category_fallbacks_reference_real_webp_files(self):
         categories = ["Hälsa", "Miljö", "Natur", "Vetenskap", "Kultur", "Människor", "Framsteg", "Djur", "unknown"]
         articles = [self.valid_seed(slug=f"category-{index}", category=category) for index, category in enumerate(categories)]

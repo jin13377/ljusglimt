@@ -104,20 +104,24 @@ const seedServerArticles = seed.articles.map((article) => {
   return normalized
 })
 const fetchedServerArticles = news.items
-  .filter((article) => article.public_eligible && article.display_title_sv && article.agent_summary)
+  // Mirror the client feed rule (src/lib/news.ts isSuitableForPublicFeed): a public-eligible Swedish item is
+  // shown in the feed even without display_title_sv/agent_summary, so it must also get a server-readable route.
+  .filter((article) => article.public_eligible && (isText(article.display_title_sv) || article.language === 'sv'))
   .map((article) => {
     if (!isText(article.title) || !/^[a-f0-9]{20}$/.test(article.id || '')) throw new Error('Fetched article has invalid title or id')
     const category = isText(article.category) ? article.category : 'Framsteg'
     return requireArticleFields({
       slug: `${slugify(article.title)}-${article.id.slice(0, 6)}`,
-      title: article.display_title_sv,
-      description: article.agent_summary,
+      title: isText(article.display_title_sv) ? article.display_title_sv.trim() : article.title,
+      description: [article.agent_summary, article.source_excerpt].find(isText)?.trim() || 'Kort källnotis utan sammanfattning.',
       publishedAt: article.published_at,
       category,
       source: sourceNames[article.source] || article.source || 'Originalkälla',
       sourceUrl: safeHttpsUrl(article.url),
       image: resolveArticleImage(article, category),
       origin: 'fetched',
+      // Only fully summarized items were indexed before; keep the sitemap/indexing footprint unchanged.
+      indexed: isText(article.display_title_sv) && isText(article.agent_summary),
     }, 'Fetched')
   })
 const serverArticles = [...seedServerArticles, ...fetchedServerArticles]
@@ -133,7 +137,7 @@ const staticPages = [
   { path: '/forum', priority: '0.7', frequency: 'daily' },
   { path: '/om', priority: '0.5', frequency: 'monthly' },
 ]
-const articlePages = serverArticles.map((article) => ({
+const articlePages = serverArticles.filter((article) => article.indexed !== false).map((article) => ({
   path: `/nyhet/${encodeURIComponent(article.slug)}`,
   updated: article.publishedAt,
   image: article.image,
@@ -177,6 +181,7 @@ const renderArticleHtml = (shell, article) => {
   html = upsertHead(html, /<meta\s+name=["']twitter:title["'][^>]*>/i, `<meta name="twitter:title" content="${escapeHtml(title)}">`)
   html = upsertHead(html, /<meta\s+name=["']twitter:description["'][^>]*>/i, `<meta name="twitter:description" content="${escapeHtml(article.description)}">`)
   html = upsertHead(html, /<meta\s+name=["']twitter:image["'][^>]*>/i, `<meta name="twitter:image" content="${escapeHtml(article.image)}">`)
+  if (article.indexed === false) html = upsertHead(html, /<meta\s+name=["']robots["'][^>]*>/i, '<meta name="robots" content="noindex, follow">')
   html = html.replace('</head>', `<script type="application/ld+json" data-ljusglimt-jsonld="true">${jsonLd}</script>\n</head>`)
   const source = article.sourceUrl
     ? `<a href="${escapeHtml(article.sourceUrl)}">${escapeHtml(article.source)}</a>`
