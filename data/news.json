@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-12-17T03:02:39.029595Z",
+  "generated_at": "2026-12-17T17:05:20.744706Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "05fcb07dd6e193d69d36"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
@@ -1707,31 +1709,29 @@
       "public_eligible": false
     },
     {
-      "id": "6a37edf666a58c5e7ccf",
-      "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
-      "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive",
-      "source": "Good News Network – djur",
+      "id": "05fcb07dd6e193d69d36",
+      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+      "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown",
+      "source": "Good News Network",
       "language": "en",
-      "published_at": "2026-12-15T12:38:42Z",
-      "source_excerpt": "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend. Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving strangely. What he didn’t know was that she was deliberately trying to flag him down. She led Wallace to […] The post Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive appeared first on",
+      "published_at": "2026-12-17T15:22:24Z",
+      "source_excerpt": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her. For her 105th, they threw her a winter wonderland prom, complete with a tiara, a live DJ and friends dressed to the nines. Taylor turned 105 on Dec. 13 and has […] The post Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Bi",
       "agent_summary": "",
-      "source_fingerprint": "af83dbb7212fbcdd2600",
-      "category": "Djur",
+      "source_fingerprint": "10fa5fd580dd9f98bf97",
       "source_tier_bonus": 2,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "best friend",
+        "community",
         "friend",
-        "play",
-        "rescue"
+        "together"
       ],
       "public_eligible": false,
       "user_image": {
-        "url": "/news-images/user/2091a644-1eb7-45ff-afae-1a9300f1c839.webp",
-        "alt": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
-        "user_image_id": "2091a644-1eb7-45ff-afae-1a9300f1c839",
-        "match_score": 0.2462,
+        "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3.webp",
+        "alt": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+        "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3",
+        "match_score": 0.253,
         "width": 1280,
         "height": 848
       }
