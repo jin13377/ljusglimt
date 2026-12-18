@@ -650,6 +650,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "c731c809c585688206a2547def3886d6daa7b221f3f9bd582fe7f0b779d8cd1b"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/91017555f18385dca988-1837c0b4296c6ed14505-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: MedH-forskare får anslag från Cancer- och allergifonden",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "1837c0b4296c6ed14505",
+        "width": 1280,
+        "height": 848,
+        "sha256": "1c911d528cb4a5069190eeab00cf3859f021f4e5eae285f8b9b9a1735834f942",
+        "generated_at": "2026-12-18T16:37:52Z"
       }
     },
     {
