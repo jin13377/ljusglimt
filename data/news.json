@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-17T17:05:20.744706Z",
+  "generated_at": "2026-12-18T01:57:15.422141Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [
-    "05fcb07dd6e193d69d36"
-  ],
+  "new_item_ids": [],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Karolinska Institutet",
+      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
     }
   ],
   "items": [
