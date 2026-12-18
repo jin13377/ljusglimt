@@ -1,16 +1,14 @@
 {
-  "generated_at": "2026-12-18T01:57:15.422141Z",
+  "generated_at": "2026-12-18T16:37:28.383058Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "91017555f18385dca988"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Karolinska Institutet",
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
     }
   ],
   "items": [
@@ -618,41 +616,40 @@
       }
     },
     {
-      "id": "d60b22f9890be7bd46f6",
-      "title": "Fem KI-forskare får 38,5 miljoner kronor från Wallenbergstiftelserna",
-      "url": "https://nyheter.ki.se/fem-ki-forskare-far-385-miljoner-kronor-fran-wallenbergstiftelserna",
+      "id": "91017555f18385dca988",
+      "title": "MedH-forskare får anslag från Cancer- och allergifonden",
+      "url": "https://nyheter.ki.se/medh-forskare-far-anslag-fran-cancer-och-allergifonden",
       "source": "Karolinska Institutet",
       "language": "sv",
-      "published_at": "2026-12-16T00:00:00Z",
-      "source_excerpt": "Fem forskare vid Karolinska Institutet får sammanlagt 38,5 miljoner kronor till projekt om bland annat luktsinne, aptit, arbetsliv och social inlärning. Anslagen ingår i Wallenbergstiftelsernas satsning på grundforskning inom humaniora och samhällsvetenskap, där totalt 58 projekt får dela på 400 miljoner kronor.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source_excerpt": "Miroslav Vujasinovic vid institutionen för medicin, Huddinge har beviljats anslag från Cancer- och allergifonden.",
       "agent_summary": "",
-      "source_fingerprint": "47381f5745eec6b082fb",
+      "source_fingerprint": "1837c0b4296c6ed14505",
       "category": "Hälsa",
       "source_tier_bonus": 5,
       "positivity_score": 8,
       "positive_signals": [
         "curated-positive-source",
         "anslag",
-        "forskning",
-        "satsning"
+        "beviljats"
       ],
       "public_eligible": true,
       "user_image": {
         "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
-        "alt": "Fem KI-forskare får 38,5 miljoner kronor från Wallenbergstiftelserna",
+        "alt": "MedH-forskare får anslag från Cancer- och allergifonden",
         "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
         "match_score": 0.235,
         "width": 1280,
         "height": 848
       },
       "generated_image": {
-        "url": "/news-images/generated/d60b22f9890be7bd46f6-47381f57-v1.svg",
+        "url": "/news-images/generated/91017555f18385dca988-1837c0b4-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
         "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "47381f5745eec6b082fb",
+        "source_fingerprint": "1837c0b4296c6ed14505",
         "width": 1280,
         "height": 848,
-        "sha256": "3060c10d1bef3de3adab748068e207697631ac13be9c6b68add0a99e46505977"
+        "sha256": "c731c809c585688206a2547def3886d6daa7b221f3f9bd582fe7f0b779d8cd1b"
       }
     },
     {
