@@ -1378,6 +1378,17 @@
         "width": 1280,
         "height": 848,
         "sha256": "ebde9e27b6a8fe961304279caa2e2572d43eea1e2db33111325cab51e497cd3c"
+      },
+      "ai_image": {
+        "url": "/news-images/ai/articles/89c9494a3fa9b8ebe59b-288c5d1e33a24b51051e-v1.webp",
+        "alt": "Konceptuell AI-illustration till nyheten: Podd: Testosteron – lagom är bäst",
+        "model": "cf-lucid-origin",
+        "prompt_version": "cf-editorial-photo-v1",
+        "source_fingerprint": "288c5d1e33a24b51051e",
+        "width": 1280,
+        "height": 848,
+        "sha256": "123921ec6a7c9fc57d1b1a212765eb7add3e01032243448f3da57e67a6951a6f",
+        "generated_at": "2026-12-22T17:51:35Z"
       }
     },
     {
