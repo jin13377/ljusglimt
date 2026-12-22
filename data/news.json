@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:04:13.978542Z",
+  "generated_at": "2026-12-22T03:41:52.008235Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [],
@@ -1706,28 +1706,27 @@
       "public_eligible": false
     },
     {
-      "id": "21dc4c299301d1965f57",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
-      "source": "NASA News Releases",
+      "id": "05fcb07dd6e193d69d36",
+      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+      "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown",
+      "source": "Good News Network",
       "language": "en",
-      "published_at": "2026-12-18T23:22:21Z",
-      "source_excerpt": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+      "published_at": "2026-12-17T15:22:24Z",
+      "source_excerpt": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her. For her 105th, they threw her a winter wonderland prom, complete with a tiara, a live DJ and friends dressed to the nines. Taylor turned 105 on Dec. 13 and has […] The post Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Bi",
       "agent_summary": "",
-      "source_fingerprint": "354320c76f5acf9c2270",
-      "source_tier_bonus": 1,
+      "source_fingerprint": "10fa5fd580dd9f98bf97",
+      "source_tier_bonus": 2,
       "positivity_score": 7,
       "positive_signals": [
         "curated-positive-source",
-        "innovation",
-        "mission",
-        "research",
-        "technology"
+        "community",
+        "friend",
+        "together"
       ],
       "public_eligible": false,
       "user_image": {
         "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3.webp",
-        "alt": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+        "alt": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
         "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3",
         "match_score": 0.253,
         "width": 1280,
