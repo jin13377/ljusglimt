@@ -1,8 +1,11 @@
 {
-  "generated_at": "2026-12-22T03:41:52.008235Z",
+  "generated_at": "2026-12-22T17:51:08.010792Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "303050b0dd60148a8e58",
+    "89c9494a3fa9b8ebe59b"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
@@ -1052,43 +1055,6 @@
       "public_eligible": true
     },
     {
-      "id": "2c12a3a29aca56444a8b",
-      "title": "Klimatfrukost #46: När efterfrågan och lösningar kan mötas för att halvera byggandets utsläpp",
-      "url": "https://viablecities.se/klimatfrukost-46-nar-efterfragan-och-losningar-kan-motas-for-att-halvera-byggandets-utslapp",
-      "source": "Viable Cities",
-      "language": "sv",
-      "published_at": "2026-09-23T10:01:31Z",
-      "source_excerpt": "Byggbranschen och beställarna utgör tillsammans en stark drivkraft för omställningen. Byggbranschen visar vad som är möjligt och välkomnar högre ambitioner, samtidigt som beställarna skapar efterfrågan på de lösningar som krävs. Inlägget Klimatfrukost #46: När efterfrågan och lösningar kan mötas för att halvera byggandets utsläpp dök först upp på Viable Cities .",
-      "agent_summary": "",
-      "source_fingerprint": "51275cdf390b4e84e051",
-      "category": "Samhälle",
-      "source_tier_bonus": 5,
-      "positivity_score": 8,
-      "positive_signals": [
-        "curated-positive-source",
-        "lösning",
-        "omställning"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/491483e7-00f4-4581-9c4d-ba3853e16f74-1.webp",
-        "alt": "Klimatfrukost #46: När efterfrågan och lösningar kan mötas för att halvera byggandets utsläpp",
-        "user_image_id": "491483e7-00f4-4581-9c4d-ba3853e16f74-1",
-        "match_score": 0.2502,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/2c12a3a29aca56444a8b-51275cdf-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "51275cdf390b4e84e051",
-        "width": 1280,
-        "height": 848,
-        "sha256": "71b23bb58a1cf5794c4ce0b2e0091d9160c1bfb88a0b3896cb3b359a30990392"
-      }
-    },
-    {
       "id": "33e4d91318071bc1b90a",
       "title": "This Pig Was On The Run Until Everyone Came Together",
       "url": "https://www.dailymotion.com/video/xamx6sa",
@@ -1123,34 +1089,6 @@
         "together"
       ],
       "display_title_sv": "Alla hjälptes åt för att rädda grisen Petey",
-      "public_eligible": true
-    },
-    {
-      "id": "675250b4aa37d0c9f4df",
-      "title": "Barns tandhälsa har förbättrats stort på hundra år",
-      "url": "https://forskning.se/2026/12/16/barns-tandhalsa-har-forbattrats-stort-pa-hundra-ar",
-      "source": "Forskning.se",
-      "language": "sv",
-      "published_at": "2026-12-16T18:04:08Z",
-      "source_excerpt": "Tandhälsan bland svenska barn och unga har förbättrats, mest bland barn i skolåldern. En analys av hundra års kariesdata vid Göteborgs universitet pekar på behovet av att anpassa det förebyggande arbetet efter ålder. Barns tandhälsa har förbättrats stort på hundra år forskning.se .",
-      "agent_summary": "",
-      "source_fingerprint": "c75f6cd846d167be5643",
-      "source_image_verified": true,
-      "source_image_url": "https://forskning.se/app/uploads/2026/12/pojke-tandundersokning-1024x576.jpg",
-      "source_image_alt": "Barns tandhälsa har förbättrats stort på hundra år",
-      "source_image_credit": "Forskning.se",
-      "source_image_rights_url": "https://forskning.se/2026/12/16/barns-tandhalsa-har-forbattrats-stort-pa-hundra-ar",
-      "source_image_creator": "Forskning.se",
-      "source_image_source_url": "https://forskning.se/2026/12/16/barns-tandhalsa-har-forbattrats-stort-pa-hundra-ar",
-      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
-      "category": "Vetenskap",
-      "source_tier_bonus": 5,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "forskning",
-        "förebygga"
-      ],
       "public_eligible": true
     },
     {
@@ -1378,6 +1316,69 @@
       ],
       "display_title_sv": "Pojkvännen fick den bästa alla hjärtans dag-presenten",
       "public_eligible": true
+    },
+    {
+      "id": "303050b0dd60148a8e58",
+      "title": "Stärkt samband mellan måttlig alkoholkonsumtion och lägre dödlighet",
+      "url": "https://forskning.se/2026/12/22/starkt-samband-mattlig-alkoholkonsumtion-lagre-dodlighet",
+      "source": "Forskning.se",
+      "language": "sv",
+      "published_at": "2026-12-22T09:50:38Z",
+      "source_excerpt": "Betydelsen av måttlig alkoholkonsumtion för hälsan har länge debatterats. De flesta En observationsstudie innebär att forskaren undersöker något utan att själv påverka det som händer.&lt;br/&gt;I en observationsstudie ... Läs mer \" href=\"https://forskning.se/ordlista/observationsstudie/\" data-mobile-support=\"0\" data-gt-translate-attributes='[{\"attribute\":\"data-cmtooltip\", \"format\":\"html\"}]' tabind",
+      "agent_summary": "",
+      "source_fingerprint": "f56a95d46eca39c42d7b",
+      "source_image_verified": true,
+      "source_image_url": "https://forskning.se/app/uploads/2026/12/alkohol-dodlighet-1024x576.jpg",
+      "source_image_alt": "Stärkt samband mellan måttlig alkoholkonsumtion och lägre dödlighet",
+      "source_image_credit": "Forskning.se",
+      "source_image_rights_url": "https://forskning.se/2026/12/22/starkt-samband-mattlig-alkoholkonsumtion-lagre-dodlighet",
+      "source_image_creator": "Forskning.se",
+      "source_image_source_url": "https://forskning.se/2026/12/22/starkt-samband-mattlig-alkoholkonsumtion-lagre-dodlighet",
+      "source_image_verification_method": "rss-syndicated-thumbnail-v1",
+      "category": "Vetenskap",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning"
+      ],
+      "public_eligible": true
+    },
+    {
+      "id": "89c9494a3fa9b8ebe59b",
+      "title": "Podd: Testosteron – lagom är bäst",
+      "url": "https://www.vetenskaphalsa.se/podd-testosteron-lagom-ar-bast",
+      "source": "Vetenskap & hälsa",
+      "language": "sv",
+      "published_at": "2026-12-17T08:40:58Z",
+      "source_excerpt": "Testosteron – ett näst intill mytomspunnet hormon som inom manosfären ofta framställs som en lösning på allehanda manliga problem. Men vad vet vi egentligen? Sjunker testosteronnivåerna hos män efter 50? Finns det ett manligt klimakterium? Och gör högt testosteron män aggressiva? Vetenskap & hälsa · Testosteron — lagom är bäst Med Aleksander Giwercman, professor i […]",
+      "agent_summary": "",
+      "source_fingerprint": "288c5d1e33a24b51051e",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "lösning"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/9c4f3e46-0f94-45e9-9ab8-7fe2ecb6998f-1.webp",
+        "alt": "Podd: Testosteron – lagom är bäst",
+        "user_image_id": "9c4f3e46-0f94-45e9-9ab8-7fe2ecb6998f-1",
+        "match_score": 0.2335,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/89c9494a3fa9b8ebe59b-288c5d1e-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "288c5d1e33a24b51051e",
+        "width": 1280,
+        "height": 848,
+        "sha256": "ebde9e27b6a8fe961304279caa2e2572d43eea1e2db33111325cab51e497cd3c"
+      }
     },
     {
       "id": "56c225a54e232fce1fea",
