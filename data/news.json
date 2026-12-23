@@ -1,8 +1,11 @@
 {
-  "generated_at": "2026-12-23T03:07:16.669391Z",
+  "generated_at": "2026-12-23T17:44:51.764076Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "8b320b05d229cea40a53",
+    "25533c1c78a2930d9d87"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
@@ -538,44 +541,6 @@
       }
     },
     {
-      "id": "863924f715d1b76785e1",
-      "title": "Företag i EU: Höj miljökraven och fortsätt omställningen",
-      "url": "https://www.natursidan.se/nyheter/foretag-i-eu-hoj-miljokraven-och-fortsatt-omstallningen",
-      "source": "Natursidan",
-      "language": "sv",
-      "published_at": "2026-09-24T04:36:43Z",
-      "source_excerpt": "9 av 10 europeiska företag vill se en omställning till koldioxidsnål och miljömässigt hållbar ekonomi. De anser att det stärker EU:s konkurrenskraft.",
-      "agent_summary": "",
-      "source_fingerprint": "e3a01b301ea93ee63432",
-      "category": "Natur",
-      "source_tier_bonus": 5,
-      "positivity_score": 9,
-      "positive_signals": [
-        "curated-positive-source",
-        "hållbar",
-        "omställning",
-        "stärker"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/7419fff6-d243-4d01-a198-1ebe750bf0f6.webp",
-        "alt": "Företag i EU: Höj miljökraven och fortsätt omställningen",
-        "user_image_id": "7419fff6-d243-4d01-a198-1ebe750bf0f6",
-        "match_score": 0.2841,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/863924f715d1b76785e1-e3a01b30-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "e3a01b301ea93ee63432",
-        "width": 1280,
-        "height": 848,
-        "sha256": "cd1a1ef5ede588ff80b2a8b26e4d150e6144f36e2f686fa41d52a54b0e5a4497"
-      }
-    },
-    {
       "id": "df6b5447f9799af4f3bd",
       "title": "20 år med ESERO: att föra rymden till miljontals elever",
       "url": "https://www.esa.int/sv/articles/about-us/who-we-are/member-states/sweden/20-ar-med-esero-att-fora-rymden-till-miljontals-elever",
@@ -614,15 +579,15 @@
       }
     },
     {
-      "id": "91017555f18385dca988",
-      "title": "MedH-forskare får anslag från Cancer- och allergifonden",
-      "url": "https://nyheter.ki.se/medh-forskare-far-anslag-fran-cancer-och-allergifonden",
+      "id": "8b320b05d229cea40a53",
+      "title": "Sophie Schauman får projektanslag från Barncancerfonden",
+      "url": "https://nyheter.ki.se/sophie-schauman-far-projektanslag-fran-barncancerfonden",
       "source": "Karolinska Institutet",
       "language": "sv",
-      "published_at": "2026-12-18T00:00:00Z",
-      "source_excerpt": "Miroslav Vujasinovic vid institutionen för medicin, Huddinge har beviljats anslag från Cancer- och allergifonden.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "source_excerpt": "I Barncancerfondens projektutlysningar för 2026 har totalt 17,5 miljoner kronor beviljats för att utveckla medicinsk teknik för användning inom barnonkologisk vård och behandling.",
       "agent_summary": "",
-      "source_fingerprint": "1837c0b4296c6ed14505",
+      "source_fingerprint": "f4f5d63bac7d90290611",
       "category": "Hälsa",
       "source_tier_bonus": 5,
       "positivity_score": 8,
@@ -633,21 +598,21 @@
       ],
       "public_eligible": true,
       "user_image": {
-        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
-        "alt": "MedH-forskare får anslag från Cancer- och allergifonden",
-        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
-        "match_score": 0.235,
+        "url": "/news-images/user/7419fff6-d243-4d01-a198-1ebe750bf0f6.webp",
+        "alt": "Sophie Schauman får projektanslag från Barncancerfonden",
+        "user_image_id": "7419fff6-d243-4d01-a198-1ebe750bf0f6",
+        "match_score": 0.2367,
         "width": 1280,
         "height": 848
       },
       "generated_image": {
-        "url": "/news-images/generated/91017555f18385dca988-1837c0b4-v1.svg",
+        "url": "/news-images/generated/8b320b05d229cea40a53-f4f5d63b-v1.svg",
         "alt": "Automatiskt skapad redaktionell illustration.",
         "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "1837c0b4296c6ed14505",
+        "source_fingerprint": "f4f5d63bac7d90290611",
         "width": 1280,
         "height": 848,
-        "sha256": "c731c809c585688206a2547def3886d6daa7b221f3f9bd582fe7f0b779d8cd1b"
+        "sha256": "e75aa46dd628de1c7de4a349c3576b7b8cd6bc578d0562ee17fab88ef6c1ec59"
       }
     },
     {
@@ -1375,6 +1340,42 @@
         "width": 1280,
         "height": 848,
         "sha256": "ebde9e27b6a8fe961304279caa2e2572d43eea1e2db33111325cab51e497cd3c"
+      }
+    },
+    {
+      "id": "25533c1c78a2930d9d87",
+      "title": "Protein i hjärnans immunceller påskyndar skador vid Alzheimers sjukdom",
+      "url": "https://www.vetenskaphalsa.se/protein-i-hjarnans-immunceller-paskyndar-skador-vid-alzheimers-sjukdom",
+      "source": "Vetenskap & hälsa",
+      "language": "sv",
+      "published_at": "2026-12-10T06:25:00Z",
+      "source_excerpt": "Forskare vid Lunds universitet har identifierat en nyckelroll för proteinet galektin-3 vid Alzheimers sjukdom. Studien visar att galektin-3 inte bara påverkar hur hjärnans immunceller, så kallade mikroglia, reagerar på de karakteristiska amyloidplacken, utan också formar själva placken – och kan bidra till den nervskada som utvecklas runt dem. – Denna upptäckt ger nya insikter i […]",
+      "agent_summary": "",
+      "source_fingerprint": "124494d53d1155652ae6",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 6,
+      "positive_signals": [
+        "curated-positive-source",
+        "upptäckt"
+      ],
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/89080721-b3d1-4322-a704-fc9ca7e0c3fc.webp",
+        "alt": "Protein i hjärnans immunceller påskyndar skador vid Alzheimers sjukdom",
+        "user_image_id": "89080721-b3d1-4322-a704-fc9ca7e0c3fc",
+        "match_score": 0.235,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/25533c1c78a2930d9d87-124494d5-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "124494d53d1155652ae6",
+        "width": 1280,
+        "height": 848,
+        "sha256": "e23b847758a9378ecd1a18e35794e4c29b41d92308588f22bb12f139ef915a2e"
       }
     },
     {
