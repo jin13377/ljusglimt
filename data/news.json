@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:33:36.067990Z",
+  "generated_at": "2026-12-25T02:54:23.095800Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [],
@@ -7,6 +7,10 @@
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Karolinska Institutet",
+      "error": "Remote end closed connection without response"
     }
   ],
   "items": [
