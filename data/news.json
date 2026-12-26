@@ -1,8 +1,11 @@
 {
-  "generated_at": "2026-12-26T02:46:27.700337Z",
+  "generated_at": "2026-12-26T16:46:23.815946Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [],
+  "new_item_ids": [
+    "e367e0b1d142083659b8",
+    "4c6104bc9445fa9c0d73"
+  ],
   "fetch_errors": [
     {
       "source": "Positive News",
@@ -535,44 +538,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "4614b28c15625d3760e35618120e9e4727f317130bf3c61347847e891a52fad4"
-      }
-    },
-    {
-      "id": "df6b5447f9799af4f3bd",
-      "title": "20 år med ESERO: att föra rymden till miljontals elever",
-      "url": "https://www.esa.int/sv/articles/about-us/who-we-are/member-states/sweden/20-ar-med-esero-att-fora-rymden-till-miljontals-elever",
-      "source": "ESA Sverige",
-      "language": "sv",
-      "published_at": "2026-06-29T10:36:00Z",
-      "source_excerpt": "År 2006 lanserade ESA det första European Space Education Resource Office (ESERO) i Nederländerna. Uppdraget var tydligt och ambitiöst: att stödja lärare i att använda rymdens spänning för att inspirera elever att engagera sig i naturvetenskap, teknik, ingenjörsvetenskap och matematik (STEM). Två decennier senare har ESERO vuxit till ESA:s största och mest inflytelserika utbildningsinitiativ på sk",
-      "agent_summary": "",
-      "source_fingerprint": "f0a217114ea5a8cb92c4",
-      "category": "Rymden",
-      "source_tier_bonus": 5,
-      "positivity_score": 9,
-      "positive_signals": [
-        "curated-positive-source",
-        "education",
-        "elever",
-        "initiativ"
-      ],
-      "public_eligible": true,
-      "user_image": {
-        "url": "/news-images/user/491483e7-00f4-4581-9c4d-ba3853e16f74.webp",
-        "alt": "20 år med ESERO: att föra rymden till miljontals elever",
-        "user_image_id": "491483e7-00f4-4581-9c4d-ba3853e16f74",
-        "match_score": 0.2502,
-        "width": 1280,
-        "height": 848
-      },
-      "generated_image": {
-        "url": "/news-images/generated/df6b5447f9799af4f3bd-f0a21711-v1.svg",
-        "alt": "Automatiskt skapad redaktionell illustration.",
-        "style_version": "glimt-paper-collage-v2",
-        "source_fingerprint": "f0a217114ea5a8cb92c4",
-        "width": 1280,
-        "height": 848,
-        "sha256": "11240f3acc168198561ea55675722513c5d8de072aec5ea7a10b47b1cfa69b61"
       }
     },
     {
@@ -1561,6 +1526,42 @@
       }
     },
     {
+      "id": "e367e0b1d142083659b8",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch",
+      "source": "Good News Network",
+      "language": "en",
+      "published_at": "2026-12-25T19:00:31Z",
+      "source_excerpt": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car lease, but as Christmas rolled around they […] The post Gearheads Roll into Community Toy Drive in a Sleigh Built from Con",
+      "agent_summary": "Ett teknikföretag byggde om en gammal ambulans och använde den för att samla in julklappar till familjer som behövde stöd. Andra företag i området hjälpte till att fylla bilen med presenter.",
+      "source_fingerprint": "abc249e6a88a363e2ee7",
+      "source_tier_bonus": 2,
+      "positivity_score": 4,
+      "positive_signals": [
+        "curated-positive-source",
+        "community"
+      ],
+      "display_title_sv": "De byggde om en ambulans till tomtens släde",
+      "public_eligible": true,
+      "user_image": {
+        "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3.webp",
+        "alt": "De byggde om en ambulans till tomtens släde",
+        "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3",
+        "match_score": 0.253,
+        "width": 1280,
+        "height": 848
+      },
+      "generated_image": {
+        "url": "/news-images/generated/e367e0b1d142083659b8-abc249e6-v1.svg",
+        "alt": "Automatiskt skapad redaktionell illustration.",
+        "style_version": "glimt-paper-collage-v2",
+        "source_fingerprint": "abc249e6a88a363e2ee7",
+        "width": 1280,
+        "height": 848,
+        "sha256": "35bfc55b63decf3d8c6b72c0a8ea2f7e269db9c363903ded05cefddbdcc322b4"
+      }
+    },
+    {
       "id": "9a227c3910aa2c6a2a31",
       "title": "Volunteer Measures Record Louisiana Rainfall",
       "url": "https://science.nasa.gov/get-involved/citizen-science/volunteer-measures-record-louisiana-rainfall",
@@ -1674,6 +1675,36 @@
       }
     },
     {
+      "id": "4c6104bc9445fa9c0d73",
+      "title": "Kan typ 1-diabetes förebyggas?",
+      "url": "https://www.vetenskaphalsa.se/kan-typ-1-diabetes-forebyggas",
+      "source": "Vetenskap & hälsa",
+      "language": "sv",
+      "published_at": "2026-11-16T08:53:02Z",
+      "source_excerpt": "I dag kan vi än så länge varken förhindra eller bota typ 1-diabetes, men inom forskningen görs framsteg och flera lovande studier är på gång. Barnläkaren och forskaren Helena Elding Larsson är optimistisk. – Sedan jag började arbeta kliniskt med och forska om typ 1-diabetes för 25 år sedan har det gjorts stora framsteg när […]",
+      "agent_summary": "",
+      "source_fingerprint": "0768f90380cbf720bbfc",
+      "category": "Hälsa",
+      "source_tier_bonus": 5,
+      "positivity_score": 10,
+      "positive_signals": [
+        "curated-positive-source",
+        "forskning",
+        "framsteg",
+        "förebygga",
+        "lovande"
+      ],
+      "public_eligible": false,
+      "user_image": {
+        "url": "/news-images/user/9c4f3e46-0f94-45e9-9ab8-7fe2ecb6998f.webp",
+        "alt": "Kan typ 1-diabetes förebyggas?",
+        "user_image_id": "9c4f3e46-0f94-45e9-9ab8-7fe2ecb6998f",
+        "match_score": 0.2335,
+        "width": 1280,
+        "height": 848
+      }
+    },
+    {
       "id": "7ba013d06f9ab0825853",
       "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
       "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
@@ -1700,34 +1731,6 @@
         "treatment"
       ],
       "public_eligible": false
-    },
-    {
-      "id": "05fcb07dd6e193d69d36",
-      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
-      "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown",
-      "source": "Good News Network",
-      "language": "en",
-      "published_at": "2026-12-17T15:22:24Z",
-      "source_excerpt": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her. For her 105th, they threw her a winter wonderland prom, complete with a tiara, a live DJ and friends dressed to the nines. Taylor turned 105 on Dec. 13 and has […] The post Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Bi",
-      "agent_summary": "",
-      "source_fingerprint": "10fa5fd580dd9f98bf97",
-      "source_tier_bonus": 2,
-      "positivity_score": 7,
-      "positive_signals": [
-        "curated-positive-source",
-        "community",
-        "friend",
-        "together"
-      ],
-      "public_eligible": false,
-      "user_image": {
-        "url": "/news-images/user/868bab25-bbad-423f-871d-cba0ddc6a2f3.webp",
-        "alt": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
-        "user_image_id": "868bab25-bbad-423f-871d-cba0ddc6a2f3",
-        "match_score": 0.253,
-        "width": 1280,
-        "height": 848
-      }
     }
   ]
 }
