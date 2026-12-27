@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-26T16:46:23.815946Z",
+  "generated_at": "2026-12-27T02:16:52.950791Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [
-    "e367e0b1d142083659b8",
-    "4c6104bc9445fa9c0d73"
-  ],
+  "new_item_ids": [],
   "fetch_errors": [
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Karolinska Institutet",
+      "error": "Remote end closed connection without response"
     }
   ],
   "items": [
@@ -1559,17 +1560,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "35bfc55b63decf3d8c6b72c0a8ea2f7e269db9c363903ded05cefddbdcc322b4"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/e367e0b1d142083659b8-abc249e6a88a363e2ee7-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "abc249e6a88a363e2ee7",
-        "width": 1280,
-        "height": 848,
-        "sha256": "e8e9eaa5dc5cab7121534e7af351c788f5a40d3d4c524c622ef4a67dc63ffd64",
-        "generated_at": "2026-12-26T16:46:55Z"
       }
     },
     {
