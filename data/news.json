@@ -1,19 +1,11 @@
 {
-  "generated_at": "2026-12-29T04:33:58.968509Z",
+  "generated_at": "2026-12-29T18:32:14.430159Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [],
   "fetch_errors": [
     {
       "source": "Positive News",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Forskning & Framsteg",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Mötesplats Social Innovation",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
