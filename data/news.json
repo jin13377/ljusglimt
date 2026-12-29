@@ -1,13 +1,19 @@
 {
-  "generated_at": "2026-12-28T21:22:25.042495Z",
+  "generated_at": "2026-12-29T04:33:58.968509Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
-  "new_item_ids": [
-    "827f31f3ea2304317db9"
-  ],
+  "new_item_ids": [],
   "fetch_errors": [
     {
       "source": "Positive News",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Forskning & Framsteg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mötesplats Social Innovation",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
@@ -574,17 +580,6 @@
         "width": 1280,
         "height": 848,
         "sha256": "71cebe6a28df561e315e47aa0b88de47af5884a913458bdc981dc9a8fc72c9b5"
-      },
-      "ai_image": {
-        "url": "/news-images/ai/articles/827f31f3ea2304317db9-0943f480a87a5e349413-v1.webp",
-        "alt": "Konceptuell AI-illustration till nyheten: Så uttrycker olika djur glädje",
-        "model": "cf-lucid-origin",
-        "prompt_version": "cf-editorial-photo-v1",
-        "source_fingerprint": "0943f480a87a5e349413",
-        "width": 1280,
-        "height": 848,
-        "sha256": "aa01b4473ed0bd2d5f82df9936c156bd56119705c0600b95442631429ff5036c",
-        "generated_at": "2026-12-28T21:22:55Z"
       }
     },
     {
