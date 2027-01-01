@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:32:25.385076Z",
+  "generated_at": "2027-01-01T18:44:57.189339Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [],
@@ -9,8 +9,16 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "NASA News Releases",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Natursidan",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Forskning & Framsteg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mötesplats Social Innovation",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "items": [
