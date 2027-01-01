@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:26:08.145200Z",
+  "generated_at": "2027-01-01T03:32:25.385076Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [],
@@ -7,6 +7,10 @@
     {
       "source": "Positive News",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NASA News Releases",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "items": [
