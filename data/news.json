@@ -1,23 +1,11 @@
 {
-  "generated_at": "2027-01-01T18:44:57.189339Z",
+  "generated_at": "2027-01-02T03:05:54.527230Z",
   "timezone": "Europe/Stockholm",
   "disclaimer": "Rubriker och utdrag kommer från angivna källor. Agent-sammanfattningar ska faktagranskas mot källänken.",
   "new_item_ids": [],
   "fetch_errors": [
     {
       "source": "Positive News",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Natursidan",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "source": "Forskning & Framsteg",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Mötesplats Social Innovation",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
